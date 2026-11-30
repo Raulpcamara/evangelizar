@@ -1,106 +1,110 @@
 {
- "geradoEm": "2026-11-29T17:11:37Z",
+ "geradoEm": "2026-11-30T21:41:27Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-11-29T17:11:30Z",
+   "atualizadoEm": "2026-11-30T21:41:20Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Cardeal Fernández e Pe. Ciotti apresentam o “diário” de Papa Francisco em Milão",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-11/diario-papa-francisco-cardeal-fernandez-tornielli-padre-ciotti.html",
-     "data": "2026-11-29T16:05:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "No Advento, o pedido de Leão por \"passos concretos de pacificação\" onde há guerra",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-apelos-angelus-inicio-advento-paz-ajuda-guerra-26.html",
-     "data": "2026-11-29T11:31:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Papa: com o Advento, parar e silenciar nos braços do Pai",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-angelus-29-novembro-2026-advento.html",
-     "data": "2026-11-29T11:26:37Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Bispos da Bolívia em visita ad limina: encontro familiar de escuta atenta",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-visita-ad-limina-bispos-bolivia-27-novembro-2026.html",
-     "data": "2026-11-29T10:41:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Santa Sé na ITU PP-26: telecomunicações, equidade e dignidade humana",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-11/santa-se-itu-pp26-telecomunicacoes-equidade-dignidade-2026.html",
-     "data": "2026-11-29T09:30:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "San Carlo da Sezze, a igreja de Roma na zona rural de Acilia",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/papa-leao-xiv-visita-pastoral-paroquia-san-carlo-sezze-historia.html",
-     "data": "2026-11-29T09:26:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Universidades católicas da América Latina e Caribe firmam acordo para projetos em prol dos vulneráveis",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/oducal-acordo-projetos-vulneraveis-universidades-catolicas-2026.html",
-     "data": "2026-11-29T07:56:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Papa visita paróquia romana de Acilia, onde os jovens são o motor da comunidade",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/papa-leao-xiv-visita-paroquial-san-carlo-sezze-roma-novembro-26.html",
-     "data": "2026-11-29T07:51:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Líderes pentecostais no Vaticano: rezamos com o Papa e pelo Papa",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-lideres-pentecostais-audiencia-28-novembro-2026.html",
-     "data": "2026-11-28T14:55:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "“You are not alone” - um filme sobre a violência contra a mulher",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-11/you-are-not-alone-um-filme-sobre-a-violencia-contra-a-mulher.html",
-     "data": "2026-11-28T13:14:00Z",
+     "titulo": "Cabo Verde - “Sapatos Vermelhos”: exposição pública",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-11/cabo-verde-sapatos-vermelhos-exposicao-publica.html",
+     "data": "2026-11-30T17:16:00Z",
      "secao": "África"
     },
     {
-     "titulo": "Beatos os mártires de Madri: apaixonados por Cristo a serviço do próximo",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-11/beatificacao-martires-madri-ignacio-alaez-vaquero-28-novembro-26.html",
-     "data": "2026-11-28T13:04:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Leão XIV a oficiais da Marinha da Itália: construam a paz, agindo pelo bem de todos",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-comissarios-militares-maritimos-italia-paz-bem-26.html",
-     "data": "2026-11-28T12:28:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Papa: com as outras religiões, buscar o bem que une, sem atenuar as diferenças",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-congresso-internacional-santo-agostinho-2026.html",
-     "data": "2026-11-28T11:39:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Hebdomada Papae: o boletim de notícias em latim de 28 de novembro",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-11/hebdomada-papae-boletim-noticias-28-novembro-2026.html",
-     "data": "2026-11-28T11:25:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Dom A. Juliasse: “Aumenta perseguição e decapitação de cristãos em Cabo Delgado”",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-11/cabo-delgado-terrorismo-perseguicao-cristaos-defesa-vida-humana.html",
-     "data": "2026-11-28T09:08:09Z",
+     "titulo": "Dom Inácio Saúre exige fim imediato da matança de inocentes em Cabo Delgado",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-11/igreja-violencia-cabo-delgado-apelo-bispos-fim-imediato-matancas.html",
+     "data": "2026-11-30T15:58:30Z",
      "secao": "África"
+    },
+    {
+     "titulo": "Inteligência Artificial: ponte ou obstáculo para o discernimento vocacional?",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/inteligencia-artificial-ponte-obstaculo-discernimento.html",
+     "data": "2026-11-30T15:05:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Missão Dom Bosco relança campanha de Natal “Mantenha a Estrela a Brilhar”",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/missao-dom-bosco-relanca-campanha-natal-mantenha-estrela-brilhar.html",
+     "data": "2026-11-30T14:50:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Entrevista com padre brasileiro, membro da Comissão Teológica Internacional",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/tradicao.html",
+     "data": "2026-11-30T14:23:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Cabo Verde - Capuchinhos da África Ocidental encerram encontro",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-11/cabo-verde-capuchinhos-da-africa-ocidental-encerram-encontro.html",
+     "data": "2026-11-30T13:51:00Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Relatório da ONU sobre o tráfico de pessoas: tecnologias digitais agravam o fenômeno",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-11/onu-trafico-pessoas-direitos-humanos-tecnologie-ia.html",
+     "data": "2026-11-30T13:40:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Cinco pérolas escondidas no Diário pessoal do Papa Francisco",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-11/cinco-perolas-escondidas-diario-pessoal-papa-francisco.html",
+     "data": "2026-11-30T13:32:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "No encontro de Taizé, \"faremos muito barulho pela paz\", assegura cardeal Krajewski",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/polonia-taize-jovens-encontro-paz-krajewski.html",
+     "data": "2026-11-30T13:20:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Papa recebe em audiência o chanceler da Alemanha, Friedrich Merz",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-recebe-em-audiencia-o-chanceler-da-alemanha-friedrich-merz.html",
+     "data": "2026-11-30T12:26:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa: na Basílica do Vaticano, cuidar do acolhimento e ajudar quem mais precisa",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-audiencia-cabido-basilica-sao-pedro-vaticano-2026.html",
+     "data": "2026-11-30T12:01:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Leão XIV a Bartolomeu I: a plena comunhão se alcança mediante a profissão comum da verdade da fé",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-mensagem-bartolomeu-unidade-comunhao-verdade-fe.html",
+     "data": "2026-11-30T11:39:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa: Igreja e Eucaristia são inseparáveis. Rumo a Sydney 2028",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-11/papa-leao-xiv-plenaria-pontificio-comite-congressos-eucaristicos.html",
+     "data": "2026-11-30T10:14:36Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Salesianos convidam famílias a contar as histórias dos seus presépios",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-11/salesianos-convidam-familias-contar-historias-presepios.html",
+     "data": "2026-11-30T09:30:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Mianmar: nova onda de bombardeios deixa vítimas, entre elas crianças",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-11/mianmar-novos-bombardeios-vitimas-criancas.html",
+     "data": "2026-11-30T09:17:00Z",
+     "secao": "Mundo"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-11-29T17:11:32Z",
+   "atualizadoEm": "2026-11-30T21:41:22Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "Advento: tempo de vigilância e conversão",
+     "link": "https://padrereginaldomanzotti.com.br/blog/advento-tempo-de-vigilancia-e-conversao/"
+    },
     {
      "titulo": "A Mãe da medalha milagrosa",
      "link": "https://padrereginaldomanzotti.com.br/blog/a-mae-da-medalha-milagrosa/"
@@ -136,50 +140,52 @@
     {
      "titulo": "O maior evento católico do Brasil reúne fé, música e oração em Fortaleza",
      "link": "https://padrereginaldomanzotti.com.br/blog/o-maior-evento-catolico-do-brasil-reune-fe-musica-e-oracao-em-fortaleza/"
-    },
-    {
-     "titulo": "Padre Reginaldo Manzotti abre agenda em Fortaleza com coletiva de imprensa sobre o XIX Evangelizar É Preciso",
-     "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-abre-agenda-em-fortaleza-com-coletiva-de-imprensa-sobre-o-xix-evangelizar-e-preciso/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-11-29",
-  "celebracao": "1º Domingo do Advento",
+  "data": "2026-11-30",
+  "celebracao": "Segunda-feira da 1ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 63,16b-17.19b;64,2b-7"
-   },
-   {
-    "tipo": "2ª Leitura",
-    "ref": "Primeira Carta de São Paulo aos Coríntios 1,3-9"
+    "ref": "Carta de São Paulo aos Romanos 10,9-18"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Marcos 13,33-37"
+    "ref": "Mateus 4,18-22"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1o-domingo-do-advento-domingo-29-de-novembro-de-2026/",
-  "atualizadoEm": "2026-11-29T17:11:34Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1a-semana-do-advento-segunda-feira-30-de-novembro-de-2026/",
+  "atualizadoEm": "2026-11-30T21:41:24Z"
  },
  "santo": {
-  "data": "2026-11-29",
-  "nome": "S. Saturnino, mártir na via Salária Nova",
+  "data": "2026-11-30",
+  "nome": "S. André, apóstolo",
   "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/11/29.html",
-  "atualizadoEm": "2026-11-29T17:11:34Z"
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/11/30.html",
+  "atualizadoEm": "2026-11-30T21:41:24Z"
  },
  "catequese": {
-  "data": "2026-11-29",
+  "data": "2026-11-30",
   "parte": "A vida em Cristo",
-  "tema": "Os Dez Mandamentos",
-  "texto": "Os Dez Mandamentos, dados por Deus a Moisés, resumem os deveres para com Deus e para com o próximo. Jesus não os aboliu, mas os levou à plenitude no mandamento do amor. Eles não são um peso, mas um caminho de liberdade e de vida.",
-  "cic": "CIC 2052-2082",
-  "pergunta": "Qual mandamento você sente que precisa viver com mais fidelidade?",
+  "tema": "Guardar o Dia do Senhor",
+  "texto": "O domingo é o dia da Ressurreição de Cristo e o dia do Senhor. Os católicos são chamados a participar da Missa dominical e a dedicar esse dia ao descanso, à família e às obras de caridade. Celebrar o domingo é lembrar que a nossa vida pertence a Deus.",
+  "cic": "CIC 2168-2195",
+  "pergunta": "O seu domingo tem sido realmente um dia do Senhor?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-11-29",
+    "parte": "A vida em Cristo",
+    "tema": "Os Dez Mandamentos",
+    "texto": "Os Dez Mandamentos, dados por Deus a Moisés, resumem os deveres para com Deus e para com o próximo. Jesus não os aboliu, mas os levou à plenitude no mandamento do amor. Eles não são um peso, mas um caminho de liberdade e de vida.",
+    "cic": "CIC 2052-2082",
+    "pergunta": "Qual mandamento você sente que precisa viver com mais fidelidade?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
+    "atualizadoEm": "2026-11-29T17:11:34Z"
+   },
    {
     "data": "2026-11-28",
     "parte": "A vida em Cristo",
@@ -309,19 +315,9 @@
     "pergunta": "Se hoje fosse o seu último dia, o que você faria de diferente?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-11-16T18:56:43Z"
-   },
-   {
-    "data": "2026-11-15",
-    "parte": "A profissão da fé",
-    "tema": "Maria, Mãe de Cristo e da Igreja",
-    "texto": "Maria foi associada de modo único à obra de seu Filho, desde a Anunciação até a cruz. Por isso a Igreja a honra como Mãe de Deus e nossa Mãe. A devoção a Maria sempre conduz a Jesus, e ela é o modelo perfeito de fé e de disponibilidade a Deus.",
-    "cic": "CIC 963-972",
-    "pergunta": "Como Maria pode ajudar você a dizer “sim” a Deus nas situações de hoje?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
-    "atualizadoEm": "2026-11-15T15:53:34Z"
    }
   ],
-  "atualizadoEm": "2026-11-29T17:11:34Z"
+  "atualizadoEm": "2026-11-30T21:41:24Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
