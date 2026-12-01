@@ -187,6 +187,47 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
 #tv-slot{width:100%;aspect-ratio:16/9;max-width:100%;background:#000;border-radius:12px;overflow:hidden}
 #tv-slot video{border-radius:0}
 </style>
+<style>
+:root{--roxo:#5B2C83;--roxo-soft:#EFE7F6;--rosa:#C2578A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--roxo:#B99AE2;--roxo-soft:#2A2250;--rosa:#E89BBF}}
+:root[data-theme="dark"]{--roxo:#B99AE2;--roxo-soft:#2A2250;--rosa:#E89BBF}
+.adv-hero{display:flex;flex-direction:column;align-items:center;gap:6px}
+.adv-hero .contagem,.card.arch p.contagem,.card.arch p.adv-semana{font-family:var(--display);font-size:1.5rem;color:var(--ink);text-align:center;margin:0;align-self:center}
+.card.arch p.adv-semana{font-family:var(--body);font-size:1rem;color:var(--roxo);font-weight:700}
+.chip:disabled{opacity:.45;cursor:not-allowed}
+.adv-hero .contagem b{color:var(--roxo);font-size:2.1rem;display:block;line-height:1.05}
+.coroa{width:100%;max-width:300px;height:auto}
+.adv-semana{font-weight:700;color:var(--roxo);margin:0;text-align:center}
+.adv-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.adv-grid .dow{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;padding-bottom:2px}
+.adv-dia{position:relative;aspect-ratio:1;max-width:100%;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:700 1rem var(--body);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;font-variant-numeric:tabular-nums}
+.adv-dia small{font-size:.58rem;font-weight:700;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;line-height:1}
+.adv-dia.dom{background:var(--roxo-soft);border-color:var(--roxo);color:var(--roxo)}
+.adv-dia.dom.rosa{border-color:var(--rosa);color:var(--rosa);background:color-mix(in srgb,var(--rosa) 12%,var(--surface))}
+.adv-dia.sol small,.adv-dia.ant small{color:var(--gold)}
+.adv-dia.passado{opacity:.55}
+.adv-dia.feito::after{content:"✓";position:absolute;top:3px;right:5px;font-size:.7rem;color:var(--ok)}
+.adv-dia.hoje{outline:3px solid var(--gold);outline-offset:1px;opacity:1}
+.adv-dia[aria-pressed="true"]{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--roxo)}
+.adv-dia.natal{grid-column:span 2;aspect-ratio:auto;background:var(--nave);color:#F3D98A;border-color:#C9A227}
+.adv-dia.natal small{color:#F3E6C0}
+.adv-dia.vazio{visibility:hidden}
+.adv-legenda{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.78rem;color:var(--muted)}
+.adv-legenda span{display:inline-flex;align-items:center;gap:5px}
+.adv-legenda i{width:12px;height:12px;border-radius:4px;display:inline-block;border:1px solid var(--line)}
+.adv-det .tags{display:flex;flex-wrap:wrap;gap:6px}
+.adv-det .tag{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 9px;border:1px solid var(--roxo);color:var(--roxo)}
+.adv-det .tag.ouro{border-color:var(--gold);color:var(--gold)}
+.adv-det .pratica{background:var(--roxo-soft);border-radius:12px;padding:12px 14px;margin:0}
+.adv-det .pratica b{color:var(--roxo)}
+.adv-det .antifona{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.15rem;margin:0;color:var(--ink)}
+.adv-progresso{height:8px;border-radius:999px;background:var(--line);overflow:hidden}
+.adv-progresso i{display:block;height:100%;background:var(--roxo);border-radius:999px}
+.velas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.velas div{border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:2px;font-size:.85rem}
+.velas b{font-size:.9rem}
+.velas .c{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px}
+</style>
 </head>
 <body>
 
@@ -199,6 +240,7 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
   <symbol id="i-livro" viewBox="0 0 24 24"><path d="M3 5.5c3-1.2 6-1 9 1 3-2 6-2.2 9-1v13.5c-3-1.2-6-1-9 1-3-2-6-2.2-9-1zM12 6.5V20" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16.5 8.5v4M14.8 10h3.4" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
   <symbol id="i-pomba" viewBox="0 0 24 24"><path d="M3 14c2.6.3 4.8-.6 6.4-2.8C10 8.6 9.5 6 9 4c2.6 1.4 4.3 3.6 4.8 6.2L21 8.5l-2.6 3.2c-.6 3.6-3.6 6-7.4 6-3.4 0-6.1-1.4-8-3.7z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 17.7 10.5 21M14 17.3l.8 3.2" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
   <symbol id="i-calice" viewBox="0 0 24 24"><circle cx="12" cy="4.2" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.5 8h11c0 4-2.3 6.4-5.5 6.4S6.5 12 6.5 8zM12 14.4V19.5M8.5 20.5h7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-coroa" viewBox="0 0 24 24"><ellipse cx="12" cy="17.5" rx="9" ry="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6.5 16.5V10M10 17.5V8.5M14 17.5V8.5M17.5 16.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M10 6.6c0-1 .9-1.6.9-2.6.6.6.9 1.4.9 2 0 .7-.4 1.2-.9 1.2S10 7 10 6.6z" fill="currentColor"/></symbol>
   <symbol id="i-coracao" viewBox="0 0 24 24"><path d="M12 20.5S4 15.4 4 10.2C4 7.6 6 5.8 8.2 5.8c1.6 0 3 .9 3.8 2.2.8-1.3 2.2-2.2 3.8-2.2 2.2 0 4.2 1.8 4.2 4.4 0 5.2-8 10.3-8 10.3z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 1.8v5M10.2 3.5h3.6" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
 </svg>
 <div class="wrap">
@@ -222,6 +264,7 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
   <div class="topo-fixo" id="topo-fixo">
   <nav role="tablist">
     <button role="tab" id="tab-hoje" aria-selected="true" data-tab="hoje"><svg aria-hidden="true"><use href="#i-cruz"/></svg>Hoje</button>
+    <button role="tab" id="tab-advento" aria-selected="false" data-tab="advento" hidden><svg aria-hidden="true"><use href="#i-coroa"/></svg>Advento</button>
     <button role="tab" id="tab-noticias" aria-selected="false" data-tab="noticias"><svg aria-hidden="true"><use href="#i-jornal"/></svg>Notícias</button>
     <button role="tab" id="tab-oracoes" aria-selected="false" data-tab="oracoes"><svg aria-hidden="true"><use href="#i-terco"/></svg>Orações</button>
     <button role="tab" id="tab-catequese" aria-selected="false" data-tab="catequese"><svg aria-hidden="true"><use href="#i-livro"/></svg>Catequese</button>
@@ -398,6 +441,52 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
     <p class="note">Modelos marcados como <span class="prem">Premium</span> farão parte da assinatura na versão publicada do app. Por enquanto, todos estão liberados.</p>
   </section>
 
+  <!-- ================= ADVENTO ================= -->
+  <section id="advento" role="tabpanel" hidden>
+    <div class="card arch adv-hero">
+      <span class="eyebrow" id="adv-eyebrow">Advento</span>
+      <p class="contagem" id="adv-contagem"></p>
+      <svg class="coroa" id="adv-coroa" viewBox="0 0 300 150" role="img" aria-label="Coroa do Advento"></svg>
+      <p class="adv-semana" id="adv-semana"></p>
+    </div>
+
+    <h2>Calendário até o Natal</h2>
+    <div class="adv-grid" id="adv-grid"></div>
+    <div class="adv-legenda">
+      <span><i style="background:var(--roxo-soft);border-color:var(--roxo)"></i>Domingo do Advento</span>
+      <span><i style="border-color:var(--rosa)"></i>Domingo da alegria</span>
+      <span style="color:var(--gold);font-weight:700">★ Solenidade ou festa</span>
+      <span style="color:var(--gold);font-weight:700">Ó Antífonas</span>
+    </div>
+
+    <div class="card adv-det" id="adv-det">
+      <span class="eyebrow" id="adv-det-data"></span>
+      <h3 id="adv-det-titulo"></h3>
+      <div class="tags" id="adv-det-tags"></div>
+      <p class="antifona" id="adv-det-ant" hidden></p>
+      <p class="pratica"><b>Prática do dia:</b> <span id="adv-det-pratica"></span></p>
+      <div class="act">
+        <button class="chip fill" type="button" id="adv-feito" aria-pressed="false">Marcar como feita</button>
+        <button class="chip" type="button" id="adv-post">Criar post</button>
+        <a class="chip" id="adv-lit" href="https://evangelizarepreciso.com.br/liturgia-diaria/" target="_blank" rel="noopener">Liturgia do dia ↗</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row"><span class="eyebrow">Sua caminhada</span><span class="muted small" id="adv-prog-txt"></span></div>
+      <div class="adv-progresso"><i id="adv-prog" style="width:0%"></i></div>
+    </div>
+
+    <h2>As velas da coroa</h2>
+    <div class="velas">
+      <div><span><i class="c" style="background:var(--roxo)"></i><b>1ª vela · Esperança</b></span><span class="muted">Lembra os profetas, que anunciaram o Salvador.</span></div>
+      <div><span><i class="c" style="background:var(--roxo)"></i><b>2ª vela · Paz</b></span><span class="muted">Lembra Belém, onde Jesus nasceria.</span></div>
+      <div><span><i class="c" style="background:var(--rosa)"></i><b>3ª vela · Alegria</b></span><span class="muted">Rosa, para o Domingo Gaudete: o Senhor está perto.</span></div>
+      <div><span><i class="c" style="background:var(--roxo)"></i><b>4ª vela · Amor</b></span><span class="muted">Lembra Maria e os anjos, que acolheram o Menino.</span></div>
+    </div>
+    <p class="note">Os significados das velas seguem uma tradição popular e variam entre comunidades. O tempo do Advento vai do 1º Domingo até a tarde de 24 de dezembro.</p>
+  </section>
+
   <!-- ================= MISSA ================= -->
   <section id="missa" role="tabpanel" hidden>
     <div class="eyebrow">Arquidiocese do Rio de Janeiro</div>
@@ -481,7 +570,7 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
   const [sn,sc]=season(today);setHeaderSeason(sn,sc);
 
   // ---------- Abas ----------
-  const TABS=["hoje","noticias","oracoes","catequese","evangeliza","missa","apoie"];
+  const TABS=["hoje","advento","noticias","oracoes","catequese","evangeliza","missa","apoie"];
   const panel=id=>$(id==="hoje"?"hoje-panel":id);
   const tabs=[...document.querySelectorAll("nav button")];
   function show(id){tabs.forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===id?"true":"false"));
@@ -877,6 +966,121 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
     $("folheto-sub").textContent=f.data?"Para a missa de "+fmtCurta.format(new Date(f.data+"T12:00:00Z"))+". Escolha a versão:":"Escolha a versão:";
     const box=$("folheto-links");box.textContent="";
     f.versoes.forEach((v,i)=>{const lk=safeHttps(v.link);if(!lk)return;const a=el("a","chip"+(i===0?" fill":""),String(v.nome||"Folheto")+" ↗");a.href=lk;a.target="_blank";a.rel="noopener";box.appendChild(a);});}
+  // ---------- Advento: calendário até o Natal ----------
+  (function(){
+    const ano=today.m===1?today.y-1:today.y;
+    const natal=Date.UTC(ano,11,25),inicio=adventStart(ano).getTime(),hojeMs=Date.UTC(today.y,today.m-1,today.d);
+    // A aba aparece da semana anterior ao Advento até a Epifania (6 de janeiro)
+    const mostrar=hojeMs>=inicio-7*DAY&&hojeMs<=Date.UTC(ano+1,0,6);
+    if(!mostrar)return;
+    $("tab-advento").hidden=false;
+    const cicloLetra={1:"A",2:"B",0:"C"}[(ano+1)%3];
+    const iso=ms=>{const d=new Date(ms);return d.getUTCFullYear()+"-"+pad(d.getUTCMonth()+1)+"-"+pad(d.getUTCDate());};
+    const fmtLongo=new Intl.DateTimeFormat("pt-BR",{timeZone:"UTC",weekday:"long",day:"numeric",month:"long"});
+    const ANT={"12-17":["Ó Sabedoria","Ó Sabedoria que saístes da boca do Altíssimo, vinde ensinar-nos o caminho da prudência!"],
+      "12-18":["Ó Adonai","Ó Senhor e guia da casa de Israel, vinde resgatar-nos com o vosso braço poderoso!"],
+      "12-19":["Ó Raiz de Jessé","Ó Raiz de Jessé, sinal erguido para os povos, vinde libertar-nos, não tardeis!"],
+      "12-20":["Ó Chave de Davi","Ó Chave de Davi, que abris e ninguém fecha, vinde tirar da prisão quem está nas trevas!"],
+      "12-21":["Ó Sol Nascente","Ó Sol nascente, esplendor da luz eterna, vinde iluminar os que estão nas trevas!"],
+      "12-22":["Ó Rei das Nações","Ó Rei das nações e pedra angular, vinde salvar o ser humano que formastes do barro!"],
+      "12-23":["Ó Emanuel","Ó Emanuel, Deus conosco, esperança dos povos, vinde salvar-nos, Senhor nosso Deus!"]};
+    const FESTAS={"11-30":["Santo André, apóstolo","Festa"],"12-03":["São Francisco Xavier, padroeiro das missões","Memória"],
+      "12-07":["Santo Ambrósio, bispo e doutor","Memória"],"12-08":["Imaculada Conceição de Nossa Senhora","Solenidade · dia de preceito"],
+      "12-12":["Nossa Senhora de Guadalupe, padroeira da América Latina","Festa"],"12-13":["Santa Luzia, virgem e mártir","Memória"],
+      "12-14":["São João da Cruz, presbítero e doutor","Memória"],"12-16":["Início da Novena de Natal",""],
+      "12-24":["Véspera de Natal",""],"12-25":["Natal do Senhor","Solenidade · dia de preceito"]};
+    const PRAT={"11-29":"Monte a coroa do Advento em casa e acenda a primeira vela, rezando em família.",
+      "11-30":"Como André levou Pedro a Jesus, convide alguém para a missa ou para rezar com você.",
+      "12-01":"À noite, faça um exame de consciência curto: onde percebi Deus hoje?",
+      "12-02":"Escolha uma pessoa com quem você tem dificuldade e reze por ela pelo nome.",
+      "12-03":"Reze pelos missionários e mande uma mensagem de fé para alguém que precisa de ânimo.",
+      "12-04":"Separe roupas ou alimentos que você não usa e doe a quem precisa.",
+      "12-05":"Leia com calma o capítulo 1 do Evangelho de Lucas.",
+      "12-06":"Acenda a segunda vela. Procure a Confissão nesta semana para preparar o coração.",
+      "12-07":"Desligue as telas meia hora mais cedo e use esse tempo para rezar ou conversar em família.",
+      "12-08":"Participe da missa da Imaculada e reze o Terço com os mistérios gozosos.",
+      "12-09":"Agradeça por escrito a alguém que ajudou você neste ano.",
+      "12-10":"Visite ou telefone para uma pessoa idosa ou que mora sozinha.",
+      "12-11":"Faça um pequeno jejum (de doce, de redes sociais) e ofereça pela paz.",
+      "12-12":"Reze pelas famílias, pelas gestantes e pela vida que vai nascer.",
+      "12-13":"Acenda a vela rosa e faça algo concreto para alegrar alguém hoje.",
+      "12-14":"Reserve dez minutos de oração em silêncio diante de Deus.",
+      "12-15":"Monte o presépio e explique às crianças quem é cada figura.",
+      "12-16":"Comece a Novena de Natal: reúna família ou vizinhos para rezar juntos.",
+      "12-17":"Peça a Deus luz para uma decisão que você precisa tomar.",
+      "12-18":"Reze os Dez Mandamentos devagar e veja onde precisa mudar.",
+      "12-19":"Lembre quem transmitiu a fé a você e reze por essas pessoas.",
+      "12-20":"Acenda a quarta vela e reze a Ave-Maria pensando no sim de Maria.",
+      "12-21":"Reze ao amanhecer, agradecendo a luz de mais um dia.",
+      "12-22":"Reze pelos governantes e pela paz entre as nações.",
+      "12-23":"Faça as pazes com alguém antes do Natal.",
+      "12-24":"Prepare o coração para a Missa da Noite de Natal; se puder, confesse-se.",
+      "12-25":"Coloque o Menino Jesus no presépio e celebre o Natal na missa com a família."};
+    const DOMS=["1º Domingo do Advento","2º Domingo do Advento","3º Domingo do Advento · Gaudete","4º Domingo do Advento"];
+    const DOW=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
+    const total=Math.round((natal-inicio)/DAY);           // dias do Advento até a véspera
+    const dias=[];for(let i=0;i<=total;i++)dias.push(inicio+i*DAY);
+    let feitos={};try{feitos=JSON.parse(localStorage.getItem("fe-advento-"+ano)||"{}")||{};}catch(e){}
+    const salvar=()=>{try{localStorage.setItem("fe-advento-"+ano,JSON.stringify(feitos));}catch(e){}};
+    let sel=Math.min(Math.max(hojeMs,inicio),natal);
+    const semanaDe=ms=>Math.min(4,Math.floor((ms-inicio)/(7*DAY))+1);
+
+    function coroa(){const n=hojeMs<inicio?0:hojeMs>=natal?5:semanaDe(hojeMs);
+      const cores=["#5B2C83","#5B2C83","#C2578A","#5B2C83"],xs=[60,115,185,240],ordem=[0,1,3,2];
+      let g='<ellipse cx="150" cy="120" rx="130" ry="22" fill="#2E6B3F"/><ellipse cx="150" cy="116" rx="122" ry="17" fill="#3F8A55"/>';
+      for(let k=0;k<12;k++){const a=k/12*Math.PI*2;g+='<ellipse cx="'+(150+Math.cos(a)*118).toFixed(1)+'" cy="'+(118+Math.sin(a)*19).toFixed(1)+'" rx="14" ry="6" fill="#2E6B3F" transform="rotate('+(Math.cos(a)*25).toFixed(0)+' '+(150+Math.cos(a)*118).toFixed(1)+' '+(118+Math.sin(a)*19).toFixed(1)+')"/>';}
+      xs.forEach((x,i)=>{const acesa=ordem.indexOf(i)<n;const top=i===1||i===2?42:52;
+        g+='<rect x="'+(x-9)+'" y="'+top+'" width="18" height="'+(116-top)+'" rx="3" fill="'+cores[i]+'"/>';
+        g+='<line x1="'+x+'" y1="'+(top-8)+'" x2="'+x+'" y2="'+top+'" stroke="#3a2a1a" stroke-width="2"/>';
+        if(acesa)g+='<path d="M'+x+' '+(top-30)+'c6 8 9 13 9 18a9 9 0 0 1-18 0c0-5 3-10 9-18z" fill="#F5C542"/><path d="M'+x+' '+(top-20)+'c3 4 4 7 4 9a4 4 0 0 1-8 0c0-2 1-5 4-9z" fill="#FFF3C4"/>';});
+      if(n>=5)g+='<circle cx="150" cy="70" r="12" fill="#FFFFFF" stroke="#C9A227" stroke-width="3"/>';
+      $("adv-coroa").innerHTML=g;}
+    function topo(){const falta=Math.round((natal-hojeMs)/DAY);
+      $("adv-eyebrow").textContent="Advento "+ano+" · Ano "+cicloLetra;
+      const c=$("adv-contagem");c.textContent="";
+      if(falta>0){const b=el("b",null,String(falta));c.append(b,document.createTextNode(falta===1?"dia para o Natal":"dias para o Natal"));}
+      else if(falta===0){c.appendChild(el("b",null,"Feliz Natal!"));}
+      else{c.appendChild(el("b",null,"Tempo do Natal"));}
+      const n=hojeMs<inicio?0:semanaDe(hojeMs);
+      $("adv-semana").textContent=hojeMs<inicio?"O Advento começa em "+fmtCurta.format(new Date(inicio))+".":falta<=0?"Celebramos o nascimento de Jesus.":["","1ª semana: a vela da esperança","2ª semana: a vela da paz","3ª semana: a vela da alegria","4ª semana: a vela do amor"][n];}
+    function grade(){const g=$("adv-grid");g.textContent="";DOW.forEach(d=>g.appendChild(el("span","dow",d)));
+      dias.forEach(ms=>{const d=new Date(ms),k=pad(d.getUTCMonth()+1)+"-"+pad(d.getUTCDate()),dow=d.getUTCDay();
+        const b=el("button","adv-dia");b.type="button";b.dataset.ms=String(ms);
+        const num=el("span",null,String(d.getUTCDate()));b.appendChild(num);
+        let tag="";
+        if(ms===natal){b.classList.add("natal");tag="Natal ★";}
+        else if(dow===0){b.classList.add("dom");const w=semanaDe(ms);if(w===3)b.classList.add("rosa");tag=w+"ª vela";}
+        else if(ANT[k]){b.classList.add("ant");tag="Ó";}
+        if(FESTAS[k]&&/Solenidade|Festa/.test(FESTAS[k][1])&&ms!==natal){b.classList.add("sol");tag=tag||"★";if(dow!==0&&!ANT[k])tag="★";}
+        if(tag)b.appendChild(el("small",null,tag));
+        if(ms<hojeMs)b.classList.add("passado");if(ms===hojeMs)b.classList.add("hoje");
+        if(feitos[iso(ms)])b.classList.add("feito");
+        b.setAttribute("aria-pressed",ms===sel?"true":"false");
+        b.setAttribute("aria-label",fmtLongo.format(d)+(feitos[iso(ms)]?", prática feita":""));
+        b.addEventListener("click",()=>{sel=ms;grade();detalhe();});
+        g.appendChild(b);});}
+    function detalhe(){const d=new Date(sel),k=pad(d.getUTCMonth()+1)+"-"+pad(d.getUTCDate()),dow=d.getUTCDay();
+      $("adv-det-data").textContent=fmtLongo.format(d).replace(/^./,c=>c.toUpperCase())+(sel===hojeMs?" · hoje":"");
+      let titulo=sel===natal?"Natal do Senhor":dow===0?DOMS[semanaDe(sel)-1]:(FESTAS[k]?FESTAS[k][0]:"Dia "+(Math.round((sel-inicio)/DAY)+1)+" do Advento");
+      $("adv-det-titulo").textContent=titulo;
+      const tags=$("adv-det-tags");tags.textContent="";
+      if(dow===0&&sel!==natal&&FESTAS[k])tags.appendChild(el("span","tag ouro",FESTAS[k][0]));
+      if(FESTAS[k]&&FESTAS[k][1])tags.appendChild(el("span","tag ouro",FESTAS[k][1]));
+      if(sel>=Date.UTC(ano,11,17)&&sel<natal)tags.appendChild(el("span","tag","Semana final do Advento"));
+      const a=ANT[k];$("adv-det-ant").hidden=!a;if(a)$("adv-det-ant").textContent=a[1];
+      if(a)tags.appendChild(el("span","tag",a[0]));
+      $("adv-det-pratica").textContent=PRAT[k]||"Reserve um momento de oração e prepare o coração para o Natal.";
+      const f=!!feitos[iso(sel)],fb=$("adv-feito");fb.setAttribute("aria-pressed",f?"true":"false");fb.textContent=f?"Feita ✓":"Marcar como feita";
+      fb.disabled=sel>hojeMs;fb.title=sel>hojeMs?"Disponível no dia":"";
+      $("adv-lit").hidden=sel!==hojeMs;
+      const qtd=dias.filter(ms=>ms<=hojeMs&&feitos[iso(ms)]).length,ate=dias.filter(ms=>ms<=hojeMs).length;
+      $("adv-prog-txt").textContent=qtd+" de "+ate+" práticas até hoje";$("adv-prog").style.width=(ate?Math.round(qtd/ate*100):0)+"%";}
+    $("adv-feito").addEventListener("click",()=>{if(sel>hojeMs)return;const k=iso(sel);if(feitos[k])delete feitos[k];else feitos[k]=1;salvar();grade();detalhe();});
+    $("adv-post").addEventListener("click",()=>{const d=new Date(sel),k=pad(d.getUTCMonth()+1)+"-"+pad(d.getUTCDate());
+      $("ve-texto").value=(PRAT[k]||"Prepare o coração para o Natal.");$("ve-autor").value="Advento · "+fmtCurta.format(d);openPost("livre");veRender();});
+    coroa();topo();grade();detalhe();
+  })();
+
   // ---------- Dados do dia (arquivo atualizado todas as manhãs pelo GitHub) ----------
   (async()=>{
     try{const r=await fetch("data/dados.json?d="+todayISO,{cache:"no-cache"});if(!r.ok)throw 0;const d=await r.json();
