@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-01T20:16:20Z",
+ "geradoEm": "2026-12-02T06:10:43Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-01T20:16:11Z",
+   "atualizadoEm": "2026-12-02T06:10:36Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
@@ -98,7 +98,7 @@
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-01T20:16:14Z",
+   "atualizadoEm": "2026-12-02T06:10:38Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-01",
-  "celebracao": "Terça-feira da 1ª Semana do Advento",
+  "data": "2026-12-02",
+  "celebracao": "Quarta-feira da 1ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 11,1-10"
+    "ref": "Livro do Profeta Isaías 25,6-10a"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 10,21-24"
+    "ref": "Mateus 15,29-37"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1a-semana-do-advento-terca-feira-1-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-01T20:16:17Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1a-semana-do-advento-quarta-feira-2-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-02T06:10:40Z"
  },
  "santo": {
-  "data": "2026-12-01",
-  "nome": "São Charles de Foucauld",
-  "resumo": "Também lembrados hoje: S. Elói, bispo de Noyon; S. Naum, profeta.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/01.html",
-  "atualizadoEm": "2026-12-01T20:16:17Z"
+  "data": "2026-12-02",
+  "nome": "S. Bibiana, matrona romana, a quem foi dedicada uma igreja no Esquilino",
+  "resumo": "Também lembrados hoje: S. Pimênio, mártir, na via Portuense; S. Silvério, papa.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/02.html",
+  "atualizadoEm": "2026-12-02T06:10:40Z"
  },
  "catequese": {
-  "data": "2026-12-01",
+  "data": "2026-12-02",
   "parte": "A oração cristã",
-  "tema": "O Pai-Nosso, resumo do Evangelho",
-  "texto": "O Pai-Nosso é a oração que o próprio Jesus ensinou aos discípulos. Nela chamamos Deus de Pai e fazemos sete pedidos: os três primeiros voltados para a glória de Deus e os quatro últimos para as nossas necessidades. Por isso a Igreja a chama de resumo de todo o Evangelho.",
-  "cic": "CIC 2759-2865",
-  "pergunta": "Que frase do Pai-Nosso você quer rezar com mais atenção hoje?",
+  "tema": "Meditação e contemplação",
+  "texto": "A Igreja ensina três expressões da oração: a vocal, a meditação e a contemplação. Meditar é refletir com calma sobre a Palavra de Deus para aplicá-la à vida. Contemplar é estar diante de Deus em silêncio amoroso, como quem simplesmente olha e se deixa olhar por Ele.",
+  "cic": "CIC 2700-2724",
+  "pergunta": "Você consegue reservar alguns minutos de silêncio diante de Deus hoje?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-01",
+    "parte": "A oração cristã",
+    "tema": "O Pai-Nosso, resumo do Evangelho",
+    "texto": "O Pai-Nosso é a oração que o próprio Jesus ensinou aos discípulos. Nela chamamos Deus de Pai e fazemos sete pedidos: os três primeiros voltados para a glória de Deus e os quatro últimos para as nossas necessidades. Por isso a Igreja a chama de resumo de todo o Evangelho.",
+    "cic": "CIC 2759-2865",
+    "pergunta": "Que frase do Pai-Nosso você quer rezar com mais atenção hoje?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
+    "atualizadoEm": "2026-12-01T20:16:17Z"
+   },
    {
     "data": "2026-11-30",
     "parte": "A vida em Cristo",
@@ -305,19 +315,9 @@
     "pergunta": "Você sabe a data do seu Batismo? Que tal celebrá-la como um aniversário de fé?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
     "atualizadoEm": "2026-11-18T17:36:24Z"
-   },
-   {
-    "data": "2026-11-17",
-    "parte": "A celebração do mistério cristão",
-    "tema": "O que são os sacramentos?",
-    "texto": "Os sacramentos são sinais eficazes da graça, instituídos por Cristo e confiados à Igreja. Por meio deles, Deus age de verdade em nossa vida: não são apenas símbolos. São sete: Batismo, Crisma, Eucaristia, Penitência, Unção dos Enfermos, Ordem e Matrimônio.",
-    "cic": "CIC 1113-1134",
-    "pergunta": "Qual sacramento você sente necessidade de viver com mais frequência ou profundidade?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
-    "atualizadoEm": "2026-11-17T17:54:35Z"
    }
   ],
-  "atualizadoEm": "2026-12-01T20:16:17Z"
+  "atualizadoEm": "2026-12-02T06:10:40Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
