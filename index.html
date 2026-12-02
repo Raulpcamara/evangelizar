@@ -15,13 +15,9 @@
 <meta property="og:description" content="Liturgia, santo do dia, catequese, orações e notícias da Igreja num só app.">
 <meta property="og:image" content="https://evangelizar.casadavochica.com.br/icons/icon-512.png">
 <meta property="og:type" content="website">
-<!-- Google AdSense: depois da aprovação, troque ca-pub-XXXXXXXXXXXXXXXX pelo seu ID de editor e remova os comentários desta linha.
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
--->
+<!-- Google AdSense: o script é carregado pelo próprio app, só depois da escolha no aviso de cookies (veja ADSENSE_CLIENT no fim do arquivo). -->
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* Layout: Catedral — navy banner with gothic arches and Chi-Rho, navy icon tab bar with a gold rule, arched cards on a stone-toned ground */
 :root{
@@ -227,6 +223,12 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
 .velas div{border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:2px;font-size:.85rem}
 .velas b{font-size:.9rem}
 .velas .c{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:6px}
+</style>
+<style>
+.cookie-aviso{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:20;max-width:620px;margin:0 auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-top:3px solid #C9A227;border-radius:16px;box-shadow:0 10px 30px rgba(10,17,40,.28);padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.cookie-aviso p{margin:0;font-size:.9rem}
+.cookie-aviso .act{justify-content:flex-end}
+.links-legais button{background:none;border:0;padding:0;font:inherit;color:var(--muted);text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body>
@@ -536,8 +538,14 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
 
   <div class="card install" id="install-card" hidden><div><h3>Instale o Fé Diária</h3><span class="muted small">Ele fica na tela inicial, como um aplicativo.</span></div><button class="chip fill" type="button" id="install-btn">Instalar</button></div>
 
+  <div class="cookie-aviso" id="cookie-aviso" role="dialog" aria-labelledby="cookie-titulo" hidden>
+    <p><b id="cookie-titulo">Cookies e anúncios</b></p>
+    <p>O Fé Diária é gratuito e se mantém com anúncios do Google. Com a sua permissão, o Google usa cookies para mostrar anúncios de acordo com os seus interesses. Se recusar, os anúncios continuam, mas sem personalização. Saiba mais na <a href="privacidade.html">Política de Privacidade</a>.</p>
+    <div class="act"><button class="chip" type="button" id="cookie-recusar">Recusar</button><button class="chip fill" type="button" id="cookie-aceitar">Aceitar</button></div>
+  </div>
+
   <footer>Notícias, liturgia e santo do dia atualizados todas as manhãs a partir de vaticannews.va, padrereginaldomanzotti.com.br e evangelizarepreciso.com.br. Toque em um item para abri-lo no site de origem.
-    <div class="links-legais"><a href="sobre.html">Sobre</a><a href="privacidade.html">Privacidade</a><a href="contato.html">Contato</a><a href="https://casadavochica.com.br/">Casa da Vó Chica</a></div></footer>
+    <div class="links-legais"><a href="sobre.html">Sobre</a><a href="privacidade.html">Privacidade</a><a href="contato.html">Contato</a><button type="button" id="cookie-pref">Preferências de cookies</button><a href="https://casadavochica.com.br/">Casa da Vó Chica</a></div></footer>
 </div>
 
 <script>
@@ -1152,12 +1160,29 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
   $("tema-btn").addEventListener("click",()=>{tema=TEMAS[(TEMAS.indexOf(tema)+1)%TEMAS.length];aplicaTema();});
   aplicaTema();
 
-  // ---------- Anúncio (aparece só depois de configurar o AdSense) ----------
+  // ---------- Anúncios e consentimento (LGPD) ----------
   const ADSENSE_CLIENT="";   // ex.: "ca-pub-1234567890123456"
   const ADSENSE_SLOT="";     // ex.: "1234567890"
-  if(ADSENSE_CLIENT&&ADSENSE_SLOT){const slot=$("ad-slot");slot.hidden=false;const ins=document.createElement("ins");ins.className="adsbygoogle";ins.style.display="block";
+  const CONS_KEY="fe-consentimento";
+  function lerConsentimento(){try{const c=JSON.parse(localStorage.getItem(CONS_KEY)||"null");return c&&(c.escolha==="aceito"||c.escolha==="recusado")?c.escolha:null;}catch(e){return null;}}
+  function gravarConsentimento(escolha){try{localStorage.setItem(CONS_KEY,JSON.stringify({escolha,em:new Date().toISOString(),versao:1}));}catch(e){}}
+  function carregarAnuncios(escolha){
+    if(!ADSENSE_CLIENT||!ADSENSE_SLOT||window.__anunciosCarregados)return;window.__anunciosCarregados=true;
+    window.adsbygoogle=window.adsbygoogle||[];
+    if(escolha!=="aceito")window.adsbygoogle.requestNonPersonalizedAds=1;   // sem consentimento: só anúncios não personalizados
+    const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";
+    sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+encodeURIComponent(ADSENSE_CLIENT);document.head.appendChild(sc);
+    const slot=$("ad-slot");slot.hidden=false;const ins=document.createElement("ins");ins.className="adsbygoogle";ins.style.display="block";
     ins.setAttribute("data-ad-client",ADSENSE_CLIENT);ins.setAttribute("data-ad-slot",ADSENSE_SLOT);ins.setAttribute("data-ad-format","auto");ins.setAttribute("data-full-width-responsive","true");slot.appendChild(ins);
-    try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}}
+    try{window.adsbygoogle.push({});}catch(e){}}
+  const aviso=$("cookie-aviso");
+  function escolher(escolha){const antes=lerConsentimento();gravarConsentimento(escolha);aviso.hidden=true;
+    if(window.__anunciosCarregados&&antes!==escolha)location.reload();else carregarAnuncios(escolha);}
+  $("cookie-aceitar").addEventListener("click",()=>escolher("aceito"));
+  $("cookie-recusar").addEventListener("click",()=>escolher("recusado"));
+  $("cookie-pref").addEventListener("click",()=>{aviso.hidden=false;$("cookie-aceitar").focus();});
+  if(ADSENSE_CLIENT&&ADSENSE_SLOT){const c=lerConsentimento();if(c)carregarAnuncios(c);else aviso.hidden=false;}
+  else $("cookie-pref").hidden=true;
 
   // ---------- Instalação e funcionamento offline ----------
   if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}
