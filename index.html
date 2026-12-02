@@ -158,6 +158,7 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
 .radio-bar{display:flex;align-items:center;gap:12px}
 .radio-bar button.playbtn{width:52px;height:52px;border-radius:50%;border:0;background:#C9A227;color:#13224A;font-size:1.3rem;cursor:pointer;flex:none}
 .ad-slot{margin-block:18px;min-height:0;text-align:center}
+.ad-slot:has(ins[data-ad-status="unfilled"]){display:none}
 .ad-slot .ad-label{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .links-legais{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
 .links-legais a{color:var(--muted)}
@@ -1162,8 +1163,10 @@ body{margin:0;padding-top:max(12px,env(safe-area-inset-top))}
   aplicaTema();
 
   // ---------- Anúncios e consentimento (LGPD) ----------
-  const ADSENSE_CLIENT="";   // ex.: "ca-pub-1234567890123456"
-  const ADSENSE_SLOT="";     // ex.: "1234567890"
+  // Para ligar os anúncios depois da aprovação do AdSense, troque false por true na linha abaixo.
+  const ANUNCIOS_LIGADOS=false;
+  const ADSENSE_CLIENT=ANUNCIOS_LIGADOS?"ca-pub-8428391155912036":"";
+  const ADSENSE_SLOT=ANUNCIOS_LIGADOS?"1462566840":"";
   const CONS_KEY="fe-consentimento";
   function lerConsentimento(){try{const c=JSON.parse(localStorage.getItem(CONS_KEY)||"null");return c&&(c.escolha==="aceito"||c.escolha==="recusado")?c.escolha:null;}catch(e){return null;}}
   function gravarConsentimento(escolha){try{localStorage.setItem(CONS_KEY,JSON.stringify({escolha,em:new Date().toISOString(),versao:1}));}catch(e){}}
