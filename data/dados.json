@@ -1,104 +1,104 @@
 {
- "geradoEm": "2026-12-03T10:42:30Z",
+ "geradoEm": "2026-12-04T07:15:53Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-03T10:42:21Z",
+   "atualizadoEm": "2026-12-04T07:15:44Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "Pontifícia Academia de Teologia, apelo aos governos para regulamentar a Internet",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pontificia-academia-teologia-pede-regras-regulamentar-internet.html",
+     "data": "2026-12-03T18:20:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Já está disponível a revista em português de dezembro do L'Osservatore Romano",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/revista-em-portugues-dezembro-l-osservatore-romano-2026.html",
+     "data": "2026-12-03T15:32:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Imaculada Conceição: homenagem no dia 8 de dezembro com o Papa Leão XIV",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/imaculada-conceicao-homenagem-papa-leao-xiv-praca-espanha-roma.html",
+     "data": "2026-12-03T14:35:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Na OSCE, Santa Sé pede que a diplomacia prevaleça sobre a lógica da força",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/arcebispo-paul-gallagher-discurso-osce-guerra-multilateralismo.html",
+     "data": "2026-12-03T14:14:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Papa aos judeus espanhóis: trabalhar pela paz, os povos constituem uma só comunidade",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-aos-judeus-espanhois-trabalhar-pela-paz.html",
+     "data": "2026-12-03T13:01:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Leão XIV: não renunciar ao projeto educacional centrado em Cristo",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-uniao-mundial-professores-catolicos-vaticano-2026.html",
+     "data": "2026-12-03T12:57:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Terra Santa: apelo à paz do padre Faltas no Parlamento Europeu",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/terra-santa-apelo-paz-padre-faltas-parlamento-europeu.html",
+     "data": "2026-12-03T12:51:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Cabo Verde. SDC da Diocese de Mindelo se retira para estar com Deus",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-cabo-verde-diocese-mindelo-pastoral-retiro-oracao.html",
+     "data": "2026-12-03T11:48:12Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Relatório Tutela de menores: um “exercício de verdade” em diálogo com as vítimas",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/tutela-menores-coletiva-imprensa-apresentacao-relatorio.html",
+     "data": "2026-12-03T11:30:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Centro comercial atingido em Kiev e em Kharkiv distrito industrial",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataques-russos-centro-comercial-kiev-kharkiv-industrias.html",
+     "data": "2026-12-03T11:29:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Tutela de menores: «Não separar a justiça da verdade». A escuta da vida consagrada",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/terceiro-relatorio-anual-politicas-procedimento-protecao-menores.html",
+     "data": "2026-12-03T11:00:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Verny: estamos empenhados em remover os obstáculos à verdade",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/arcebispo-thibault-verny-comisao-tutela-menores-relatorio.html",
+     "data": "2026-12-03T11:00:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Em Gaza, o inverno de gelo e lama. MSF: suspender o bloqueio à entrada de ajuda humanitária",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-msf-inverno-criancas-doencas-bloquei-ajudas-israel.html",
+     "data": "2026-12-03T10:26:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Por que o presépio é importante e atual hoje?",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/por-que-o-presepio-e-importante-e-atual-hoje.html",
+     "data": "2026-12-03T09:39:00Z",
+     "secao": "Igreja"
+    },
     {
      "titulo": "Lia de Freitas: \"Ceará Sem Fome\" conjuga assistência, economia local e dignidade",
      "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/lia-freitas-ceara-sem-fome-assistencia-economia.html",
      "data": "2026-12-03T08:34:00Z",
      "secao": "Vaticano"
-    },
-    {
-     "titulo": "Padre Pasolini: «Deus age por meio das mulheres; é preciso valorizar seu papel»",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pe-roberto-pasolini-meditacoes-advento-2026-mulheres-entrevista.html",
-     "data": "2026-12-03T08:00:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Ataques russos deixam ao menos 24 mortos na Ucrânia",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-guerra-ataques-russos-mortos-kiev-kharkiv-teatro-opera.html",
-     "data": "2026-12-03T07:37:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Evangelho de 3 de dezembro",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-03-dezembro-2026-dom-mario-spaki.html",
-     "data": "2026-12-03T07:30:00Z",
-     "secao": "Evangelho"
-    },
-    {
-     "titulo": "Centro Loyola disponibiliza Guia Pastoral de Inteligência Artificial",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/centro-loyola-disponibiliza-pastoral-inteligencia-artificial.html",
-     "data": "2026-12-03T07:00:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Cultura da Vida: a encarnação de Cristo e a dignidade da vida humana",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cultura-vida-evangelium-vitae-bento-xiv-encarnacao-advento-jesus.html",
-     "data": "2026-12-03T05:15:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Nampula lança nova Carta Pastoral e reforça apelo à autossustentabilidade da Igreja",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-mocambique-bispo-autossustentabilidade-bispos-pertenca.html",
-     "data": "2026-12-02T15:32:07Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Moçambique. Inhambane abre novo ano litúrgico com ordenação de dois sacerdotes",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-igreja-vocacoes-ordenacao-sacerdotal-nuncio-bispo.html",
-     "data": "2026-12-02T14:40:00Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "São Pedro: em 7 de dezembro, acendimento da árvore e inauguração do presépio",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/arvore-de-natal-praca-sao-pedro-governatorado-cidade-do-vaticano.html",
-     "data": "2026-12-02T14:10:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Numa garrafa, a dor de um povo: azeite produzido por cristãos palestinos é entregue ao Papa",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cisjordania-oleo-cristaos-palestinos-perseguicao-papa-leao-xiv.html",
-     "data": "2026-12-02T13:17:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "“Estes ataques são uma ameaça existencial”, diz pároco de Taybeh",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cisjordania-ataques-igrejas-colonos-israelenses-liberdade-religi.html",
-     "data": "2026-12-02T13:12:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Parolin na ULSA: no Vaticano, a comunidade de trabalho deve testemunhar a unidade, não as divisões",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/parolin-ulsa-funcionarios-vaticano-servico-santa-se.html",
-     "data": "2026-12-02T12:08:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Reabertura da Igreja da Venerável Ordem Terceira de Nossa Senhora da Conceição e Boa Morte",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reabertura-igreja-veneravel-ordem-terceira-nossa-senhora.html",
-     "data": "2026-12-02T11:25:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Leão XIV agradece os quase 40 anos de ajuda polonesa às Igreja do leste europeu",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-agradece-40-anos-ajuda-polonesa-igrejas-paises-ex-urss.html",
-     "data": "2026-12-02T11:14:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Cisjordânia, Parolin: solidários aos cristãos da Terra Santa nesta grande provação",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cisjordania-parolin-proximidade-cristaos-terra-santa.html",
-     "data": "2026-12-02T11:10:00Z",
-     "secao": "Vaticano"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-03T10:42:23Z",
+   "atualizadoEm": "2026-12-04T07:15:46Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-03",
-  "celebracao": "Quinta-feira da 1ª Semana do Advento",
+  "data": "2026-12-04",
+  "celebracao": "Sexta-feira da 1ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 26,1-6"
+    "ref": "Livro do Profeta Isaías 29,17-24"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 7,21.24-27"
+    "ref": "Mateus 9,27-31"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1a-semana-do-advento-quinta-feira-3-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-03T10:42:26Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1a-semana-do-advento-sexta-feira-4-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-04T07:15:49Z"
  },
  "santo": {
-  "data": "2026-12-03",
-  "nome": "S. Francisco Xavier, presbítero jesuíta, evangelizador das Índias, padroeiro das Missões",
-  "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/03.html",
-  "atualizadoEm": "2026-12-03T10:42:26Z"
+  "data": "2026-12-04",
+  "nome": "S. João Damasceno, presbítero e doutor da Igreja",
+  "resumo": "Também lembrados hoje: S. Bárbara, mártir.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/04.html",
+  "atualizadoEm": "2026-12-04T07:15:49Z"
  },
  "catequese": {
-  "data": "2026-12-03",
+  "data": "2026-12-04",
   "parte": "A profissão da fé",
-  "tema": "Por que buscamos a Deus?",
-  "texto": "O Catecismo começa lembrando que o desejo de Deus está inscrito no coração de toda pessoa, porque fomos criados por Ele e para Ele. Por isso, mesmo quem não conhece a fé sente sede de sentido, de amor e de eternidade. Só em Deus o ser humano encontra a verdade e a felicidade que procura.",
-  "cic": "CIC 27-30",
-  "pergunta": "Que inquietações do seu coração podem ser, na verdade, sede de Deus?",
+  "tema": "Deus se revela",
+  "texto": "Deus não ficou distante: Ele mesmo se deu a conhecer à humanidade, aos poucos, por palavras e acontecimentos. Falou aos patriarcas e aos profetas e, por fim, revelou-se plenamente em Jesus Cristo, sua Palavra feita carne. Em Cristo, Deus disse tudo o que precisamos saber para nos salvar.",
+  "cic": "CIC 50-53",
+  "pergunta": "Em que momentos da sua vida você percebeu Deus falando com você?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-03",
+    "parte": "A profissão da fé",
+    "tema": "Por que buscamos a Deus?",
+    "texto": "O Catecismo começa lembrando que o desejo de Deus está inscrito no coração de toda pessoa, porque fomos criados por Ele e para Ele. Por isso, mesmo quem não conhece a fé sente sede de sentido, de amor e de eternidade. Só em Deus o ser humano encontra a verdade e a felicidade que procura.",
+    "cic": "CIC 27-30",
+    "pergunta": "Que inquietações do seu coração podem ser, na verdade, sede de Deus?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-03T10:42:26Z"
+   },
    {
     "data": "2026-12-02",
     "parte": "A oração cristã",
@@ -305,38 +315,28 @@
     "pergunta": "Como você se prepara para receber a comunhão?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
     "atualizadoEm": "2026-11-20T17:19:17Z"
-   },
-   {
-    "data": "2026-11-19",
-    "parte": "A celebração do mistério cristão",
-    "tema": "A Crisma",
-    "texto": "Na Confirmação, ou Crisma, o batizado recebe a plenitude do Espírito Santo, como os apóstolos em Pentecostes. Ela fortalece a união com Cristo e com a Igreja e dá força especial para testemunhar a fé. É por isso chamada de sacramento da maturidade cristã.",
-    "cic": "CIC 1285-1321",
-    "pergunta": "Em que ambiente você é chamado a testemunhar a fé com mais coragem?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
-    "atualizadoEm": "2026-11-19T17:41:43Z"
    }
   ],
-  "atualizadoEm": "2026-12-03T10:42:26Z"
+  "atualizadoEm": "2026-12-04T07:15:49Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
-  "data": "2026-11-29",
+  "data": "2026-12-06",
   "versoes": [
    {
-    "nome": "Ano B - nº 01 - 1º Domingo do Advento (Assembléia)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6963f1657da1fd3|24cddaR33eb|4|2dcf7e"
+    "nome": "Ano B - nº 02 - 2º Domingo do Advento (Assembléia)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf0e"
    },
    {
-    "nome": "Ano B - nº 01 - 1º Domingo do Advento (Celular)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6963f1657da1fd3|24cddaR33eb|4|2dcf8e"
+    "nome": "Ano B - nº 02 - 2º Domingo do Advento (Celular)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf1e"
    },
    {
-    "nome": "Ano B - nº 01 - 1º Domingo do Advento (Celebrante)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6963f1657da1fd3|24cddaR33eb|4|2dcf9e"
+    "nome": "Ano B - nº 02 - 2º Domingo do Advento (Celebrante)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf2e"
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-11-29T17:11:37Z"
+  "atualizadoEm": "2026-12-04T07:15:53Z"
  }
 }
