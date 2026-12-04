@@ -1,106 +1,110 @@
 {
- "geradoEm": "2026-12-04T07:15:53Z",
+ "geradoEm": "2026-12-04T17:27:43Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-04T07:15:44Z",
+   "atualizadoEm": "2026-12-04T17:27:34Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Pontifícia Academia de Teologia, apelo aos governos para regulamentar a Internet",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pontificia-academia-teologia-pede-regras-regulamentar-internet.html",
-     "data": "2026-12-03T18:20:00Z",
-     "secao": "Vaticano"
+     "titulo": "Emergência climática na Faixa de Gaza coloca 2 milhões de pessoas deslocadas em risco",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-emergencia-humanitaria-onu-chuvas-intensas-deslocados-risco.html",
+     "data": "2026-12-04T16:15:00Z",
+     "secao": "Mundo"
     },
     {
-     "titulo": "Já está disponível a revista em português de dezembro do L'Osservatore Romano",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/revista-em-portugues-dezembro-l-osservatore-romano-2026.html",
-     "data": "2026-12-03T15:32:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Imaculada Conceição: homenagem no dia 8 de dezembro com o Papa Leão XIV",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/imaculada-conceicao-homenagem-papa-leao-xiv-praca-espanha-roma.html",
-     "data": "2026-12-03T14:35:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Na OSCE, Santa Sé pede que a diplomacia prevaleça sobre a lógica da força",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/arcebispo-paul-gallagher-discurso-osce-guerra-multilateralismo.html",
-     "data": "2026-12-03T14:14:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Papa aos judeus espanhóis: trabalhar pela paz, os povos constituem uma só comunidade",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-aos-judeus-espanhois-trabalhar-pela-paz.html",
-     "data": "2026-12-03T13:01:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Leão XIV: não renunciar ao projeto educacional centrado em Cristo",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-uniao-mundial-professores-catolicos-vaticano-2026.html",
-     "data": "2026-12-03T12:57:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Terra Santa: apelo à paz do padre Faltas no Parlamento Europeu",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/terra-santa-apelo-paz-padre-faltas-parlamento-europeu.html",
-     "data": "2026-12-03T12:51:00Z",
+     "titulo": "O empresário argentino Enrique Shaw, será beatificado em abril de 2027",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/empresario-argentino-enrique-shaw-beatificado-abril.html",
+     "data": "2026-12-04T15:50:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Cabo Verde. SDC da Diocese de Mindelo se retira para estar com Deus",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-cabo-verde-diocese-mindelo-pastoral-retiro-oracao.html",
-     "data": "2026-12-03T11:48:12Z",
+     "titulo": "Armas nucleares: assinada declaração inter-religiosa para “escolher a vida”",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/hiroshima-cem-anos-depois-ultima-bomba.html",
+     "data": "2026-12-04T15:38:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "O tempo de preparação ao Natal e a visão de Maria em Tertuliano e em Orígenes",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/tempo-preparacao-natal-visao-maria-tertuliano.html",
+     "data": "2026-12-04T15:35:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Santuário Cristo Redentor leva presépio com a cara do Brasil à exposição internacional",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santuario-cristo-redentor-presepio-brasil-vaticano.html",
+     "data": "2026-12-04T15:04:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Diocese de Santiago de Cabo Verde: Caritas em formação sobre dignidade humana",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-caritas-dignidade-familias-solidariedade-dialogo.html",
+     "data": "2026-12-04T14:59:33Z",
      "secao": "África"
     },
     {
-     "titulo": "Relatório Tutela de menores: um “exercício de verdade” em diálogo com as vítimas",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/tutela-menores-coletiva-imprensa-apresentacao-relatorio.html",
-     "data": "2026-12-03T11:30:00Z",
+     "titulo": "Em 12 de dezembro, o encontro do Papa com os sacerdotes italianos",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-encontro-sacerdotes-italia-12-dezembro.html",
+     "data": "2026-12-04T14:43:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "O Concerto com os Pobres, uma música que vem do coração e restitui a dignidade",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/concerto-pobres-vaticano-papa-leao-jennifer-hudson.html",
+     "data": "2026-12-04T13:34:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Centro comercial atingido em Kiev e em Kharkiv distrito industrial",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataques-russos-centro-comercial-kiev-kharkiv-industrias.html",
-     "data": "2026-12-03T11:29:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Tutela de menores: «Não separar a justiça da verdade». A escuta da vida consagrada",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/terceiro-relatorio-anual-politicas-procedimento-protecao-menores.html",
-     "data": "2026-12-03T11:00:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Verny: estamos empenhados em remover os obstáculos à verdade",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/arcebispo-thibault-verny-comisao-tutela-menores-relatorio.html",
-     "data": "2026-12-03T11:00:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Em Gaza, o inverno de gelo e lama. MSF: suspender o bloqueio à entrada de ajuda humanitária",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-msf-inverno-criancas-doencas-bloquei-ajudas-israel.html",
-     "data": "2026-12-03T10:26:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Por que o presépio é importante e atual hoje?",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/por-que-o-presepio-e-importante-e-atual-hoje.html",
-     "data": "2026-12-03T09:39:00Z",
+     "titulo": "Horror em Moçambique: dois cristãos decapitados",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/mocambique-dois-cristaos-decapitados.html",
+     "data": "2026-12-04T13:07:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Lia de Freitas: \"Ceará Sem Fome\" conjuga assistência, economia local e dignidade",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/lia-freitas-ceara-sem-fome-assistencia-economia.html",
-     "data": "2026-12-03T08:34:00Z",
+     "titulo": "Iêmen: escalada dos combates entre Riad e Hutis deixa 430 mil deslocados",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/iemen-escalada-combates-quase-500-mil-deslocados.html",
+     "data": "2026-12-04T13:04:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Famílias monoparentais: um chamado a repensar o acolhimento pastoral",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/familias-monoparentais-chamado-repensar-acolhimento-pastoral.html",
+     "data": "2026-12-04T13:02:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Sínodo, novas datas para a Assembleia Eclesial: de 24 de janeiro a 4 de fevereiro de 2029",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/sinodo-novas-datas-assembleia-eclesial-2029.html",
+     "data": "2026-12-04T12:21:00Z",
      "secao": "Vaticano"
+    },
+    {
+     "titulo": "Patriarcas de Antioquia dos Sírios e da Cilícia dos Armênios são destituídos pelos sínodos",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/patriarcas-antioquia-sirios-cilicia-armenios-destituidos-sinodos.html",
+     "data": "2026-12-04T11:03:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Cinco funcionários morrem em acidente em instalação nuclear russa de Sarov",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/russia-acidente-centro-pesquisa-nuclear-sarov.html",
+     "data": "2026-12-04T10:30:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Advento: Tempo para esperançar e “recriançar” a vida",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/advento-tempo-esperancar-recriancar-vida.html",
+     "data": "2026-12-04T09:23:00Z",
+     "secao": "Igreja"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-04T07:15:46Z",
+   "atualizadoEm": "2026-12-04T17:27:37Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "Associação Evangelizar altera local do Natal Solidário 2026 para Ópera de Arame em função da previsão de fortes chuvas",
+     "link": "https://padrereginaldomanzotti.com.br/blog/associacao-evangelizar-altera-local-do-natal-solidario-2026-para-opera-de-arame-em-funcao-da-previsao-de-fortes-chuvas/"
+    },
     {
      "titulo": "Advento: tempo de vigilância e conversão",
      "link": "https://padrereginaldomanzotti.com.br/blog/advento-tempo-de-vigilancia-e-conversao/"
@@ -136,10 +140,6 @@
     {
      "titulo": "Comunhão dos Santos: Um Só Corpo, Uma Só Igreja",
      "link": "https://padrereginaldomanzotti.com.br/blog/comunhao-dos-santos-um-so-corpo-uma-so-igreja/"
-    },
-    {
-     "titulo": "O maior evento católico do Brasil reúne fé, música e oração em Fortaleza",
-     "link": "https://padrereginaldomanzotti.com.br/blog/o-maior-evento-catolico-do-brasil-reune-fe-musica-e-oracao-em-fortaleza/"
     }
    ]
   }
@@ -337,6 +337,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-04T07:15:53Z"
+  "atualizadoEm": "2026-12-04T17:27:43Z"
  }
 }
