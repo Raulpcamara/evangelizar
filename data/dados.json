@@ -1,10 +1,58 @@
 {
- "geradoEm": "2026-12-04T17:27:43Z",
+ "geradoEm": "2026-12-05T17:31:19Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-04T17:27:34Z",
+   "atualizadoEm": "2026-12-05T17:31:12Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "Em Taubaté, Casa de Saúde Nossa Senhora dos Raros inaugura nova unidade",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/taubate-casa-saude-nossa-senhora-raros-inaugura-nova-unidade.html",
+     "data": "2026-12-05T14:36:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "O Papa: o encontro com os mais necessitados, uma forma concreta de viver o Natal",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-concerto-pobres-musica-necessitados.html",
+     "data": "2026-12-05T12:08:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Mario Pinto de Andrade e a Cultura como essência operativa da libertação",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mario-pinto-andrade-cultura-essencia-operativa-libertacao.html",
+     "data": "2026-12-05T10:39:00Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Nossa Senhora de Nagasaki em Los Alamos: uma peregrinação pela paz",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/nossa-senhora-nagasaki-bomba-atomica-eua-igreja-cristaos-japao.html",
+     "data": "2026-12-05T08:27:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Leão XIV: refletir sobre São Turíbio para responder aos desafios do nosso tempo",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telegrama-gregoriana-dia-sao-turibio.html",
+     "data": "2026-12-05T08:01:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Antonio Cardoso na Canção e a Prece: O Profeta",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-profeta.html",
+     "data": "2026-12-05T07:00:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Reflexão para o Segundo Domingo do Advento",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-segundo-domingo-advento.html",
+     "data": "2026-12-05T07:00:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Cárceres, simpósio da Caritas de Roma: da cultura da rejeição à cultura do cuidado",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/simposio-pastoral-carceraria-caritas-diocese-de-roma-pe-bonaiuto.html",
+     "data": "2026-12-04T18:10:00Z",
+     "secao": "Igreja"
+    },
     {
      "titulo": "Emergência climática na Faixa de Gaza coloca 2 milhões de pessoas deslocadas em risco",
      "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-emergencia-humanitaria-onu-chuvas-intensas-deslocados-risco.html",
@@ -46,59 +94,11 @@
      "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-encontro-sacerdotes-italia-12-dezembro.html",
      "data": "2026-12-04T14:43:00Z",
      "secao": "Papa"
-    },
-    {
-     "titulo": "O Concerto com os Pobres, uma música que vem do coração e restitui a dignidade",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/concerto-pobres-vaticano-papa-leao-jennifer-hudson.html",
-     "data": "2026-12-04T13:34:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Horror em Moçambique: dois cristãos decapitados",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/mocambique-dois-cristaos-decapitados.html",
-     "data": "2026-12-04T13:07:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Iêmen: escalada dos combates entre Riad e Hutis deixa 430 mil deslocados",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/iemen-escalada-combates-quase-500-mil-deslocados.html",
-     "data": "2026-12-04T13:04:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Famílias monoparentais: um chamado a repensar o acolhimento pastoral",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/familias-monoparentais-chamado-repensar-acolhimento-pastoral.html",
-     "data": "2026-12-04T13:02:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Sínodo, novas datas para a Assembleia Eclesial: de 24 de janeiro a 4 de fevereiro de 2029",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/sinodo-novas-datas-assembleia-eclesial-2029.html",
-     "data": "2026-12-04T12:21:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Patriarcas de Antioquia dos Sírios e da Cilícia dos Armênios são destituídos pelos sínodos",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/patriarcas-antioquia-sirios-cilicia-armenios-destituidos-sinodos.html",
-     "data": "2026-12-04T11:03:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Cinco funcionários morrem em acidente em instalação nuclear russa de Sarov",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/russia-acidente-centro-pesquisa-nuclear-sarov.html",
-     "data": "2026-12-04T10:30:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Advento: Tempo para esperançar e “recriançar” a vida",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/advento-tempo-esperancar-recriancar-vida.html",
-     "data": "2026-12-04T09:23:00Z",
-     "secao": "Igreja"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-04T17:27:37Z",
+   "atualizadoEm": "2026-12-05T17:31:14Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-04",
-  "celebracao": "Sexta-feira da 1ª Semana do Advento",
+  "data": "2026-12-05",
+  "celebracao": "Sábado da 1ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 29,17-24"
+    "ref": "Livro do Profeta Isaías 30,19-21.23-26"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 9,27-31"
+    "ref": "Mateus 9,35-10,1.6-8"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1a-semana-do-advento-sexta-feira-4-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-04T07:15:49Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1a-semana-do-advento-sabado-5-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-05T17:31:16Z"
  },
  "santo": {
-  "data": "2026-12-04",
-  "nome": "S. João Damasceno, presbítero e doutor da Igreja",
-  "resumo": "Também lembrados hoje: S. Bárbara, mártir.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/04.html",
-  "atualizadoEm": "2026-12-04T07:15:49Z"
+  "data": "2026-12-05",
+  "nome": "S. Sabas, abade",
+  "resumo": "",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/05.html",
+  "atualizadoEm": "2026-12-05T17:31:16Z"
  },
  "catequese": {
-  "data": "2026-12-04",
+  "data": "2026-12-05",
   "parte": "A profissão da fé",
-  "tema": "Deus se revela",
-  "texto": "Deus não ficou distante: Ele mesmo se deu a conhecer à humanidade, aos poucos, por palavras e acontecimentos. Falou aos patriarcas e aos profetas e, por fim, revelou-se plenamente em Jesus Cristo, sua Palavra feita carne. Em Cristo, Deus disse tudo o que precisamos saber para nos salvar.",
-  "cic": "CIC 50-53",
-  "pergunta": "Em que momentos da sua vida você percebeu Deus falando com você?",
+  "tema": "Tradição e Sagrada Escritura",
+  "texto": "A Revelação de Deus chega até nós por dois caminhos unidos entre si: a Sagrada Escritura e a Tradição viva da Igreja. Ambas brotam da mesma fonte e formam um só tesouro da fé. Cabe ao Magistério, isto é, ao Papa e aos bispos em comunhão com ele, interpretá-las fielmente.",
+  "cic": "CIC 80-95",
+  "pergunta": "Você tem lido a Bíblia em comunhão com a Igreja, por exemplo seguindo as leituras da missa?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-04",
+    "parte": "A profissão da fé",
+    "tema": "Deus se revela",
+    "texto": "Deus não ficou distante: Ele mesmo se deu a conhecer à humanidade, aos poucos, por palavras e acontecimentos. Falou aos patriarcas e aos profetas e, por fim, revelou-se plenamente em Jesus Cristo, sua Palavra feita carne. Em Cristo, Deus disse tudo o que precisamos saber para nos salvar.",
+    "cic": "CIC 50-53",
+    "pergunta": "Em que momentos da sua vida você percebeu Deus falando com você?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-04T07:15:49Z"
+   },
    {
     "data": "2026-12-03",
     "parte": "A profissão da fé",
@@ -305,19 +315,9 @@
     "pergunta": "Há quanto tempo você não se confessa? O que o impede de procurar esse encontro?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
     "atualizadoEm": "2026-11-21T16:23:53Z"
-   },
-   {
-    "data": "2026-11-20",
-    "parte": "A celebração do mistério cristão",
-    "tema": "A Eucaristia",
-    "texto": "A Eucaristia é fonte e ápice de toda a vida cristã. Nela, Cristo está verdadeiramente presente, com seu Corpo, Sangue, alma e divindade, sob as aparências do pão e do vinho. Na Missa, o sacrifício da cruz se torna presente, e na comunhão recebemos o próprio Senhor.",
-    "cic": "CIC 1322-1419",
-    "pergunta": "Como você se prepara para receber a comunhão?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
-    "atualizadoEm": "2026-11-20T17:19:17Z"
    }
   ],
-  "atualizadoEm": "2026-12-04T07:15:49Z"
+  "atualizadoEm": "2026-12-05T17:31:16Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -337,6 +337,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-04T17:27:43Z"
+  "atualizadoEm": "2026-12-05T17:31:19Z"
  }
 }
