@@ -1,10 +1,52 @@
 {
- "geradoEm": "2026-12-05T17:31:19Z",
+ "geradoEm": "2026-12-06T17:28:52Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-05T17:31:12Z",
+   "atualizadoEm": "2026-12-06T17:28:46Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "O Papa: caminhar juntos para fazer florescer os desertos da cidade",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-santo-eloi-paroquia-advento-roma-periferia-desertos-cidade.html",
+     "data": "2026-12-06T16:30:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa: nenhuma razão justifica violência ou agressão contra a população civil",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-apelo-angelus-guerra-ucrania-chuvas-palestinos-gaza.html",
+     "data": "2026-12-06T11:53:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "A Santa Sé na OEA: liberdade religiosa, fundamento da democracia",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santa-se-oea-liberdade-religiosa-fundamento-democracia.html",
+     "data": "2026-12-06T11:39:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Leão XIV: o Advento nos recorda que somos desejo, expectativa, esperança",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-advento-desejo-expectativa-esperanca-jesus.html",
+     "data": "2026-12-06T11:00:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Jennifer Hudson no Concerto com os Pobres: \"Todos precisamos de esperança\"",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/jennifer-hudson-concerto-com-os-pobres-vaticano-papa-leao.html",
+     "data": "2026-12-06T08:39:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Santo Elói, a paróquia que acolhe Leão XIV neste domingo, 6 de dezembro",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/visita-papa-leao-xiv-parroquia-santo-eligio.html",
+     "data": "2026-12-06T07:11:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "O Papa: a beleza não faz classificações, se oferece a todos na mesma medida",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-concerto-pobres-beleza-oferece-todos-verbo-encarnado.html",
+     "data": "2026-12-05T18:30:00Z",
+     "secao": "Papa"
+    },
     {
      "titulo": "Em Taubaté, Casa de Saúde Nossa Senhora dos Raros inaugura nova unidade",
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/taubate-casa-saude-nossa-senhora-raros-inaugura-nova-unidade.html",
@@ -52,53 +94,11 @@
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/simposio-pastoral-carceraria-caritas-diocese-de-roma-pe-bonaiuto.html",
      "data": "2026-12-04T18:10:00Z",
      "secao": "Igreja"
-    },
-    {
-     "titulo": "Emergência climática na Faixa de Gaza coloca 2 milhões de pessoas deslocadas em risco",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-emergencia-humanitaria-onu-chuvas-intensas-deslocados-risco.html",
-     "data": "2026-12-04T16:15:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "O empresário argentino Enrique Shaw, será beatificado em abril de 2027",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/empresario-argentino-enrique-shaw-beatificado-abril.html",
-     "data": "2026-12-04T15:50:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Armas nucleares: assinada declaração inter-religiosa para “escolher a vida”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/hiroshima-cem-anos-depois-ultima-bomba.html",
-     "data": "2026-12-04T15:38:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "O tempo de preparação ao Natal e a visão de Maria em Tertuliano e em Orígenes",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/tempo-preparacao-natal-visao-maria-tertuliano.html",
-     "data": "2026-12-04T15:35:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Santuário Cristo Redentor leva presépio com a cara do Brasil à exposição internacional",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santuario-cristo-redentor-presepio-brasil-vaticano.html",
-     "data": "2026-12-04T15:04:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Diocese de Santiago de Cabo Verde: Caritas em formação sobre dignidade humana",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-caritas-dignidade-familias-solidariedade-dialogo.html",
-     "data": "2026-12-04T14:59:33Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Em 12 de dezembro, o encontro do Papa com os sacerdotes italianos",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-encontro-sacerdotes-italia-12-dezembro.html",
-     "data": "2026-12-04T14:43:00Z",
-     "secao": "Papa"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-05T17:31:14Z",
+   "atualizadoEm": "2026-12-06T17:28:47Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,51 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-05",
-  "celebracao": "Sábado da 1ª Semana do Advento",
+  "data": "2026-12-06",
+  "celebracao": "2º Domingo do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 30,19-21.23-26"
+    "ref": "Livro do Profeta Isaías 40,1-5.9-11"
+   },
+   {
+    "tipo": "2ª Leitura",
+    "ref": "Segunda Carta de São Pedro 3,8-14"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 9,35-10,1.6-8"
+    "ref": "Marcos 1,1-8"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/1a-semana-do-advento-sabado-5-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-05T17:31:16Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2o-domingo-do-advento-domingo-6-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-06T17:28:50Z"
  },
  "santo": {
-  "data": "2026-12-05",
-  "nome": "S. Sabas, abade",
-  "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/05.html",
-  "atualizadoEm": "2026-12-05T17:31:16Z"
+  "data": "2026-12-06",
+  "nome": "S. Nicolau de Bari, bispo de Mira",
+  "resumo": "Também lembrados hoje: S. Asela, virgem romana.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/06.html",
+  "atualizadoEm": "2026-12-06T17:28:50Z"
  },
  "catequese": {
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "parte": "A profissão da fé",
-  "tema": "Tradição e Sagrada Escritura",
-  "texto": "A Revelação de Deus chega até nós por dois caminhos unidos entre si: a Sagrada Escritura e a Tradição viva da Igreja. Ambas brotam da mesma fonte e formam um só tesouro da fé. Cabe ao Magistério, isto é, ao Papa e aos bispos em comunhão com ele, interpretá-las fielmente.",
-  "cic": "CIC 80-95",
-  "pergunta": "Você tem lido a Bíblia em comunhão com a Igreja, por exemplo seguindo as leituras da missa?",
+  "tema": "O que é a fé?",
+  "texto": "A fé é a resposta pessoal do ser humano a Deus que se revela. É ao mesmo tempo um dom da graça e um ato livre: confiamos em Deus e aceitamos a verdade que Ele nos mostra. A fé não é contrária à razão, e cresce quando é alimentada pela Palavra, pela oração e pela vida em comunidade.",
+  "cic": "CIC 142-165",
+  "pergunta": "O que você tem feito para que a sua fé cresça e não fique parada?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-05",
+    "parte": "A profissão da fé",
+    "tema": "Tradição e Sagrada Escritura",
+    "texto": "A Revelação de Deus chega até nós por dois caminhos unidos entre si: a Sagrada Escritura e a Tradição viva da Igreja. Ambas brotam da mesma fonte e formam um só tesouro da fé. Cabe ao Magistério, isto é, ao Papa e aos bispos em comunhão com ele, interpretá-las fielmente.",
+    "cic": "CIC 80-95",
+    "pergunta": "Você tem lido a Bíblia em comunhão com a Igreja, por exemplo seguindo as leituras da missa?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-05T17:31:16Z"
+   },
    {
     "data": "2026-12-04",
     "parte": "A profissão da fé",
@@ -305,19 +319,9 @@
     "pergunta": "Você conhece alguém doente que poderia receber esse sacramento ou uma visita sua?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
     "atualizadoEm": "2026-11-22T16:39:31Z"
-   },
-   {
-    "data": "2026-11-21",
-    "parte": "A celebração do mistério cristão",
-    "tema": "A Confissão",
-    "texto": "No sacramento da Penitência, também chamado de Reconciliação ou Confissão, Deus perdoa os pecados cometidos depois do Batismo. Ele pede arrependimento sincero, confissão ao sacerdote, absolvição e o cumprimento da penitência. É um encontro com a misericórdia que restaura a paz.",
-    "cic": "CIC 1422-1498",
-    "pergunta": "Há quanto tempo você não se confessa? O que o impede de procurar esse encontro?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
-    "atualizadoEm": "2026-11-21T16:23:53Z"
    }
   ],
-  "atualizadoEm": "2026-12-05T17:31:16Z"
+  "atualizadoEm": "2026-12-06T17:28:50Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -337,6 +341,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-05T17:31:19Z"
+  "atualizadoEm": "2026-12-06T17:28:52Z"
  }
 }
