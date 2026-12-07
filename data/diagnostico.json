@@ -1,40 +1,20 @@
 {
- "em": "2026-12-06T17:28:52Z",
+ "em": "2026-12-07T22:09:35Z",
  "liturgia_linhas": [
   "Confira as leituras bíblicas, o Evangelho, o Salmo e o Santo do dia para abastecer sua alma com fé.",
   "1ª Leitura",
   "Salmo Responsorial",
   "2ª Leitura",
   "Evangelho",
-  "Leitura do Livro do Profeta Isaías 40,1-5.9-11",
+  "Leitura do Livro do Profeta Isaías 35,1-10",
   "Salmo responsorial",
-  "Leitura da Segunda Carta de São Pedro 3,8-14",
   "Aclamação ao Evangelho",
-  "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
-  "1 Início do Evangelho de Jesus Cristo, Filho de Deus."
+  "Proclamação do Evangelho de Jesus Cristo segundo Lucas"
  ],
  "santo_h2": [
-  "S. Nicolau de Bari, bispo de Mira",
-  "S. Asela, virgem romana"
+  "S. Ambrósio, bispo de Milão e doutor da Igreja"
  ],
- "folheto_html_tamanho": 123558,
- "folheto_site_com_erro": false,
- "folheto_links": [
-  {
-   "nome": "Ano B - nº 02 - 2º Domingo do Advento (Assembléia)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf0e"
-  },
-  {
-   "nome": "Ano B - nº 02 - 2º Domingo do Advento (Celular)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf1e"
-  },
-  {
-   "nome": "Ano B - nº 02 - 2º Domingo do Advento (Celebrante)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf2e"
-  }
- ],
- "folheto_linhas_com_data": [
-  "06/12/2026"
- ],
- "folheto_linha_escolhida": "06/12/2026"
+ "folheto_html_tamanho": 121346,
+ "folheto_site_com_erro": true,
+ "folheto_links": []
 }
