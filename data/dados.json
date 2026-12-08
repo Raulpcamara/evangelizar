@@ -1,10 +1,88 @@
 {
- "geradoEm": "2026-12-07T22:09:35Z",
+ "geradoEm": "2026-12-08T20:54:40Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-07T22:09:27Z",
+   "atualizadoEm": "2026-12-08T20:54:32Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "Papa visita a 9ª Mostra Internacional 100 Presépios no Vaticano",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-visita-9-mostra-internacional-100-presepios-vaticano.html",
+     "data": "2026-12-08T17:02:11Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "A súplica de Leão XIV pelos povos que sofrem devido a guerras, fome e pobreza",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-praca-espanha-homenagem-imaculada-conceicao.html",
+     "data": "2026-12-08T15:12:07Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Gaza, padre Romanelli: a água suja destrói tudo, a emergência agora é dupla",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/gaza-padre-romanelli-agua-suja-destroi-tudo-emergencia.html",
+     "data": "2026-12-08T14:12:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Ucrânia: os prédios podem ser reconstruídos, mas a infância não pode ser restituída",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-guerra-criancas-unicef.html",
+     "data": "2026-12-08T12:56:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Leão XIV vai à Praça de Espanha homenagear a Imaculada Conceição",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-angelus-homenagem-imaculada-conceicao-praca-espanha.html",
+     "data": "2026-12-08T11:16:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa: com Maria, aprender a nos libertar daquilo que nos desumaniza",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-imaculada-conceicao-2026.html",
+     "data": "2026-12-08T11:05:42Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Cabo Verde: Concerto Jubilar “50 anos de missão e serviço”",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-jubileu-clero-diocesano-cultura-servico-missao.html",
+     "data": "2026-12-08T09:49:08Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "O caminho dos cristãos no Paquistão na preparação do Natal",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/paquistao-cristaos-advento-promocao-paz-convivencia.html",
+     "data": "2026-12-08T09:22:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Sinos voltam a tocar: esperança de reconstruir a presença cristã no Iraque",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/iraque-sinos-voltam-tocar-cristaos.html",
+     "data": "2026-12-08T09:06:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "De Zagreb a Liubliana, a expectativa e a alegria pela visita do Papa",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/zagreb-liubliana-expectativa-alegria-visita-papa.html",
+     "data": "2026-12-08T08:31:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Quando o frio é usado como arma",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-frio-arma-guerra-russia-ataca-energia-ucrania.html",
+     "data": "2026-12-08T08:19:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Evangelho de 8 de dezembro",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-08-dezembro-2026-dom-mario-spaki.html",
+     "data": "2026-12-08T07:30:00Z",
+     "secao": "Evangelho"
+    },
+    {
+     "titulo": "Reflexão para a Solenidade da Imaculada Conceição",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/solenidade-imaculada-conceicao.html",
+     "data": "2026-12-08T07:30:00Z",
+     "secao": "Igreja"
+    },
     {
      "titulo": "Inaugurados o Presépio e a iluminação da árvore de Natal na Praça São Pedro",
      "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/praca-sao-pedro-inauguracao-presepio-iluminacao-arvore-natal.html",
@@ -12,95 +90,21 @@
      "secao": "Vaticano"
     },
     {
-     "titulo": "Cabo Verde: Faleceu P. Ferreira de Campos, “Padre Santo e pai dos pobres”",
+     "titulo": "Faleceu, na cidade da Praia, P. Ferreira de Campos, “Padre Santo e pai dos pobres”",
      "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-morte-padre-campos-dedicacao-pobres-criancas.html",
      "data": "2026-12-07T16:30:00Z",
      "secao": "África"
-    },
-    {
-     "titulo": "Irmã Smerilli aos bispos da Cerna: que a Igreja seja semente no deserto e acolhida",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mauritania-irma-smerilli-bispos-africa-norte-assembleia.html",
-     "data": "2026-12-07T16:11:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Cúpula Nobel da Paz, apelo final: deter o uso militar da IA",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/nobel-paz-cupula-roma-inteligencia-artificial-armas.html",
-     "data": "2026-12-07T16:06:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Uma cruz com a relíquia de São Filipe Néri, presente da Igreja de Roma ao Papa Leão",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/presente-cruz-peitoral-sao-filipe-neri-papa-igreja-roma-affidato.html",
-     "data": "2026-12-07T15:51:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Moçambique. Dom António Juliasse Ferreira Sandramo novo Arcebispo da Beira",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-igreja-arcebispo-beira-esperanca-imbisa.html",
-     "data": "2026-12-07T15:44:33Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Bispos da Croácia manifestam alegria com visita de Leão XIV em maio de 2027",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/croacia-bispos-reacao-anuncio-confirmacao-viagem-leao-xiv.html",
-     "data": "2026-12-07T15:37:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Leão XIV na Eslovênia: bispos destacam defesa da vida, diálogo e reconciliação",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/eslovenia-bispos-celebram-confirmacao-visita-leao-xiv-maio-2027.html",
-     "data": "2026-12-07T15:08:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Cabo Verde: Ilha de São Nicolau festeja seu padroeiro",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-igreja-padroeiro-sao-nicolau-justica-servico-mulheres.html",
-     "data": "2026-12-07T14:44:38Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Na Solenidade da Imaculada Conceição, inauguração dos 100 presépios",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mostra-cem-presepios-vaticano-imaculada-inauguracao.html",
-     "data": "2026-12-07T14:44:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Sudão do Sul: “proteger os civis e pôr fim à violência”, afirma bispo no Advento",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/igreja-sudao-do-sul-bispo-kussala-advento-violencia-humanidade.html",
-     "data": "2026-12-07T14:42:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Belém se prepara ao Natal para continuar “transmitindo esperança ao mundo”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/belem-terra-santa-natal-esperanca-mundo-2026.html",
-     "data": "2026-12-07T14:29:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Taybeh reza como \"filhos da ressurreição\" na igreja atingida por colonos",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/taybeh-igreja-greco-melquita-primeira-missa-apos-ataques.html",
-     "data": "2026-12-07T14:00:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Leão XIV: a dignidade humana não pode ser sacrificada em nome da guerra",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-mensagem-encontro-ama-jordania-humanity-in-war.html",
-     "data": "2026-12-07T13:24:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Dom António Juliasse F. Sandramo é o novo arcebispo da Beira, em Moçambique",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/antonio-juliasse-ferreira-sandramo-arcebispo-metropolitano-beira.html",
-     "data": "2026-12-07T12:01:00Z",
-     "secao": "Papa"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-07T22:09:30Z",
+   "atualizadoEm": "2026-12-08T20:54:34Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "Amizade de longa data une Padre Reginaldo Manzotti e Thaeme em “Coração de Mãe”",
+     "link": "https://padrereginaldomanzotti.com.br/blog/amizade-de-longa-data-une-padre-reginaldo-manzotti-e-thaeme-em-coracao-de-mae/"
+    },
     {
      "titulo": "Associação Evangelizar altera local do Natal Solidário 2026 para Ópera de Arame em função da previsão de fortes chuvas",
      "link": "https://padrereginaldomanzotti.com.br/blog/associacao-evangelizar-altera-local-do-natal-solidario-2026-para-opera-de-arame-em-funcao-da-previsao-de-fortes-chuvas/"
@@ -136,46 +140,56 @@
     {
      "titulo": "Multidão toma conta da orla de Fortaleza em encontro histórico de fé com Padre Reginaldo Manzotti",
      "link": "https://padrereginaldomanzotti.com.br/blog/multidao-toma-conta-da-orla-de-fortaleza-em-encontro-historico-de-fe-com-padre-reginaldo-manzotti/"
-    },
-    {
-     "titulo": "Comunhão dos Santos: Um Só Corpo, Uma Só Igreja",
-     "link": "https://padrereginaldomanzotti.com.br/blog/comunhao-dos-santos-um-so-corpo-uma-so-igreja/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-07",
-  "celebracao": "Segunda-feira da 2ª Semana do Advento",
+  "data": "2026-12-08",
+  "celebracao": "Terça-feira da 2ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 35,1-10"
+    "ref": "Livro do Gênesis 3,9-15.20"
+   },
+   {
+    "tipo": "2ª Leitura",
+    "ref": "Carta de São Paulo aos Efésios 1,3-6.11-12"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 5,17-26"
+    "ref": "Lucas 1,26-38"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-segunda-feira-7-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-07T22:09:32Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-terca-feira-8-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-08T20:54:37Z"
  },
  "santo": {
-  "data": "2026-12-07",
-  "nome": "S. Ambrósio, bispo de Milão e doutor da Igreja",
+  "data": "2026-12-08",
+  "nome": "S. Eutiquiano papa, no cemitério de Calisto",
   "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/07.html",
-  "atualizadoEm": "2026-12-07T22:09:33Z"
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/08.html",
+  "atualizadoEm": "2026-12-08T20:54:37Z"
  },
  "catequese": {
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "parte": "A profissão da fé",
-  "tema": "Um só Deus em três Pessoas",
-  "texto": "O mistério central da fé cristã é a Santíssima Trindade: um só Deus em três Pessoas distintas, o Pai, o Filho e o Espírito Santo. Não são três deuses, mas um único Deus que é comunhão de amor. Fomos batizados em nome da Trindade e somos chamados a participar dessa comunhão.",
-  "cic": "CIC 232-260",
-  "pergunta": "Quando você faz o sinal da cruz, lembra que está invocando a Trindade?",
+  "tema": "Deus, criador do céu e da terra",
+  "texto": "Deus criou o mundo livremente, por amor, e não por necessidade. Toda a criação é boa e reflete a sabedoria de quem a fez. O ser humano recebeu a missão de cuidar dela, como administrador e não como dono, para a glória de Deus e o bem de todos.",
+  "cic": "CIC 290-301",
+  "pergunta": "Que gesto concreto você pode fazer esta semana para cuidar da criação?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-07",
+    "parte": "A profissão da fé",
+    "tema": "Um só Deus em três Pessoas",
+    "texto": "O mistério central da fé cristã é a Santíssima Trindade: um só Deus em três Pessoas distintas, o Pai, o Filho e o Espírito Santo. Não são três deuses, mas um único Deus que é comunhão de amor. Fomos batizados em nome da Trindade e somos chamados a participar dessa comunhão.",
+    "cic": "CIC 232-260",
+    "pergunta": "Quando você faz o sinal da cruz, lembra que está invocando a Trindade?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-07T22:09:33Z"
+   },
    {
     "data": "2026-12-06",
     "parte": "A profissão da fé",
@@ -305,38 +319,32 @@
     "pergunta": "Como a sua família pode se tornar mais uma pequena Igreja, com oração e perdão?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
     "atualizadoEm": "2026-11-24T19:44:00Z"
-   },
-   {
-    "data": "2026-11-23",
-    "parte": "A celebração do mistério cristão",
-    "tema": "O sacramento da Ordem",
-    "texto": "Pela Ordem, Cristo continua a cuidar do seu povo por meio de bispos, presbíteros e diáconos. Eles são consagrados para servir a Igreja anunciando a Palavra, celebrando os sacramentos e guiando a comunidade. É um ministério de serviço, não de poder.",
-    "cic": "CIC 1536-1600",
-    "pergunta": "Você tem rezado pelos padres da sua paróquia e pelas vocações?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
-    "atualizadoEm": "2026-11-23T20:35:57Z"
    }
   ],
-  "atualizadoEm": "2026-12-07T22:09:33Z"
+  "atualizadoEm": "2026-12-08T20:54:37Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
-  "data": "2026-12-06",
+  "data": "2026-12-08",
   "versoes": [
    {
-    "nome": "Ano B - nº 02 - 2º Domingo do Advento (Assembléia)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf0e"
+    "nome": "Ano B - nº 03 - Imaculada Conceição de Nossa Senhora (Assembléia)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf3e"
    },
    {
-    "nome": "Ano B - nº 02 - 2º Domingo do Advento (Celular)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf1e"
+    "nome": "Ano B - nº 03 - Imaculada Conceição de Nossa Senhora (Celular)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf4e"
    },
    {
-    "nome": "Ano B - nº 02 - 2º Domingo do Advento (Celebrante)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf2e"
+    "nome": "Ano B - nº 03 - Imaculada Conceição de Nossa Senhora (Celebrante)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf5e"
+   },
+   {
+    "nome": "Ano B - nº 04 - 3º Domingo do Advento (Assembléia)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf6e"
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-06T17:28:52Z"
+  "atualizadoEm": "2026-12-08T20:54:40Z"
  }
 }
