@@ -1,104 +1,104 @@
 {
- "geradoEm": "2026-12-09T23:43:52Z",
+ "geradoEm": "2026-12-11T02:01:58Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-09T23:43:43Z",
+   "atualizadoEm": "2026-12-11T02:01:50Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Peru: Igreja faz apelo por solidariedade às vítimas das inundações",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/peru-apelo-cardeal-castillo-igreja-vitimas-inundacoes-caritas.html",
-     "data": "2026-12-09T17:26:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Papa Leão: a migração \"não se trata de estatísticas, mas de indivíduos e suas famílias\"",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-migracao-nao-estatisticas-individuos-familias.html",
-     "data": "2026-12-09T17:16:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Parolin: a força da Europa reside em seus princípios de democracia e solidariedade",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-parolin-eleicoes-europa-paz-direito-forca-lumsa.html",
-     "data": "2026-12-09T15:01:00Z",
+     "titulo": "Vatican Media e AF Films ampliam colaboração com \"Investigating Jesus\"",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vatican-media-af-films-ampliam-colaboracao-investigating-jesus.html",
+     "data": "2026-12-10T17:18:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Quando a beleza rima com caridade: a Natividade na arte",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/quando-beleza-rima-caridade-natividade-arte-livro.html",
-     "data": "2026-12-09T14:41:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "CNBB NE 2 capacita agentes de pastoral e lideranças para multiplicar a CF 2027",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cnbb-ne2-capacita-agentes-pastoral-campanha-da-fraternidade-2027.html",
-     "data": "2026-12-09T13:20:00Z",
+     "titulo": "Direitos Humanos: construindo a humanidade juntos",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/direitos-humanos-construindo-humanidade-juntos.html",
+     "data": "2026-12-10T15:26:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Cardeal Scherer: Que poderei retribuir ao Senhor?",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cardeal-scherer-poderei-retribuir-senhor-jubileu.html",
-     "data": "2026-12-09T13:09:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Entre o morro e a colunata: o presépio brasileiro, inclusão e solidariedade",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/entre-morro-colunata-presepio-brasileiro-rio.html",
-     "data": "2026-12-09T11:38:00Z",
+     "titulo": "O abraço da Igreja aos pobres: um jantar sob a Colunata de São Pedro",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/jantar-pobres-sao-pedro-esmolaria-apostolica-basilica-paroquia.html",
+     "data": "2026-12-10T15:20:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Jantar com os campeões: noite solidária da Athletica Vaticana em Roma",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/janar-solidario-campeoes-esporte-athletica-vaticana-dezembro-26.html",
-     "data": "2026-12-09T10:52:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Guiné-Bissau. Mais de 5 mil fiéis na Peregrinação Mariana Nacional em Cacheu",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-bissau-peregrinacao-nacional-reconciliacao-justica-paz.html",
-     "data": "2026-12-09T10:45:00Z",
+     "titulo": "Cabo Delgado. Dom Inácio Saúre denuncia abandono de populações e pede proteção de civis",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-delgado-violencia-igreja-autoridades-protecao-deslocados.html",
+     "data": "2026-12-10T14:55:52Z",
      "secao": "África"
     },
     {
-     "titulo": "Leão XIV: harmonizar os sistemas jurídicos para alcançar a paz universal",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-audiencia-direito-privado-unidroit.html",
-     "data": "2026-12-09T10:38:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Papa: peçamos ao Senhor bispos sábios e zelosos",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-geral-christus-dominus-decreto-conciliar.html",
-     "data": "2026-12-09T09:37:23Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "“De fato, ele é a nossa paz”, a homilia inédita de Joseph Ratzinger em Munique",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/joseph-ratzinger-homilia-inedita-papa-bento-xvi-livro-lev-2026.html",
-     "data": "2026-12-09T09:36:00Z",
+     "titulo": "São Turíbio, cardeal Castillo: exemplo de uma Igreja a caminho, capaz de se renovar",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/sao-turibio-castillo-entrevista-300-anos-canonizacao.html",
+     "data": "2026-12-10T14:31:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Mais uma ordenação diaconal na Diocese de Mindelo, em Cabo Verde",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-cabo-verde-diaconos-servico-catequese-ordens-sacras.html",
-     "data": "2026-12-09T09:30:00Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Presidente da CRB Nacional participa do encontro \"Proteção de Menores\" em Roma",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/presidente-crb-nacional-encontro-roma-tutela-menores.html",
-     "data": "2026-12-09T07:42:00Z",
+     "titulo": "Cultura da Vida: verdade e significado da sexualidade é um pilar da cultura da vida",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cultura-vida-documento-sexualidade-humana-verdade-significado.html",
+     "data": "2026-12-10T11:38:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Evangelho de 9 de dezembro",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-09-dezembro-2026-dom-mario-spaki.html",
-     "data": "2026-12-09T07:30:00Z",
+     "titulo": "Igreja celebra a padroeira da aviação",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/igreja-celebra-a-padroeira-da-aviacao.html",
+     "data": "2026-12-10T11:30:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Papa Leão XIV convoca a Igreja a relançar a pastoral familiar; combate à violência doméstica",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-convoca-igreja-relancar-pastoral-familiar.html",
+     "data": "2026-12-10T11:22:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa: que os juristas protejam normas capazes de limitar a força e defender vulneráveis",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-uniao-juristas-catolicos-italia-2026.html",
+     "data": "2026-12-10T11:12:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Dez anos de Amoris laetitia: escuta e acolhimento para acompanhar as famílias",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/dez-anos-amoris-laetitia-escuta-acolhimento-acompanhar.html",
+     "data": "2026-12-10T11:01:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa aos jogadores de Roma e Lazio: sejam embaixadores de um esporte que une",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-jogadores-times-lazio-roma-futebol.html",
+     "data": "2026-12-10T10:20:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa Leão nomeia dom Lúcio Nicoletto bispo auxiliar de Aparecida",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-nomeacao-dom-lucio-nicoletto-bispo-auxiliar-aparecida.html",
+     "data": "2026-12-10T09:17:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Faleceu o bispo John Magee, secretário particular de três Papas",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/faleceu-bispo-john-magee-secretario-particular-tres-papas.html",
+     "data": "2026-12-10T08:48:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Leão XIV nomeia dom Cleonir Dalbosco arcebispo de Pelotas",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/nomeacao-brasil-arcebispo-pelotas-cleonir-dalbosco-bergmann.html",
+     "data": "2026-12-10T08:34:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Evangelho de 10 de dezembro",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-10-dezembro-2026-dom-mario-spaki.html",
+     "data": "2026-12-10T07:30:00Z",
      "secao": "Evangelho"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-09T23:43:45Z",
+   "atualizadoEm": "2026-12-11T02:01:52Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-09",
-  "celebracao": "Quarta-feira da 2ª Semana do Advento",
+  "data": "2026-12-10",
+  "celebracao": "Quinta-feira da 2ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 40,25-31"
+    "ref": "Livro do Profeta Isaías 41,13-20"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 11,28-30"
+    "ref": "Mateus 11,11-15"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-quarta-feira-9-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-09T23:43:48Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-quinta-feira-10-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-11T02:01:55Z"
  },
  "santo": {
-  "data": "2026-12-09",
-  "nome": "S. João Diogo Cuauhtlatoatzin",
-  "resumo": "Também lembrados hoje: S. Leocádia, virgem e mártir; S. Siro, bispo de Pavia; S. Pedro Fourier, cônego regular.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/09.html",
-  "atualizadoEm": "2026-12-09T23:43:48Z"
+  "data": "2026-12-10",
+  "nome": "Nossa Senhora de Loreto",
+  "resumo": "Também lembrados hoje: S. Gregório III, papa; S. Mauro mártir, na via Salária.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/10.html",
+  "atualizadoEm": "2026-12-11T02:01:55Z"
  },
  "catequese": {
-  "data": "2026-12-09",
+  "data": "2026-12-10",
   "parte": "A profissão da fé",
-  "tema": "O Filho de Deus se fez homem",
-  "texto": "Na Encarnação, o Filho eterno de Deus assumiu a nossa natureza humana no seio da Virgem Maria, pelo poder do Espírito Santo. Jesus é verdadeiro Deus e verdadeiro homem. Ele se fez um de nós para nos salvar, nos mostrar o amor do Pai e ser o modelo de santidade.",
-  "cic": "CIC 456-463",
-  "pergunta": "O que muda na sua vida saber que Deus quis viver como um de nós?",
+  "tema": "Por que Jesus morreu na cruz?",
+  "texto": "Jesus entregou livremente a sua vida na cruz por amor ao Pai e a nós. Sua morte é o sacrifício que nos reconcilia com Deus e nos liberta do pecado. A cruz, que parecia derrota, tornou-se o sinal maior do amor de Deus pela humanidade.",
+  "cic": "CIC 599-618",
+  "pergunta": "Que cruz você carrega hoje, e como pode uni-la à cruz de Cristo?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-09",
+    "parte": "A profissão da fé",
+    "tema": "O Filho de Deus se fez homem",
+    "texto": "Na Encarnação, o Filho eterno de Deus assumiu a nossa natureza humana no seio da Virgem Maria, pelo poder do Espírito Santo. Jesus é verdadeiro Deus e verdadeiro homem. Ele se fez um de nós para nos salvar, nos mostrar o amor do Pai e ser o modelo de santidade.",
+    "cic": "CIC 456-463",
+    "pergunta": "O que muda na sua vida saber que Deus quis viver como um de nós?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-09T23:43:48Z"
+   },
    {
     "data": "2026-12-08",
     "parte": "A profissão da fé",
@@ -305,19 +315,9 @@
     "pergunta": "Qual das Bem-aventuranças é mais difícil para você viver hoje?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
     "atualizadoEm": "2026-11-26T18:39:19Z"
-   },
-   {
-    "data": "2026-11-25",
-    "parte": "A vida em Cristo",
-    "tema": "A dignidade da pessoa humana",
-    "texto": "Toda pessoa foi criada à imagem e semelhança de Deus e, por isso, tem uma dignidade que ninguém pode tirar. Dotada de razão e liberdade, ela é chamada à felicidade eterna. Respeitar a vida e a dignidade de cada pessoa é o fundamento de toda a moral cristã.",
-    "cic": "CIC 1700-1715",
-    "pergunta": "Há alguém que você tem tratado sem reconhecer a dignidade de filho de Deus?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
-    "atualizadoEm": "2026-11-25T18:51:04Z"
    }
   ],
-  "atualizadoEm": "2026-12-09T23:43:48Z"
+  "atualizadoEm": "2026-12-11T02:01:55Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -337,6 +337,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-09T23:43:52Z"
+  "atualizadoEm": "2026-12-11T02:01:58Z"
  }
 }
