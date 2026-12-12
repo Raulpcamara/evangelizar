@@ -1,10 +1,88 @@
 {
- "geradoEm": "2026-12-11T02:01:58Z",
+ "geradoEm": "2026-12-12T01:56:22Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-11T02:01:50Z",
+   "atualizadoEm": "2026-12-12T01:56:15Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "“O Paraíso Agora”, o novo livro de Chiara Amirante",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/paraiso-agora-novo-livro-de-chiara-amirante-novos-horizontes.html",
+     "data": "2026-12-11T17:45:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "RD do Congo: novos episódios de violência no Kivu do Sul. A epidemia de Ebola",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/rd-congo-novos-episodios-violencia-kivu-sul-epidemia.html",
+     "data": "2026-12-11T15:25:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Curiosidades sobre a Igreja Católica: o mais longo Conclave da história",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-longo-conclave-historia.html",
+     "data": "2026-12-11T12:07:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Funcionários vaticanos: Papa reduz tempo para progressão horizontal por mérito",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/rescrito-secretaria-economia-funcionarios-vaticano-trabalho-ulsa.html",
+     "data": "2026-12-11T12:00:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Papa oferece sufrágios pelos mortos em consequência do temporal no Paraguai",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-sufragio-falleciso-temporal-paraguai.html",
+     "data": "2026-12-11T11:31:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Relíquias dos santos: Igreja orienta como autenticar, conservar e venerar",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reliquia.html",
+     "data": "2026-12-11T11:13:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Vaticano: compromisso histórico pela prevenção de abusos na vida consagrada",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vaticano-compromisso-historico-prevencao-abusos-vida-consagrada.html",
+     "data": "2026-12-11T10:12:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Papa: a paz requer educação, para depor as armas da palavra agressiva",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-artistas-concerto-natal-2026.html",
+     "data": "2026-12-11T10:10:32Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa: \"Quem denuncia abuso não trai, mas procura o bem do próprio instituto\"",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-discurso-encontro-prevencao-abusos-vida-consagrada.html",
+     "data": "2026-12-11T10:10:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "“Buscando a Eternidade: A Caminhada de Fé do Padre Léo de Bethânia”",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/buscando-eternidade-caminhada-fe-padre-leo-bethania.html",
+     "data": "2026-12-11T08:40:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "II Pregação do Advento do Pe. Roberto Pasolini, OFMCap",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/segunda-pregacao-advento-2026-pe-roberto-pasolini-vaticano.html",
+     "data": "2026-12-11T08:33:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Evangelho de 11 de dezembro",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-11-dezembro-2026-dom-mario-spaki.html",
+     "data": "2026-12-11T07:30:00Z",
+     "secao": "Evangelho"
+    },
+    {
+     "titulo": "Maestro brasileiro do Coro do Papa: a formação musical nas escolas e nas paróquias",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/coro-capela-sistina-vaticano-monsenhos-marcos-pavan-musica-sacra.html",
+     "data": "2026-12-11T07:00:00Z",
+     "secao": "Vaticano"
+    },
     {
      "titulo": "Vatican Media e AF Films ampliam colaboração com \"Investigating Jesus\"",
      "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vatican-media-af-films-ampliam-colaboracao-investigating-jesus.html",
@@ -16,91 +94,21 @@
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/direitos-humanos-construindo-humanidade-juntos.html",
      "data": "2026-12-10T15:26:00Z",
      "secao": "Igreja"
-    },
-    {
-     "titulo": "O abraço da Igreja aos pobres: um jantar sob a Colunata de São Pedro",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/jantar-pobres-sao-pedro-esmolaria-apostolica-basilica-paroquia.html",
-     "data": "2026-12-10T15:20:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Cabo Delgado. Dom Inácio Saúre denuncia abandono de populações e pede proteção de civis",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-delgado-violencia-igreja-autoridades-protecao-deslocados.html",
-     "data": "2026-12-10T14:55:52Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "São Turíbio, cardeal Castillo: exemplo de uma Igreja a caminho, capaz de se renovar",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/sao-turibio-castillo-entrevista-300-anos-canonizacao.html",
-     "data": "2026-12-10T14:31:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Cultura da Vida: verdade e significado da sexualidade é um pilar da cultura da vida",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cultura-vida-documento-sexualidade-humana-verdade-significado.html",
-     "data": "2026-12-10T11:38:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Igreja celebra a padroeira da aviação",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/igreja-celebra-a-padroeira-da-aviacao.html",
-     "data": "2026-12-10T11:30:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Papa Leão XIV convoca a Igreja a relançar a pastoral familiar; combate à violência doméstica",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-convoca-igreja-relancar-pastoral-familiar.html",
-     "data": "2026-12-10T11:22:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Papa: que os juristas protejam normas capazes de limitar a força e defender vulneráveis",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-uniao-juristas-catolicos-italia-2026.html",
-     "data": "2026-12-10T11:12:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Dez anos de Amoris laetitia: escuta e acolhimento para acompanhar as famílias",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/dez-anos-amoris-laetitia-escuta-acolhimento-acompanhar.html",
-     "data": "2026-12-10T11:01:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Papa aos jogadores de Roma e Lazio: sejam embaixadores de um esporte que une",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-jogadores-times-lazio-roma-futebol.html",
-     "data": "2026-12-10T10:20:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Papa Leão nomeia dom Lúcio Nicoletto bispo auxiliar de Aparecida",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-nomeacao-dom-lucio-nicoletto-bispo-auxiliar-aparecida.html",
-     "data": "2026-12-10T09:17:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Faleceu o bispo John Magee, secretário particular de três Papas",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/faleceu-bispo-john-magee-secretario-particular-tres-papas.html",
-     "data": "2026-12-10T08:48:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Leão XIV nomeia dom Cleonir Dalbosco arcebispo de Pelotas",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/nomeacao-brasil-arcebispo-pelotas-cleonir-dalbosco-bergmann.html",
-     "data": "2026-12-10T08:34:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Evangelho de 10 de dezembro",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-10-dezembro-2026-dom-mario-spaki.html",
-     "data": "2026-12-10T07:30:00Z",
-     "secao": "Evangelho"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-11T02:01:52Z",
+   "atualizadoEm": "2026-12-12T01:56:17Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "23º Natal Solidário tem vagas esgotadas",
+     "link": "https://padrereginaldomanzotti.com.br/blog/23o-natal-solidario-tem-vagas-esgotadas/"
+    },
+    {
+     "titulo": "Padre Reginaldo Manzotti celebra Dia de Nossa Senhora de Guadalupe em Curitiba",
+     "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-celebra-dia-de-nossa-senhora-de-guadalupe-em-curitiba/"
+    },
     {
      "titulo": "Um santo por dia: Padre Reginaldo Manzotti lança 365 Dias com os Santos",
      "link": "https://padrereginaldomanzotti.com.br/blog/um-santo-por-dia-padre-reginaldo-manzotti-lanca-365-dias-com-os-santos/"
@@ -132,50 +140,56 @@
     {
      "titulo": "Educar na fé: o desafio de formar filhos sem afastá-los de Deus",
      "link": "https://padrereginaldomanzotti.com.br/blog/educar-na-fe-o-desafio-de-formar-filhos-sem-afasta-los-de-deus/"
-    },
-    {
-     "titulo": "Padre Reginaldo Manzotti lamenta falecimento do Irmão Rogério Mateucci e participa de Missa de Exéquias",
-     "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-lamenta-falecimento-do-irmao-rogerio-mateucci-e-participa-de-missa-de-exequias/"
-    },
-    {
-     "titulo": "Padre Reginaldo Manzotti é uma das atrações da 45ª Expovel, em Cascavel",
-     "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-e-uma-das-atracoes-da-45a-expovel-em-cascavel/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-10",
-  "celebracao": "Quinta-feira da 2ª Semana do Advento",
+  "data": "2026-12-11",
+  "celebracao": "Sexta-feira da 2ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 41,13-20"
+    "ref": "Livro do Profeta Isaías 48,17-19"
+   },
+   {
+    "tipo": "Salmo",
+    "ref": "Sl 1,1-2.3.4 e 6"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 11,11-15"
+    "ref": "Mateus 11,16-19"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-quinta-feira-10-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-11T02:01:55Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-sexta-feira-11-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-12T01:56:19Z"
  },
  "santo": {
-  "data": "2026-12-10",
-  "nome": "Nossa Senhora de Loreto",
-  "resumo": "Também lembrados hoje: S. Gregório III, papa; S. Mauro mártir, na via Salária.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/10.html",
-  "atualizadoEm": "2026-12-11T02:01:55Z"
+  "data": "2026-12-11",
+  "nome": "S. Dâmaso I, papa",
+  "resumo": "",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/11.html",
+  "atualizadoEm": "2026-12-12T01:56:19Z"
  },
  "catequese": {
-  "data": "2026-12-10",
+  "data": "2026-12-11",
   "parte": "A profissão da fé",
-  "tema": "Por que Jesus morreu na cruz?",
-  "texto": "Jesus entregou livremente a sua vida na cruz por amor ao Pai e a nós. Sua morte é o sacrifício que nos reconcilia com Deus e nos liberta do pecado. A cruz, que parecia derrota, tornou-se o sinal maior do amor de Deus pela humanidade.",
-  "cic": "CIC 599-618",
-  "pergunta": "Que cruz você carrega hoje, e como pode uni-la à cruz de Cristo?",
+  "tema": "Cristo ressuscitou",
+  "texto": "A Ressurreição de Jesus é a verdade culminante da nossa fé. Ele venceu a morte e vive com um corpo glorioso, como testemunharam os apóstolos. Por isso, a morte não tem a última palavra: Cristo ressuscitado é a garantia da nossa própria ressurreição.",
+  "cic": "CIC 638-658",
+  "pergunta": "Como a esperança da Ressurreição pode mudar a forma de você encarar as perdas?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-10",
+    "parte": "A profissão da fé",
+    "tema": "Por que Jesus morreu na cruz?",
+    "texto": "Jesus entregou livremente a sua vida na cruz por amor ao Pai e a nós. Sua morte é o sacrifício que nos reconcilia com Deus e nos liberta do pecado. A cruz, que parecia derrota, tornou-se o sinal maior do amor de Deus pela humanidade.",
+    "cic": "CIC 599-618",
+    "pergunta": "Que cruz você carrega hoje, e como pode uni-la à cruz de Cristo?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-11T02:01:55Z"
+   },
    {
     "data": "2026-12-09",
     "parte": "A profissão da fé",
@@ -305,19 +319,9 @@
     "pergunta": "Você costuma fazer um exame de consciência no fim do dia?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
     "atualizadoEm": "2026-11-27T18:28:40Z"
-   },
-   {
-    "data": "2026-11-26",
-    "parte": "A vida em Cristo",
-    "tema": "As Bem-aventuranças",
-    "texto": "As Bem-aventuranças, proclamadas por Jesus no Sermão da Montanha, são o coração da sua pregação. Elas mostram o caminho da verdadeira felicidade: pobreza de espírito, mansidão, misericórdia, pureza de coração e busca da justiça e da paz. Revelam o rosto do próprio Cristo.",
-    "cic": "CIC 1716-1729",
-    "pergunta": "Qual das Bem-aventuranças é mais difícil para você viver hoje?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
-    "atualizadoEm": "2026-11-26T18:39:19Z"
    }
   ],
-  "atualizadoEm": "2026-12-11T02:01:55Z"
+  "atualizadoEm": "2026-12-12T01:56:19Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -337,6 +341,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-11T02:01:58Z"
+  "atualizadoEm": "2026-12-12T01:56:22Z"
  }
 }
