@@ -1,106 +1,110 @@
 {
- "geradoEm": "2026-12-12T01:56:22Z",
+ "geradoEm": "2026-12-13T00:35:17Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-12T01:56:15Z",
+   "atualizadoEm": "2026-12-13T00:35:10Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "“O Paraíso Agora”, o novo livro de Chiara Amirante",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/paraiso-agora-novo-livro-de-chiara-amirante-novos-horizontes.html",
-     "data": "2026-12-11T17:45:00Z",
-     "secao": "Igreja"
+     "titulo": "Leão XIV conversa por telefone com a presidente do México",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-telefonema-presidente-mexico-claudia-sheinbaum-pardo.html",
+     "data": "2026-12-12T17:07:00Z",
+     "secao": "Papa"
     },
     {
-     "titulo": "RD do Congo: novos episódios de violência no Kivu do Sul. A epidemia de Ebola",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/rd-congo-novos-episodios-violencia-kivu-sul-epidemia.html",
-     "data": "2026-12-11T15:25:00Z",
+     "titulo": "Núncio na Ucrânia: impressionam os corpos dilacerados em Zaporizhzia",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/ucrania-nuncio-kulbokas-zaporizhzhia-ataque-onibus-morte-feridos.html",
+     "data": "2026-12-12T14:51:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Morre aos 105 anos o engenheiro Lemme, figura histórica da Rádio Vaticano",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/michele-lemme-falecimento-105-anos-engenheiro-radio-vaticano.html",
+     "data": "2026-12-12T13:54:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Parolin: trégua na Ucrânia durante Natal é sinal positivo, o quadro continua dramático",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-parolin-mestre-veneto-guerra-ucrania-paz-natal.html",
+     "data": "2026-12-12T13:30:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Iêmen: massacre em prisão de Sa'da. ONU: é dever proteger os civis",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/iemen-ataques-houtis-carcere-onu-emergencia-humanitaria.html",
+     "data": "2026-12-12T13:22:00Z",
      "secao": "Mundo"
     },
     {
-     "titulo": "Curiosidades sobre a Igreja Católica: o mais longo Conclave da história",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-longo-conclave-historia.html",
-     "data": "2026-12-11T12:07:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Funcionários vaticanos: Papa reduz tempo para progressão horizontal por mérito",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/rescrito-secretaria-economia-funcionarios-vaticano-trabalho-ulsa.html",
-     "data": "2026-12-11T12:00:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Papa oferece sufrágios pelos mortos em consequência do temporal no Paraguai",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-sufragio-falleciso-temporal-paraguai.html",
-     "data": "2026-12-11T11:31:00Z",
+     "titulo": "Leão XIV: o presépio, sinal vivo de esperança e luz para o nosso mundo",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telegrama-presepio-vivo-santa-maria-maior0.html",
+     "data": "2026-12-12T13:00:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Relíquias dos santos: Igreja orienta como autenticar, conservar e venerar",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reliquia.html",
-     "data": "2026-12-11T11:13:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Vaticano: compromisso histórico pela prevenção de abusos na vida consagrada",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vaticano-compromisso-historico-prevencao-abusos-vida-consagrada.html",
-     "data": "2026-12-11T10:12:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Papa: a paz requer educação, para depor as armas da palavra agressiva",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-artistas-concerto-natal-2026.html",
-     "data": "2026-12-11T10:10:32Z",
+     "titulo": "\"Artesões e mestres culturais do silêncio\" serão recebidos por Leão XIV",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/silencio-patrimonio-universale-papa.html",
+     "data": "2026-12-12T13:00:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Papa: \"Quem denuncia abuso não trai, mas procura o bem do próprio instituto\"",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-discurso-encontro-prevencao-abusos-vida-consagrada.html",
-     "data": "2026-12-11T10:10:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "“Buscando a Eternidade: A Caminhada de Fé do Padre Léo de Bethânia”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/buscando-eternidade-caminhada-fe-padre-leo-bethania.html",
-     "data": "2026-12-11T08:40:00Z",
+     "titulo": "Irmão Sabé: sem os cristãos, a Síria perderia sua identidade",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/irmao-sabe-sem-cristaos-siria-perderia-sua-identidade.html",
+     "data": "2026-12-12T12:16:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "II Pregação do Advento do Pe. Roberto Pasolini, OFMCap",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/segunda-pregacao-advento-2026-pe-roberto-pasolini-vaticano.html",
-     "data": "2026-12-11T08:33:00Z",
-     "secao": "Vaticano"
+     "titulo": "Leão XIV na Festa de Guadalupe: Deus escolhe os pequenos para realizar grandes obras",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-basilica-guadalupe-via-aurelia-roma.html",
+     "data": "2026-12-12T11:17:00Z",
+     "secao": "Papa"
     },
     {
-     "titulo": "Evangelho de 11 de dezembro",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-11-dezembro-2026-dom-mario-spaki.html",
-     "data": "2026-12-11T07:30:00Z",
-     "secao": "Evangelho"
+     "titulo": "Sérvia: mortos e feridos em explosões em fábrica de explosivos",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/servia-explosoes-fabrica-de-explosivos-belgrado-vitimas.html",
+     "data": "2026-12-12T09:37:00Z",
+     "secao": "Mundo"
     },
     {
-     "titulo": "Maestro brasileiro do Coro do Papa: a formação musical nas escolas e nas paróquias",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/coro-capela-sistina-vaticano-monsenhos-marcos-pavan-musica-sacra.html",
-     "data": "2026-12-11T07:00:00Z",
-     "secao": "Vaticano"
+     "titulo": "EUA, Coakley: cultivar uma cultura da vida no espírito de Nossa Senhora de Guadalupe",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/eua-arcebispo-coakley-guadalupe-cultura-da-vida.html",
+     "data": "2026-12-12T09:18:00Z",
+     "secao": "Igreja"
     },
     {
-     "titulo": "Vatican Media e AF Films ampliam colaboração com \"Investigating Jesus\"",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vatican-media-af-films-ampliam-colaboracao-investigating-jesus.html",
-     "data": "2026-12-10T17:18:00Z",
-     "secao": "Vaticano"
+     "titulo": "Papa aos sacerdotes: a fidelidade a Cristo, caminho para renovar a missão da Igreja",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-encontro-sacerdotes-bispos-italia-dezembro-2026.html",
+     "data": "2026-12-12T09:05:00Z",
+     "secao": "Papa"
     },
     {
-     "titulo": "Direitos Humanos: construindo a humanidade juntos",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/direitos-humanos-construindo-humanidade-juntos.html",
-     "data": "2026-12-10T15:26:00Z",
+     "titulo": "Ataques russos contra dois ônibus deixam 27 mortos e 50 feridos na Ucrânia",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataques-russos-atingem-dois-onibus-em-zaporizhzhia.html",
+     "data": "2026-12-12T08:58:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "\"Coração de Leão”, um livro para conhecer Prevost entre Agostinho e o Papa Pecci",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/livro-papa-coracao-leao-cristiana-aricato-giovanni-marcotullio.html",
+     "data": "2026-12-12T08:12:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "CAL promove no Pio Brasileiro encontro sobre Guadalupe e sinodalidade",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pontificia-comissao-para-a-america-latina-promove-encontro-sobre.html",
+     "data": "2026-12-12T08:11:00Z",
      "secao": "Igreja"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-12T01:56:17Z",
+   "atualizadoEm": "2026-12-13T00:35:12Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "Nossa Senhora de Guadalupe",
+     "link": "https://padrereginaldomanzotti.com.br/blog/nossa-senhora-de-guadalupe-2/"
+    },
     {
      "titulo": "23º Natal Solidário tem vagas esgotadas",
      "link": "https://padrereginaldomanzotti.com.br/blog/23o-natal-solidario-tem-vagas-esgotadas/"
@@ -136,50 +140,52 @@
     {
      "titulo": "Cristo é Rei na Cruz, é Rei glorificado",
      "link": "https://padrereginaldomanzotti.com.br/blog/cristo-e-rei-na-cruz-e-rei-glorificado/"
-    },
-    {
-     "titulo": "Educar na fé: o desafio de formar filhos sem afastá-los de Deus",
-     "link": "https://padrereginaldomanzotti.com.br/blog/educar-na-fe-o-desafio-de-formar-filhos-sem-afasta-los-de-deus/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-11",
-  "celebracao": "Sexta-feira da 2ª Semana do Advento",
+  "data": "2026-12-12",
+  "celebracao": "Sábado da 2ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 48,17-19"
-   },
-   {
-    "tipo": "Salmo",
-    "ref": "Sl 1,1-2.3.4 e 6"
+    "ref": "Carta de São Paulo aos Gálatas 4,4-7"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 11,16-19"
+    "ref": "Lucas 1,39-47"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-sexta-feira-11-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-12T01:56:19Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-sabado-12-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-13T00:35:15Z"
  },
  "santo": {
-  "data": "2026-12-11",
-  "nome": "S. Dâmaso I, papa",
-  "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/11.html",
-  "atualizadoEm": "2026-12-12T01:56:19Z"
+  "data": "2026-12-12",
+  "nome": "Nossa Senhora de Guadalupe",
+  "resumo": "Também lembrados hoje: São Vicelino, Bispo de Oldenburg; Beato Bártolo Buonpedoni; São Simão Phan Dàc Hòa, mártir.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/12.html",
+  "atualizadoEm": "2026-12-13T00:35:15Z"
  },
  "catequese": {
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "parte": "A profissão da fé",
-  "tema": "Cristo ressuscitou",
-  "texto": "A Ressurreição de Jesus é a verdade culminante da nossa fé. Ele venceu a morte e vive com um corpo glorioso, como testemunharam os apóstolos. Por isso, a morte não tem a última palavra: Cristo ressuscitado é a garantia da nossa própria ressurreição.",
-  "cic": "CIC 638-658",
-  "pergunta": "Como a esperança da Ressurreição pode mudar a forma de você encarar as perdas?",
+  "tema": "O Espírito Santo",
+  "texto": "O Espírito Santo é a terceira Pessoa da Trindade, Senhor que dá a vida. Foi enviado à Igreja em Pentecostes e continua agindo nela e em cada batizado. É Ele quem nos ensina a rezar, nos lembra as palavras de Jesus e distribui dons para o bem de todos.",
+  "cic": "CIC 683-747",
+  "pergunta": "Você costuma pedir a luz do Espírito Santo antes de decisões importantes?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-11",
+    "parte": "A profissão da fé",
+    "tema": "Cristo ressuscitou",
+    "texto": "A Ressurreição de Jesus é a verdade culminante da nossa fé. Ele venceu a morte e vive com um corpo glorioso, como testemunharam os apóstolos. Por isso, a morte não tem a última palavra: Cristo ressuscitado é a garantia da nossa própria ressurreição.",
+    "cic": "CIC 638-658",
+    "pergunta": "Como a esperança da Ressurreição pode mudar a forma de você encarar as perdas?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-12T01:56:19Z"
+   },
    {
     "data": "2026-12-10",
     "parte": "A profissão da fé",
@@ -309,19 +315,9 @@
     "pergunta": "Qual dessas três virtudes você mais precisa pedir a Deus hoje?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
     "atualizadoEm": "2026-11-28T17:12:41Z"
-   },
-   {
-    "data": "2026-11-27",
-    "parte": "A vida em Cristo",
-    "tema": "A consciência",
-    "texto": "A consciência é o lugar mais íntimo da pessoa, onde ela está a sós com Deus e escuta a sua voz. Ela nos ajuda a discernir o bem e o mal em cada situação. Por isso precisa ser formada continuamente pela Palavra de Deus, pelo ensinamento da Igreja e pela oração.",
-    "cic": "CIC 1776-1802",
-    "pergunta": "Você costuma fazer um exame de consciência no fim do dia?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
-    "atualizadoEm": "2026-11-27T18:28:40Z"
    }
   ],
-  "atualizadoEm": "2026-12-12T01:56:19Z"
+  "atualizadoEm": "2026-12-13T00:35:15Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -341,6 +337,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-12T01:56:22Z"
+  "atualizadoEm": "2026-12-13T00:35:17Z"
  }
 }
