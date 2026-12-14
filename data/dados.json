@@ -1,104 +1,104 @@
 {
- "geradoEm": "2026-12-13T00:35:17Z",
+ "geradoEm": "2026-12-14T00:10:07Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-13T00:35:10Z",
+   "atualizadoEm": "2026-12-14T00:09:58Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Leão XIV conversa por telefone com a presidente do México",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-telefonema-presidente-mexico-claudia-sheinbaum-pardo.html",
-     "data": "2026-12-12T17:07:00Z",
+     "titulo": "Papa Leão XIV em Santa Luzia, entre paroquianos e crianças",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-paroquia-santa-luzia-diocese-roma-visita-pastoral.html",
+     "data": "2026-12-13T17:20:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Núncio na Ucrânia: impressionam os corpos dilacerados em Zaporizhzia",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/ucrania-nuncio-kulbokas-zaporizhzhia-ataque-onibus-morte-feridos.html",
-     "data": "2026-12-12T14:51:00Z",
+     "titulo": "Evangelho de 18 de dezembro",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-18-dezembro-2026-dom-mario-spaki.html",
+     "data": "2026-12-13T17:00:32Z",
+     "secao": "Evangelho"
+    },
+    {
+     "titulo": "Leão XIV: no meio da agitação, pode-se perder de vista o que realmente importa",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-paroquia-santa-luzia-roma-visita-pastoral.html",
+     "data": "2026-12-13T16:42:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "O arcebispo de Paris, dom Laurent Ulrich, será criado cardeal pelo Papa Leão XIV",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/arcebispo-paris-cardeal-igreja-franca-consistorio.html",
+     "data": "2026-12-13T15:57:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Morre aos 105 anos o engenheiro Lemme, figura histórica da Rádio Vaticano",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/michele-lemme-falecimento-105-anos-engenheiro-radio-vaticano.html",
-     "data": "2026-12-12T13:54:00Z",
+     "titulo": "Sérvia: a oração do Papa nos dá esperança e força, diz cardeal Nemet",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/servia-cardeal-nemet-oracao-papa-esperanca-forca.html",
+     "data": "2026-12-13T14:55:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "AL e Caribe: Papa expressa solidariedade às populações afetadas pelo clima",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-angelus-vitimas-fenomenos-meteorologicos-america-latina.html",
+     "data": "2026-12-13T11:27:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Proximidade do Papa às vítimas de explosão na Sérvia",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-servia-virtimas-explosao-belgrado.html",
+     "data": "2026-12-13T11:22:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Leão XIV anuncia a criação de sete novos cardeais em 22 de fevereiro",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-anuncia-nomes-cardeais-consistorio-fevereiro-2027.html",
+     "data": "2026-12-13T11:22:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "A bênção de Leão XIV aos 'Bambinelli' levados à Praça São Pedro",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-bencao-bambinelli-menino-jesus-presepio.html",
+     "data": "2026-12-13T11:21:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "\"Paz=Pão\": 15 mil agricultores com Leão XIV no Angelus em defesa da paz",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-presenca-agricultores-coldiretti-pao-paz.html",
+     "data": "2026-12-13T11:17:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Leão XIV: a alegria cristã é uma luz que nenhuma escuridão pode apagar",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-iii-domingo-advento-2026.html",
+     "data": "2026-12-13T11:14:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Papa nomeia novo arcebispo de Westminster",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-nomeacao-novo-arcebispo-westminster-inglaterra.html",
+     "data": "2026-12-13T11:00:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Pizzaballa: novo governo em Israel, esperamos que seja uma virada em favor da paz",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-israel-gaza-pacificacao-patriarcado-latino.html",
+     "data": "2026-12-13T10:48:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Cisjordânia, escritor Gavron: deter toda forma de violência para construir a esperança",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/cisjordania-colonos-escritor-assaf-gavron.html",
+     "data": "2026-12-13T08:28:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Tagle: “O dom da minha comunhão com os três últimos Sucessores de Pedro”",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-25-anos-episcopado-relacao-papas.html",
+     "data": "2026-12-13T08:25:00Z",
      "secao": "Vaticano"
-    },
-    {
-     "titulo": "Parolin: trégua na Ucrânia durante Natal é sinal positivo, o quadro continua dramático",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-parolin-mestre-veneto-guerra-ucrania-paz-natal.html",
-     "data": "2026-12-12T13:30:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Iêmen: massacre em prisão de Sa'da. ONU: é dever proteger os civis",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/iemen-ataques-houtis-carcere-onu-emergencia-humanitaria.html",
-     "data": "2026-12-12T13:22:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Leão XIV: o presépio, sinal vivo de esperança e luz para o nosso mundo",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telegrama-presepio-vivo-santa-maria-maior0.html",
-     "data": "2026-12-12T13:00:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "\"Artesões e mestres culturais do silêncio\" serão recebidos por Leão XIV",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/silencio-patrimonio-universale-papa.html",
-     "data": "2026-12-12T13:00:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Irmão Sabé: sem os cristãos, a Síria perderia sua identidade",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/irmao-sabe-sem-cristaos-siria-perderia-sua-identidade.html",
-     "data": "2026-12-12T12:16:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Leão XIV na Festa de Guadalupe: Deus escolhe os pequenos para realizar grandes obras",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-basilica-guadalupe-via-aurelia-roma.html",
-     "data": "2026-12-12T11:17:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Sérvia: mortos e feridos em explosões em fábrica de explosivos",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/servia-explosoes-fabrica-de-explosivos-belgrado-vitimas.html",
-     "data": "2026-12-12T09:37:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "EUA, Coakley: cultivar uma cultura da vida no espírito de Nossa Senhora de Guadalupe",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/eua-arcebispo-coakley-guadalupe-cultura-da-vida.html",
-     "data": "2026-12-12T09:18:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Papa aos sacerdotes: a fidelidade a Cristo, caminho para renovar a missão da Igreja",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-encontro-sacerdotes-bispos-italia-dezembro-2026.html",
-     "data": "2026-12-12T09:05:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Ataques russos contra dois ônibus deixam 27 mortos e 50 feridos na Ucrânia",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataques-russos-atingem-dois-onibus-em-zaporizhzhia.html",
-     "data": "2026-12-12T08:58:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "\"Coração de Leão”, um livro para conhecer Prevost entre Agostinho e o Papa Pecci",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/livro-papa-coracao-leao-cristiana-aricato-giovanni-marcotullio.html",
-     "data": "2026-12-12T08:12:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "CAL promove no Pio Brasileiro encontro sobre Guadalupe e sinodalidade",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pontificia-comissao-para-a-america-latina-promove-encontro-sobre.html",
-     "data": "2026-12-12T08:11:00Z",
-     "secao": "Igreja"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-13T00:35:12Z",
+   "atualizadoEm": "2026-12-14T00:10:00Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,55 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-12",
-  "celebracao": "Sábado da 2ª Semana do Advento",
+  "data": "2026-12-13",
+  "celebracao": "3º Domingo do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Carta de São Paulo aos Gálatas 4,4-7"
+    "ref": "Livro do Profeta Isaías 61,1-2a.10-11"
+   },
+   {
+    "tipo": "Salmo",
+    "ref": "Lc 1,46-48.49-50.53-54"
+   },
+   {
+    "tipo": "2ª Leitura",
+    "ref": "Primeira Carta de São Paulo aos Tessalonicenses 5,16-24"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 1,39-47"
+    "ref": "João 1,6-8.19-28"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-advento-sabado-12-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-13T00:35:15Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3o-domingo-do-advento-domingo-13-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-14T00:10:04Z"
  },
  "santo": {
-  "data": "2026-12-12",
-  "nome": "Nossa Senhora de Guadalupe",
-  "resumo": "Também lembrados hoje: São Vicelino, Bispo de Oldenburg; Beato Bártolo Buonpedoni; São Simão Phan Dàc Hòa, mártir.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/12.html",
-  "atualizadoEm": "2026-12-13T00:35:15Z"
+  "data": "2026-12-13",
+  "nome": "S. Luzia, virgem e mártir de Siracusa",
+  "resumo": "Também lembrados hoje: S. Aristão, mártir de Porto Romano.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/13.html",
+  "atualizadoEm": "2026-12-14T00:10:04Z"
  },
  "catequese": {
-  "data": "2026-12-12",
+  "data": "2026-12-13",
   "parte": "A profissão da fé",
-  "tema": "O Espírito Santo",
-  "texto": "O Espírito Santo é a terceira Pessoa da Trindade, Senhor que dá a vida. Foi enviado à Igreja em Pentecostes e continua agindo nela e em cada batizado. É Ele quem nos ensina a rezar, nos lembra as palavras de Jesus e distribui dons para o bem de todos.",
-  "cic": "CIC 683-747",
-  "pergunta": "Você costuma pedir a luz do Espírito Santo antes de decisões importantes?",
+  "tema": "O que é a Igreja?",
+  "texto": "A Igreja é o povo que Deus reúne em Cristo, o Corpo de Cristo e o Templo do Espírito Santo. Ela é ao mesmo tempo visível e espiritual, formada por pessoas frágeis mas sustentada pela graça. Professamos que ela é una, santa, católica e apostólica.",
+  "cic": "CIC 748-870",
+  "pergunta": "De que forma você participa da vida da sua comunidade paroquial?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-12",
+    "parte": "A profissão da fé",
+    "tema": "O Espírito Santo",
+    "texto": "O Espírito Santo é a terceira Pessoa da Trindade, Senhor que dá a vida. Foi enviado à Igreja em Pentecostes e continua agindo nela e em cada batizado. É Ele quem nos ensina a rezar, nos lembra as palavras de Jesus e distribui dons para o bem de todos.",
+    "cic": "CIC 683-747",
+    "pergunta": "Você costuma pedir a luz do Espírito Santo antes de decisões importantes?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-13T00:35:15Z"
+   },
    {
     "data": "2026-12-11",
     "parte": "A profissão da fé",
@@ -305,19 +323,9 @@
     "pergunta": "Qual mandamento você sente que precisa viver com mais fidelidade?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
     "atualizadoEm": "2026-11-29T17:11:34Z"
-   },
-   {
-    "data": "2026-11-28",
-    "parte": "A vida em Cristo",
-    "tema": "Fé, esperança e caridade",
-    "texto": "As virtudes teologais são dons de Deus que nos ligam diretamente a Ele. A fé nos faz crer em Deus, a esperança nos faz confiar nas suas promessas, e a caridade nos faz amar a Deus acima de tudo e o próximo como a nós mesmos. A maior delas é a caridade.",
-    "cic": "CIC 1812-1829",
-    "pergunta": "Qual dessas três virtudes você mais precisa pedir a Deus hoje?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
-    "atualizadoEm": "2026-11-28T17:12:41Z"
    }
   ],
-  "atualizadoEm": "2026-12-13T00:35:15Z"
+  "atualizadoEm": "2026-12-14T00:10:04Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -337,6 +345,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-13T00:35:17Z"
+  "atualizadoEm": "2026-12-14T00:10:07Z"
  }
 }
