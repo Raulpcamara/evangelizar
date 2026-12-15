@@ -1,106 +1,114 @@
 {
- "geradoEm": "2026-12-14T00:10:07Z",
+ "geradoEm": "2026-12-15T05:42:53Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-14T00:09:58Z",
+   "atualizadoEm": "2026-12-15T05:42:45Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Papa Leão XIV em Santa Luzia, entre paroquianos e crianças",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-paroquia-santa-luzia-diocese-roma-visita-pastoral.html",
-     "data": "2026-12-13T17:20:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Evangelho de 18 de dezembro",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-18-dezembro-2026-dom-mario-spaki.html",
-     "data": "2026-12-13T17:00:32Z",
-     "secao": "Evangelho"
-    },
-    {
-     "titulo": "Leão XIV: no meio da agitação, pode-se perder de vista o que realmente importa",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-paroquia-santa-luzia-roma-visita-pastoral.html",
-     "data": "2026-12-13T16:42:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "O arcebispo de Paris, dom Laurent Ulrich, será criado cardeal pelo Papa Leão XIV",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/arcebispo-paris-cardeal-igreja-franca-consistorio.html",
-     "data": "2026-12-13T15:57:00Z",
+     "titulo": "Parolin fala por telefone com presidente do Irã: proximidade do Papa com o povo iraniano",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/telefonema-cardeal-secretario-estado-presidente-republica-ira.html",
+     "data": "2026-12-14T18:15:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Sérvia: a oração do Papa nos dá esperança e força, diz cardeal Nemet",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/servia-cardeal-nemet-oracao-papa-esperanca-forca.html",
-     "data": "2026-12-13T14:55:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "AL e Caribe: Papa expressa solidariedade às populações afetadas pelo clima",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-angelus-vitimas-fenomenos-meteorologicos-america-latina.html",
-     "data": "2026-12-13T11:27:00Z",
+     "titulo": "Leão XIV: viver o silêncio como um espaço para ouvir o canto de paz que o Natal anuncia",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-concerto-natal-vaticano-silencio-canto-paz.html",
+     "data": "2026-12-14T18:12:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Proximidade do Papa às vítimas de explosão na Sérvia",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-servia-virtimas-explosao-belgrado.html",
-     "data": "2026-12-13T11:22:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Leão XIV anuncia a criação de sete novos cardeais em 22 de fevereiro",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-anuncia-nomes-cardeais-consistorio-fevereiro-2027.html",
-     "data": "2026-12-13T11:22:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "A bênção de Leão XIV aos 'Bambinelli' levados à Praça São Pedro",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-bencao-bambinelli-menino-jesus-presepio.html",
-     "data": "2026-12-13T11:21:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "\"Paz=Pão\": 15 mil agricultores com Leão XIV no Angelus em defesa da paz",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-presenca-agricultores-coldiretti-pao-paz.html",
-     "data": "2026-12-13T11:17:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Leão XIV: a alegria cristã é uma luz que nenhuma escuridão pode apagar",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-iii-domingo-advento-2026.html",
-     "data": "2026-12-13T11:14:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Papa nomeia novo arcebispo de Westminster",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-nomeacao-novo-arcebispo-westminster-inglaterra.html",
-     "data": "2026-12-13T11:00:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Pizzaballa: novo governo em Israel, esperamos que seja uma virada em favor da paz",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-israel-gaza-pacificacao-patriarcado-latino.html",
-     "data": "2026-12-13T10:48:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Cisjordânia, escritor Gavron: deter toda forma de violência para construir a esperança",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/cisjordania-colonos-escritor-assaf-gavron.html",
-     "data": "2026-12-13T08:28:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Tagle: “O dom da minha comunhão com os três últimos Sucessores de Pedro”",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-25-anos-episcopado-relacao-papas.html",
-     "data": "2026-12-13T08:25:00Z",
+     "titulo": "Mestres e artesãos do silêncio: uma linguagem que restitui dignidade ao ser humano",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mestres-artesaos-silencio-dicasterio-cultura-tolentino-mendonca.html",
+     "data": "2026-12-14T16:30:00Z",
      "secao": "Vaticano"
+    },
+    {
+     "titulo": "Moçambique. Paróquia de Nossa Senhora das Graças de Murrupula já tem novo pároco",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-igreja-paroquias-familias-jovens-criancas-justica.html",
+     "data": "2026-12-14T14:27:31Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Leão XIV ao clero: não gastar energia apenas para conservar estruturas",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-ao-clero-nao-gastar-energia-apenas-para-conservar.html",
+     "data": "2026-12-14T13:57:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Patriarca Pizzaballa visita igrejas de Taybeh, na Cisjordânia",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-visita-igrejas-taybeh-vandalizadas-colonos-israel.html",
+     "data": "2026-12-14T12:21:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Leão XIV: a paz começa em consciências capazes de fazer silêncio e refletir",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-artistas-silencio-dicasterio-cultura-vaticano.html",
+     "data": "2026-12-14T12:19:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Bispos de Nampula condenam massacres em Cabo Delgado e exigem fim imediato da guerra",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cabo-delgado-violencia-bispos-protecao-populacao-direitos.html",
+     "data": "2026-12-14T12:08:42Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Líbano: Dom Chami faz apelo ao jejum e à oração pela paz",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/libano-paz-guerra-israel-oriente-medio-beirut-chamas-igreja.html",
+     "data": "2026-12-14T11:22:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Lusofonias – MIÑÁN, o Irmãozinho",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/migracoes-mediterraneo-violencia-media-papa-francisco-natal.html",
+     "data": "2026-12-14T11:05:00Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Francisco “era o único líder mundial que tinha uma visão global”",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/igreja-papa-francisco-paz-terra-santa-cymerman-paz-siria-media.html",
+     "data": "2026-12-14T10:02:19Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Advento de oração e solidariedade em Mianmar",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/myanmar-advento-comunidades-catolicas-oracao-solidariedade.html",
+     "data": "2026-12-14T09:37:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Em ano pré-eleitoral, Bispo de Caxito alerta contra manipulação da população",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-eleicoes-bispos-manipulacao-sociedade-civil-justica-paz.html",
+     "data": "2026-12-14T09:34:36Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Igreja angolana em júbilo com a nomeação de Dom Imbamba ao Colégio Cardinalício",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/angola-dom-imbamba-anuncio-cardeal-consistorio-reacao-igreja.html",
+     "data": "2026-12-14T08:52:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Cem anos de missão dos jesuítas em Hong Kong",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cem-anos-missao-padres-jesuitas-hong-kong.html",
+     "data": "2026-12-14T08:47:00Z",
+     "secao": "Igreja"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-14T00:10:00Z",
+   "atualizadoEm": "2026-12-15T05:42:47Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "Santa Missa em Ação de Graças marca início de nova etapa na Terra Prometida",
+     "link": "https://padrereginaldomanzotti.com.br/blog/santa-missa-em-acao-de-gracas-marca-inicio-de-nova-etapa-na-terra-prometida/"
+    },
+    {
+     "titulo": "Nosso Senhor deseja é que o nosso coração seja uma manjedoura",
+     "link": "https://padrereginaldomanzotti.com.br/blog/nosso-senhor-deseja-e-que-o-nosso-coracao-seja-uma-manjedoura/"
+    },
     {
      "titulo": "Nossa Senhora de Guadalupe",
      "link": "https://padrereginaldomanzotti.com.br/blog/nossa-senhora-de-guadalupe-2/"
@@ -132,58 +140,52 @@
     {
      "titulo": "A Mãe da medalha milagrosa",
      "link": "https://padrereginaldomanzotti.com.br/blog/a-mae-da-medalha-milagrosa/"
-    },
-    {
-     "titulo": "Padre Reginaldo Manzotti mantém agenda em Salvador e celebra Santa Missa da Família Evangelizar É Preciso",
-     "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-mantem-agenda-em-salvador-e-celebra-santa-missa-da-familia-evangelizar-e-preciso/"
-    },
-    {
-     "titulo": "Cristo é Rei na Cruz, é Rei glorificado",
-     "link": "https://padrereginaldomanzotti.com.br/blog/cristo-e-rei-na-cruz-e-rei-glorificado/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-13",
-  "celebracao": "3º Domingo do Advento",
+  "data": "2026-12-15",
+  "celebracao": "Terça-feira da 3ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 61,1-2a.10-11"
-   },
-   {
-    "tipo": "Salmo",
-    "ref": "Lc 1,46-48.49-50.53-54"
-   },
-   {
-    "tipo": "2ª Leitura",
-    "ref": "Primeira Carta de São Paulo aos Tessalonicenses 5,16-24"
+    "ref": "Profecia de Sofonias 3,1-2.9-13"
    },
    {
     "tipo": "Evangelho",
-    "ref": "João 1,6-8.19-28"
+    "ref": "Mateus 21,28-32"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3o-domingo-do-advento-domingo-13-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-14T00:10:04Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-terca-feira-15-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-15T05:42:50Z"
  },
  "santo": {
-  "data": "2026-12-13",
-  "nome": "S. Luzia, virgem e mártir de Siracusa",
-  "resumo": "Também lembrados hoje: S. Aristão, mártir de Porto Romano.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/13.html",
-  "atualizadoEm": "2026-12-14T00:10:04Z"
+  "data": "2026-12-15",
+  "nome": "S. Valeriano, bispo na África e mártir",
+  "resumo": "",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/15.html",
+  "atualizadoEm": "2026-12-15T05:42:50Z"
  },
  "catequese": {
-  "data": "2026-12-13",
+  "data": "2026-12-15",
   "parte": "A profissão da fé",
-  "tema": "O que é a Igreja?",
-  "texto": "A Igreja é o povo que Deus reúne em Cristo, o Corpo de Cristo e o Templo do Espírito Santo. Ela é ao mesmo tempo visível e espiritual, formada por pessoas frágeis mas sustentada pela graça. Professamos que ela é una, santa, católica e apostólica.",
-  "cic": "CIC 748-870",
-  "pergunta": "De que forma você participa da vida da sua comunidade paroquial?",
+  "tema": "Maria, Mãe de Cristo e da Igreja",
+  "texto": "Maria foi associada de modo único à obra de seu Filho, desde a Anunciação até a cruz. Por isso a Igreja a honra como Mãe de Deus e nossa Mãe. A devoção a Maria sempre conduz a Jesus, e ela é o modelo perfeito de fé e de disponibilidade a Deus.",
+  "cic": "CIC 963-972",
+  "pergunta": "Como Maria pode ajudar você a dizer “sim” a Deus nas situações de hoje?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-13",
+    "parte": "A profissão da fé",
+    "tema": "O que é a Igreja?",
+    "texto": "A Igreja é o povo que Deus reúne em Cristo, o Corpo de Cristo e o Templo do Espírito Santo. Ela é ao mesmo tempo visível e espiritual, formada por pessoas frágeis mas sustentada pela graça. Professamos que ela é una, santa, católica e apostólica.",
+    "cic": "CIC 748-870",
+    "pergunta": "De que forma você participa da vida da sua comunidade paroquial?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-14T00:10:04Z"
+   },
    {
     "data": "2026-12-12",
     "parte": "A profissão da fé",
@@ -313,19 +315,9 @@
     "pergunta": "O seu domingo tem sido realmente um dia do Senhor?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
     "atualizadoEm": "2026-11-30T21:41:24Z"
-   },
-   {
-    "data": "2026-11-29",
-    "parte": "A vida em Cristo",
-    "tema": "Os Dez Mandamentos",
-    "texto": "Os Dez Mandamentos, dados por Deus a Moisés, resumem os deveres para com Deus e para com o próximo. Jesus não os aboliu, mas os levou à plenitude no mandamento do amor. Eles não são um peso, mas um caminho de liberdade e de vida.",
-    "cic": "CIC 2052-2082",
-    "pergunta": "Qual mandamento você sente que precisa viver com mais fidelidade?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
-    "atualizadoEm": "2026-11-29T17:11:34Z"
    }
   ],
-  "atualizadoEm": "2026-12-14T00:10:04Z"
+  "atualizadoEm": "2026-12-15T05:42:50Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
