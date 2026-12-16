@@ -1,104 +1,104 @@
 {
- "geradoEm": "2026-12-16T03:57:47Z",
+ "geradoEm": "2026-12-16T19:09:28Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-16T03:57:38Z",
+   "atualizadoEm": "2026-12-16T19:09:19Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Mensagem de Natal dos bispos de Cuba: é urgente um novo caminho",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cuba-bispos-mensagem-natal.html",
-     "data": "2026-12-15T18:20:00Z",
-     "secao": "Igreja"
+     "titulo": "Cuba, indulto presidencial a mais de 700 detentos por ocasião das festas de Natal",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/cuba-indulto-presidencial-libertacao-de-prisioneiros-festa-natal.html",
+     "data": "2026-12-16T18:01:00Z",
+     "secao": "Mundo"
     },
     {
-     "titulo": "Angola aprova OGE 2027, Bispos apelam à oração por um processo eleitoral pacífico",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/oge-bispos-oracao-eleicoes-pacificas-paz-justica-saude-educacao.html",
-     "data": "2026-12-15T15:18:28Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Discurso do Papa ao clero: uma palavra que renova, anima e faz bem",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/discurso-do-papa-ao-clero-uma-palavra-que-renova-anima-e-faz-b.html",
-     "data": "2026-12-15T15:05:00Z",
+     "titulo": "Leão XIV conversa por telefone com presidente de Israel sobre situação na Terra Santa",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telefonema-presidente-estado-israel-isaac-herzog.html",
+     "data": "2026-12-16T16:09:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Ucrânia: vítimas civis aumentam 63%, alerta Cesvi",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-vitimas-civis-aumentam-63-alerta-cevis.html",
-     "data": "2026-12-15T15:05:00Z",
+     "titulo": "Santa Sé na ONU: que a IA esteja a serviço de todos",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santa-se-na-onu-ia-inteligencia-artificial-esteja-servico-todos.html",
+     "data": "2026-12-16T15:34:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Talitha Kum alerta para a vulnerabilidade dos jovens ao tráfico de seres humanos",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-igreja-talitha-kum-trafico-pessoas-jovens-criancas.html",
+     "data": "2026-12-16T15:15:00Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Sínodo, Relatório sobre a formação dos bispos: foco no bem-estar espiritual",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/sinodo-relatorio-formacao-bispos-foco-bem-estar.html",
+     "data": "2026-12-16T15:13:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Novena de Natal \"Quando o Senhor chegar\"",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/novena-natal-quando-o-senhor-chegar.html",
+     "data": "2026-12-16T15:01:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "O Papa aos jovens do “LaborDì”: cultivai a esperança inspirando-vos no Evangelho",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-mensagem-labordi-trabalho-esperanca-evangelho-jovens.html",
+     "data": "2026-12-16T13:15:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "2,2 milhões de crianças precisam de ajuda humanitária na Ucrânia, alerta UNICEF",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-2-2-milhoes-de-criancas-precisam-de-assistencia-humanit.html",
+     "data": "2026-12-16T12:51:00Z",
      "secao": "Mundo"
     },
     {
-     "titulo": "Da primeira família católica ao primeiro sacerdote: a história de fé do povo Tangsa",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/india-ordenacao-primeiro-sacerdote-etnia-tangsa.html",
-     "data": "2026-12-15T14:48:00Z",
+     "titulo": "João Batista como a voz, o preparador dos caminhos do Senhor",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/joao-batista-voz-preparador-caminhos-senhor.html",
+     "data": "2026-12-16T12:49:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Dia Mundial da Paz: a cooperação como antídoto contra a lógica da dominação",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/coletiva-imprensa-apresentacao-mensagem-dia-mundial-paz.html",
-     "data": "2026-12-15T14:42:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Terra Santa, mensagem de Natal dos patriarcas: “Na reconciliação, a esperança\"",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/terra-santa-mensagem-natal-na-reconciliacao-esta-a-esperanca.html",
-     "data": "2026-12-15T14:33:00Z",
+     "titulo": "Empreendedora leva fé para produtos personalizados",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/atelie-ora-que-passa-elana-carolina-garcia-silva-tubarao-sc.html",
+     "data": "2026-12-16T12:09:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Violência armada rouba a infância de crianças na América Latina e no Caribe, alerta UNICEF",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/unicef-escalada-violencia-contra-criancas-america-latina-caribe.html",
-     "data": "2026-12-15T14:27:00Z",
-     "secao": "Mundo"
+     "titulo": "A proximidade do Papa com as populações afetadas pelo terremoto na China",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-terremoto-china-proximidade-solidariedade.html",
+     "data": "2026-12-16T10:47:00Z",
+     "secao": "Papa"
     },
     {
-     "titulo": "Leão XIV entregará Prêmio Ratzinger ao teólogo John Cavadini",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/premio-ratzinger-2026-leao-xiv-teologo-john-cavadini.html",
-     "data": "2026-12-15T13:32:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Selo comemorativo celebra os laços entre Vaticano e Armênia",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mekhitar-sebaste-selo-comemorativo-lacos-vaticano-armenia.html",
-     "data": "2026-12-15T13:14:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Líbano: núncio Borgia anuncia ajuda do Papa a famílias do sul do país",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/libano-nuncio-borgia-papa-leao-guerra-israel-beirute-paz.html",
-     "data": "2026-12-15T13:06:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Haiti: violência fecha 40 paróquias e agrava crise humanitária",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/haiti-violencia-fecha-40-paroquias-agrava-crise-humanitaria.html",
-     "data": "2026-12-15T12:57:00Z",
+     "titulo": "Igrejas Orientais Católicas: cinco grandes tradições que enriquecem a unidade da Igreja",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html",
+     "data": "2026-12-16T10:41:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Entre Roma e o Jubileu sacerdotal: conversa com o cardeal Scherer",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/entre-roma-jubileu-sacerdotal-conversa-cardeal-scherer.html",
-     "data": "2026-12-15T12:33:00Z",
-     "secao": "Vaticano"
+     "titulo": "Leão XIV: redescobrir o Oriente cristão e rezar pela unidade",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-audiencia-geral-igrejas-orientais-cristaos-unidade-pascoa.html",
+     "data": "2026-12-16T09:53:00Z",
+     "secao": "Papa"
     },
     {
-     "titulo": "Polônia, o cardeal Dziwisz: a liberdade exige vigilância",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/polonia-cardeal-dziwisz-missa-aniversario-lei-marcial-45-anos.html",
-     "data": "2026-12-15T12:12:00Z",
+     "titulo": "Haiti, apelo dos bispos para o Natal: basta de armas e violência, voltar às urnas",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/haiti-apelo-bispos-natal-basta-armas-violencia.html",
+     "data": "2026-12-16T09:24:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "\"A pastoral começa com a presença\": a missão dos Salesianos na Marinha ucraniana",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/salesianos-missao-marinha-ucraniana.html",
-     "data": "2026-12-15T11:28:00Z",
+     "titulo": "Padre Lício: a importância da família na prevenção ao suicídio",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/padre-licio-importancia-familia-prevencao-suicidio.html",
+     "data": "2026-12-16T09:05:00Z",
      "secao": "Igreja"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-16T03:57:40Z",
+   "atualizadoEm": "2026-12-16T19:09:22Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
