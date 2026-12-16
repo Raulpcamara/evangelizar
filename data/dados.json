@@ -1,104 +1,104 @@
 {
- "geradoEm": "2026-12-15T05:42:53Z",
+ "geradoEm": "2026-12-16T03:57:47Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-15T05:42:45Z",
+   "atualizadoEm": "2026-12-16T03:57:38Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Parolin fala por telefone com presidente do Irã: proximidade do Papa com o povo iraniano",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/telefonema-cardeal-secretario-estado-presidente-republica-ira.html",
-     "data": "2026-12-14T18:15:00Z",
+     "titulo": "Mensagem de Natal dos bispos de Cuba: é urgente um novo caminho",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cuba-bispos-mensagem-natal.html",
+     "data": "2026-12-15T18:20:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Angola aprova OGE 2027, Bispos apelam à oração por um processo eleitoral pacífico",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/oge-bispos-oracao-eleicoes-pacificas-paz-justica-saude-educacao.html",
+     "data": "2026-12-15T15:18:28Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Discurso do Papa ao clero: uma palavra que renova, anima e faz bem",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/discurso-do-papa-ao-clero-uma-palavra-que-renova-anima-e-faz-b.html",
+     "data": "2026-12-15T15:05:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Ucrânia: vítimas civis aumentam 63%, alerta Cesvi",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-vitimas-civis-aumentam-63-alerta-cevis.html",
+     "data": "2026-12-15T15:05:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Da primeira família católica ao primeiro sacerdote: a história de fé do povo Tangsa",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/india-ordenacao-primeiro-sacerdote-etnia-tangsa.html",
+     "data": "2026-12-15T14:48:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Dia Mundial da Paz: a cooperação como antídoto contra a lógica da dominação",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/coletiva-imprensa-apresentacao-mensagem-dia-mundial-paz.html",
+     "data": "2026-12-15T14:42:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Leão XIV: viver o silêncio como um espaço para ouvir o canto de paz que o Natal anuncia",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-concerto-natal-vaticano-silencio-canto-paz.html",
-     "data": "2026-12-14T18:12:00Z",
-     "secao": "Papa"
+     "titulo": "Terra Santa, mensagem de Natal dos patriarcas: “Na reconciliação, a esperança\"",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/terra-santa-mensagem-natal-na-reconciliacao-esta-a-esperanca.html",
+     "data": "2026-12-15T14:33:00Z",
+     "secao": "Igreja"
     },
     {
-     "titulo": "Mestres e artesãos do silêncio: uma linguagem que restitui dignidade ao ser humano",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mestres-artesaos-silencio-dicasterio-cultura-tolentino-mendonca.html",
-     "data": "2026-12-14T16:30:00Z",
+     "titulo": "Violência armada rouba a infância de crianças na América Latina e no Caribe, alerta UNICEF",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/unicef-escalada-violencia-contra-criancas-america-latina-caribe.html",
+     "data": "2026-12-15T14:27:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Leão XIV entregará Prêmio Ratzinger ao teólogo John Cavadini",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/premio-ratzinger-2026-leao-xiv-teologo-john-cavadini.html",
+     "data": "2026-12-15T13:32:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Moçambique. Paróquia de Nossa Senhora das Graças de Murrupula já tem novo pároco",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-igreja-paroquias-familias-jovens-criancas-justica.html",
-     "data": "2026-12-14T14:27:31Z",
-     "secao": "África"
+     "titulo": "Selo comemorativo celebra os laços entre Vaticano e Armênia",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mekhitar-sebaste-selo-comemorativo-lacos-vaticano-armenia.html",
+     "data": "2026-12-15T13:14:00Z",
+     "secao": "Vaticano"
     },
     {
-     "titulo": "Leão XIV ao clero: não gastar energia apenas para conservar estruturas",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-ao-clero-nao-gastar-energia-apenas-para-conservar.html",
-     "data": "2026-12-14T13:57:00Z",
-     "secao": "Papa"
+     "titulo": "Líbano: núncio Borgia anuncia ajuda do Papa a famílias do sul do país",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/libano-nuncio-borgia-papa-leao-guerra-israel-beirute-paz.html",
+     "data": "2026-12-15T13:06:00Z",
+     "secao": "Vaticano"
     },
     {
-     "titulo": "Patriarca Pizzaballa visita igrejas de Taybeh, na Cisjordânia",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-visita-igrejas-taybeh-vandalizadas-colonos-israel.html",
-     "data": "2026-12-14T12:21:00Z",
+     "titulo": "Haiti: violência fecha 40 paróquias e agrava crise humanitária",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/haiti-violencia-fecha-40-paroquias-agrava-crise-humanitaria.html",
+     "data": "2026-12-15T12:57:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Leão XIV: a paz começa em consciências capazes de fazer silêncio e refletir",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-artistas-silencio-dicasterio-cultura-vaticano.html",
-     "data": "2026-12-14T12:19:00Z",
-     "secao": "Papa"
+     "titulo": "Entre Roma e o Jubileu sacerdotal: conversa com o cardeal Scherer",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/entre-roma-jubileu-sacerdotal-conversa-cardeal-scherer.html",
+     "data": "2026-12-15T12:33:00Z",
+     "secao": "Vaticano"
     },
     {
-     "titulo": "Bispos de Nampula condenam massacres em Cabo Delgado e exigem fim imediato da guerra",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cabo-delgado-violencia-bispos-protecao-populacao-direitos.html",
-     "data": "2026-12-14T12:08:42Z",
+     "titulo": "Polônia, o cardeal Dziwisz: a liberdade exige vigilância",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/polonia-cardeal-dziwisz-missa-aniversario-lei-marcial-45-anos.html",
+     "data": "2026-12-15T12:12:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Líbano: Dom Chami faz apelo ao jejum e à oração pela paz",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/libano-paz-guerra-israel-oriente-medio-beirut-chamas-igreja.html",
-     "data": "2026-12-14T11:22:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Lusofonias – MIÑÁN, o Irmãozinho",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/migracoes-mediterraneo-violencia-media-papa-francisco-natal.html",
-     "data": "2026-12-14T11:05:00Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Francisco “era o único líder mundial que tinha uma visão global”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/igreja-papa-francisco-paz-terra-santa-cymerman-paz-siria-media.html",
-     "data": "2026-12-14T10:02:19Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Advento de oração e solidariedade em Mianmar",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/myanmar-advento-comunidades-catolicas-oracao-solidariedade.html",
-     "data": "2026-12-14T09:37:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Em ano pré-eleitoral, Bispo de Caxito alerta contra manipulação da população",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-eleicoes-bispos-manipulacao-sociedade-civil-justica-paz.html",
-     "data": "2026-12-14T09:34:36Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Igreja angolana em júbilo com a nomeação de Dom Imbamba ao Colégio Cardinalício",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/angola-dom-imbamba-anuncio-cardeal-consistorio-reacao-igreja.html",
-     "data": "2026-12-14T08:52:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Cem anos de missão dos jesuítas em Hong Kong",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cem-anos-missao-padres-jesuitas-hong-kong.html",
-     "data": "2026-12-14T08:47:00Z",
+     "titulo": "\"A pastoral começa com a presença\": a missão dos Salesianos na Marinha ucraniana",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/salesianos-missao-marinha-ucraniana.html",
+     "data": "2026-12-15T11:28:00Z",
      "secao": "Igreja"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-15T05:42:47Z",
+   "atualizadoEm": "2026-12-16T03:57:40Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-15",
-  "celebracao": "Terça-feira da 3ª Semana do Advento",
+  "data": "2026-12-16",
+  "celebracao": "Quarta-feira da 3ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Profecia de Sofonias 3,1-2.9-13"
+    "ref": "Livro do Profeta Isaías 45,6b-8.18.21b-25"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 21,28-32"
+    "ref": "Lucas 7,19-23"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-terca-feira-15-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-15T05:42:50Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-quarta-feira-16-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-16T03:57:43Z"
  },
  "santo": {
-  "data": "2026-12-15",
-  "nome": "S. Valeriano, bispo na África e mártir",
-  "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/15.html",
-  "atualizadoEm": "2026-12-15T05:42:50Z"
+  "data": "2026-12-16",
+  "nome": "S. Davi, rei e profeta",
+  "resumo": "Também lembrados hoje: S. Adelaide, imperatriz.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/16.html",
+  "atualizadoEm": "2026-12-16T03:57:44Z"
  },
  "catequese": {
-  "data": "2026-12-15",
+  "data": "2026-12-16",
   "parte": "A profissão da fé",
-  "tema": "Maria, Mãe de Cristo e da Igreja",
-  "texto": "Maria foi associada de modo único à obra de seu Filho, desde a Anunciação até a cruz. Por isso a Igreja a honra como Mãe de Deus e nossa Mãe. A devoção a Maria sempre conduz a Jesus, e ela é o modelo perfeito de fé e de disponibilidade a Deus.",
-  "cic": "CIC 963-972",
-  "pergunta": "Como Maria pode ajudar você a dizer “sim” a Deus nas situações de hoje?",
+  "tema": "Creio na vida eterna",
+  "texto": "Para o cristão, a morte é a passagem para a vida plena com Deus. Cada pessoa é julgada pelo amor que viveu, e o céu é a comunhão perfeita com a Trindade, com Maria e com todos os santos. Essa esperança nos ajuda a viver o presente com responsabilidade e confiança.",
+  "cic": "CIC 1020-1050",
+  "pergunta": "Se hoje fosse o seu último dia, o que você faria de diferente?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-15",
+    "parte": "A profissão da fé",
+    "tema": "Maria, Mãe de Cristo e da Igreja",
+    "texto": "Maria foi associada de modo único à obra de seu Filho, desde a Anunciação até a cruz. Por isso a Igreja a honra como Mãe de Deus e nossa Mãe. A devoção a Maria sempre conduz a Jesus, e ela é o modelo perfeito de fé e de disponibilidade a Deus.",
+    "cic": "CIC 963-972",
+    "pergunta": "Como Maria pode ajudar você a dizer “sim” a Deus nas situações de hoje?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-15T05:42:50Z"
+   },
    {
     "data": "2026-12-13",
     "parte": "A profissão da fé",
@@ -305,19 +315,9 @@
     "pergunta": "Que frase do Pai-Nosso você quer rezar com mais atenção hoje?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
     "atualizadoEm": "2026-12-01T20:16:17Z"
-   },
-   {
-    "data": "2026-11-30",
-    "parte": "A vida em Cristo",
-    "tema": "Guardar o Dia do Senhor",
-    "texto": "O domingo é o dia da Ressurreição de Cristo e o dia do Senhor. Os católicos são chamados a participar da Missa dominical e a dedicar esse dia ao descanso, à família e às obras de caridade. Celebrar o domingo é lembrar que a nossa vida pertence a Deus.",
-    "cic": "CIC 2168-2195",
-    "pergunta": "O seu domingo tem sido realmente um dia do Senhor?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
-    "atualizadoEm": "2026-11-30T21:41:24Z"
    }
   ],
-  "atualizadoEm": "2026-12-15T05:42:50Z"
+  "atualizadoEm": "2026-12-16T03:57:44Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
