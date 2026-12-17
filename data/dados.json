@@ -1,104 +1,104 @@
 {
- "geradoEm": "2026-12-16T19:09:28Z",
+ "geradoEm": "2026-12-17T15:24:21Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-16T19:09:19Z",
+   "atualizadoEm": "2026-12-17T15:24:14Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Cuba, indulto presidencial a mais de 700 detentos por ocasião das festas de Natal",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/cuba-indulto-presidencial-libertacao-de-prisioneiros-festa-natal.html",
-     "data": "2026-12-16T18:01:00Z",
+     "titulo": "Pizzaballa em Gaza para o Natal: visitas e encontros com toda a comunidade",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-patriarca-latino-jerusalem-em-gaza-sagrada-familia.html",
+     "data": "2026-12-17T14:45:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Igreja e inteligência artificial em debate nas Jornadas Salesianas de Comunicação",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/jornadas-salesianas-de-comunicacao-lisboa-igreja-ia.html",
+     "data": "2026-12-17T12:46:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Síria: quatro boinas-azuis da ONU mortos em ataque das FDI. Israel inicia investigação",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/siria-mortos-engano-quatro-boinas-azuis-onu-israel-investigacao.html",
+     "data": "2026-12-17T12:45:00Z",
      "secao": "Mundo"
     },
     {
-     "titulo": "Leão XIV conversa por telefone com presidente de Israel sobre situação na Terra Santa",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telefonema-presidente-estado-israel-isaac-herzog.html",
-     "data": "2026-12-16T16:09:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Santa Sé na ONU: que a IA esteja a serviço de todos",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santa-se-na-onu-ia-inteligencia-artificial-esteja-servico-todos.html",
-     "data": "2026-12-16T15:34:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Talitha Kum alerta para a vulnerabilidade dos jovens ao tráfico de seres humanos",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-igreja-talitha-kum-trafico-pessoas-jovens-criancas.html",
-     "data": "2026-12-16T15:15:00Z",
+     "titulo": "Associação Rádio Maria de Cabo Verde tem novo Conselho de Administração",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-cabo-verde-media-radio-maria-evangelizar-cardeais-governo.html",
+     "data": "2026-12-17T11:19:14Z",
      "secao": "África"
     },
     {
-     "titulo": "Sínodo, Relatório sobre a formação dos bispos: foco no bem-estar espiritual",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/sinodo-relatorio-formacao-bispos-foco-bem-estar.html",
-     "data": "2026-12-16T15:13:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Novena de Natal \"Quando o Senhor chegar\"",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/novena-natal-quando-o-senhor-chegar.html",
-     "data": "2026-12-16T15:01:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "O Papa aos jovens do “LaborDì”: cultivai a esperança inspirando-vos no Evangelho",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-mensagem-labordi-trabalho-esperanca-evangelho-jovens.html",
-     "data": "2026-12-16T13:15:00Z",
+     "titulo": "Papa sobre dependências: fragilidade se transformou em lucro. Reprimir não basta",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-recuperacao-prevencao-toxicodependencia.html",
+     "data": "2026-12-17T11:15:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "2,2 milhões de crianças precisam de ajuda humanitária na Ucrânia, alerta UNICEF",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-2-2-milhoes-de-criancas-precisam-de-assistencia-humanit.html",
-     "data": "2026-12-16T12:51:00Z",
+     "titulo": "Sudão do Sul: o difícil voto dos deslocados entre isolamento, insegurança e pobreza",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/sudao-sul-eleicoes-deslocados-internos-pobres-direitos.html",
+     "data": "2026-12-17T11:09:00Z",
      "secao": "Mundo"
     },
     {
-     "titulo": "João Batista como a voz, o preparador dos caminhos do Senhor",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/joao-batista-voz-preparador-caminhos-senhor.html",
-     "data": "2026-12-16T12:49:00Z",
+     "titulo": "Cultura da Vida: a missão do homem de proteger a vida",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cultura-vida-joao-paulo-ii-familiaris-consortio-evangelium-vitae.html",
+     "data": "2026-12-17T10:37:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Empreendedora leva fé para produtos personalizados",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/atelie-ora-que-passa-elana-carolina-garcia-silva-tubarao-sc.html",
-     "data": "2026-12-16T12:09:00Z",
+     "titulo": "Pizzaballa a Eisenkot: que se inicie uma nova era de reconciliação",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/oriente-medio-pizzaballa-cristaos-judeus-israel-palestina.html",
+     "data": "2026-12-17T10:30:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "A proximidade do Papa com as populações afetadas pelo terremoto na China",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-terremoto-china-proximidade-solidariedade.html",
-     "data": "2026-12-16T10:47:00Z",
+     "titulo": "Guerras sem fim: 20 países em risco humanitário em 2027",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/guerra-paz-irc-emergencia-humanitaria-mundo-direito.html",
+     "data": "2026-12-17T09:52:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "No Paquistão, uma em cada cinco não tem o que comer",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/paquistao-fome-15-milhoes-persoas-emergencia-seca-terrorismo.html",
+     "data": "2026-12-17T09:26:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Papa recorda testemunho de padre que sofreu martírio por não violar o sigilo da confissão",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-recorda-testemunho-de-padre-que-sofreu-martirio-por-nao.html",
+     "data": "2026-12-17T09:22:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Igrejas Orientais Católicas: cinco grandes tradições que enriquecem a unidade da Igreja",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html",
-     "data": "2026-12-16T10:41:00Z",
-     "secao": "Igreja"
+     "titulo": "Do Sudão à Gaza, passando pela Ucrânia: nos últimos doze meses, guerras mataram 235.399 pessoas",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/guerras-mataram-235-399-pessoas-ultimos-doze-meses.html",
+     "data": "2026-12-17T09:01:00Z",
+     "secao": "Mundo"
     },
     {
-     "titulo": "Leão XIV: redescobrir o Oriente cristão e rezar pela unidade",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-audiencia-geral-igrejas-orientais-cristaos-unidade-pascoa.html",
-     "data": "2026-12-16T09:53:00Z",
-     "secao": "Papa"
+     "titulo": "Entre a violência e a esperança, Igreja acolhe vítimas da guerra na RD do Congo",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/rdcongo-violencia-esperanca-igreja-acolhe-vitimas-guerra.html",
+     "data": "2026-12-17T08:05:00Z",
+     "secao": "Mundo"
     },
     {
-     "titulo": "Haiti, apelo dos bispos para o Natal: basta de armas e violência, voltar às urnas",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/haiti-apelo-bispos-natal-basta-armas-violencia.html",
-     "data": "2026-12-16T09:24:00Z",
-     "secao": "Igreja"
+     "titulo": "Níger: êxodo forçado de 13 mil nômades Mahamid em fuga para a Nigéria",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/niger-nigeria-nomades-exodo-boko-haram.html",
+     "data": "2026-12-17T07:43:00Z",
+     "secao": "Mundo"
     },
     {
-     "titulo": "Padre Lício: a importância da família na prevenção ao suicídio",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/padre-licio-importancia-familia-prevencao-suicidio.html",
-     "data": "2026-12-16T09:05:00Z",
-     "secao": "Igreja"
+     "titulo": "OSCE denuncia violência sexual contra mulheres e meninas nos territórios ocupados da Ucrânia",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-territorios-ocupados-mulheres-meninas-vitimas-violencia.html",
+     "data": "2026-12-17T07:42:00Z",
+     "secao": "Mundo"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-16T19:09:22Z",
+   "atualizadoEm": "2026-12-17T15:24:16Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-16",
-  "celebracao": "Quarta-feira da 3ª Semana do Advento",
+  "data": "2026-12-17",
+  "celebracao": "Quinta-feira da 3ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 45,6b-8.18.21b-25"
+    "ref": "Livro do Gênesis 49,2.8-10"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 7,19-23"
+    "ref": "Mateus 1,1-17"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-quarta-feira-16-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-16T03:57:43Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-quinta-feira-17-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-17T15:24:19Z"
  },
  "santo": {
-  "data": "2026-12-16",
-  "nome": "S. Davi, rei e profeta",
-  "resumo": "Também lembrados hoje: S. Adelaide, imperatriz.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/16.html",
-  "atualizadoEm": "2026-12-16T03:57:44Z"
+  "data": "2026-12-17",
+  "nome": "S. Daniel, profeta",
+  "resumo": "Também lembrados hoje: SS. Ananias, Azarias e Misael; S. João da Mata, sacerdote, fundator dos Trinitários.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/17.html",
+  "atualizadoEm": "2026-12-17T15:24:19Z"
  },
  "catequese": {
-  "data": "2026-12-16",
-  "parte": "A profissão da fé",
-  "tema": "Creio na vida eterna",
-  "texto": "Para o cristão, a morte é a passagem para a vida plena com Deus. Cada pessoa é julgada pelo amor que viveu, e o céu é a comunhão perfeita com a Trindade, com Maria e com todos os santos. Essa esperança nos ajuda a viver o presente com responsabilidade e confiança.",
-  "cic": "CIC 1020-1050",
-  "pergunta": "Se hoje fosse o seu último dia, o que você faria de diferente?",
-  "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+  "data": "2026-12-17",
+  "parte": "A celebração do mistério cristão",
+  "tema": "O que são os sacramentos?",
+  "texto": "Os sacramentos são sinais eficazes da graça, instituídos por Cristo e confiados à Igreja. Por meio deles, Deus age de verdade em nossa vida: não são apenas símbolos. São sete: Batismo, Crisma, Eucaristia, Penitência, Unção dos Enfermos, Ordem e Matrimônio.",
+  "cic": "CIC 1113-1134",
+  "pergunta": "Qual sacramento você sente necessidade de viver com mais frequência ou profundidade?",
+  "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-16",
+    "parte": "A profissão da fé",
+    "tema": "Creio na vida eterna",
+    "texto": "Para o cristão, a morte é a passagem para a vida plena com Deus. Cada pessoa é julgada pelo amor que viveu, e o céu é a comunhão perfeita com a Trindade, com Maria e com todos os santos. Essa esperança nos ajuda a viver o presente com responsabilidade e confiança.",
+    "cic": "CIC 1020-1050",
+    "pergunta": "Se hoje fosse o seu último dia, o que você faria de diferente?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
+    "atualizadoEm": "2026-12-16T03:57:44Z"
+   },
    {
     "data": "2026-12-15",
     "parte": "A profissão da fé",
@@ -305,19 +315,9 @@
     "pergunta": "Você consegue reservar alguns minutos de silêncio diante de Deus hoje?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
     "atualizadoEm": "2026-12-02T06:10:40Z"
-   },
-   {
-    "data": "2026-12-01",
-    "parte": "A oração cristã",
-    "tema": "O Pai-Nosso, resumo do Evangelho",
-    "texto": "O Pai-Nosso é a oração que o próprio Jesus ensinou aos discípulos. Nela chamamos Deus de Pai e fazemos sete pedidos: os três primeiros voltados para a glória de Deus e os quatro últimos para as nossas necessidades. Por isso a Igreja a chama de resumo de todo o Evangelho.",
-    "cic": "CIC 2759-2865",
-    "pergunta": "Que frase do Pai-Nosso você quer rezar com mais atenção hoje?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
-    "atualizadoEm": "2026-12-01T20:16:17Z"
    }
   ],
-  "atualizadoEm": "2026-12-16T03:57:44Z"
+  "atualizadoEm": "2026-12-17T15:24:19Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
