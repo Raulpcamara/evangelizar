@@ -1,10 +1,58 @@
 {
- "geradoEm": "2026-12-17T15:24:21Z",
+ "geradoEm": "2026-12-18T15:22:52Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-17T15:24:14Z",
+   "atualizadoEm": "2026-12-18T15:22:45Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "Papa: a vida de cada jovem é uma obra-prima única de Deus!",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-saudacao-jovens-acao-catolica-italiana.html",
+     "data": "2026-12-18T12:03:37Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Leão XIV se encontra com bispos poloneses: construir unidade, construir pontes",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-bispos-polonia-vaticano-unidade.html",
+     "data": "2026-12-18T11:08:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Félix Varela, construtor de pontes entre fé, cultura e liberdade",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/legado-de-felix-varela-entre-fe-cultura-e-liberdade.html",
+     "data": "2026-12-18T10:59:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Papa aborda Igrejas orientais católicas, presentes no Brasil com mais de um milhão de fiéis",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html",
+     "data": "2026-12-18T09:52:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Curiosidades sobre a Igreja Católica: A Ordem dos Cavaleiros Templários",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-ordem-cavaleiros-templarios.html",
+     "data": "2026-12-18T09:18:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Pasolini: de Ester e Maria, a coragem de não deixar que o medo decida",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pasolini-ester-maria-coragem-medo-papa-vaticano-advento.html",
+     "data": "2026-12-18T09:04:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Comunidade Colo de Deus em Aparecida: a força do Evangelho",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/comunidade-colo-deus-aparecida-forca-evangelho.html",
+     "data": "2026-12-17T16:06:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Colômbia, mensagem de Natal dos bispos: desarmar os corações e depor as armas",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/colombia-mensagem-natal-bispos-desarmar-coracoes.html",
+     "data": "2026-12-17T15:21:00Z",
+     "secao": "Igreja"
+    },
     {
      "titulo": "Pizzaballa em Gaza para o Natal: visitas e encontros com toda a comunidade",
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-patriarca-latino-jerusalem-em-gaza-sagrada-familia.html",
@@ -46,61 +94,17 @@
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cultura-vida-joao-paulo-ii-familiaris-consortio-evangelium-vitae.html",
      "data": "2026-12-17T10:37:00Z",
      "secao": "Igreja"
-    },
-    {
-     "titulo": "Pizzaballa a Eisenkot: que se inicie uma nova era de reconciliação",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/oriente-medio-pizzaballa-cristaos-judeus-israel-palestina.html",
-     "data": "2026-12-17T10:30:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Guerras sem fim: 20 países em risco humanitário em 2027",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/guerra-paz-irc-emergencia-humanitaria-mundo-direito.html",
-     "data": "2026-12-17T09:52:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "No Paquistão, uma em cada cinco não tem o que comer",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/paquistao-fome-15-milhoes-persoas-emergencia-seca-terrorismo.html",
-     "data": "2026-12-17T09:26:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Papa recorda testemunho de padre que sofreu martírio por não violar o sigilo da confissão",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-recorda-testemunho-de-padre-que-sofreu-martirio-por-nao.html",
-     "data": "2026-12-17T09:22:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Do Sudão à Gaza, passando pela Ucrânia: nos últimos doze meses, guerras mataram 235.399 pessoas",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/guerras-mataram-235-399-pessoas-ultimos-doze-meses.html",
-     "data": "2026-12-17T09:01:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Entre a violência e a esperança, Igreja acolhe vítimas da guerra na RD do Congo",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/rdcongo-violencia-esperanca-igreja-acolhe-vitimas-guerra.html",
-     "data": "2026-12-17T08:05:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Níger: êxodo forçado de 13 mil nômades Mahamid em fuga para a Nigéria",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/niger-nigeria-nomades-exodo-boko-haram.html",
-     "data": "2026-12-17T07:43:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "OSCE denuncia violência sexual contra mulheres e meninas nos territórios ocupados da Ucrânia",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-territorios-ocupados-mulheres-meninas-vitimas-violencia.html",
-     "data": "2026-12-17T07:42:00Z",
-     "secao": "Mundo"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-17T15:24:16Z",
+   "atualizadoEm": "2026-12-18T15:22:47Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "É amanhã! Evento reúne momentos de fé, oração e música com Padre Reginaldo Manzotti",
+     "link": "https://padrereginaldomanzotti.com.br/blog/e-amanha-evento-reune-momentos-de-fe-oracao-e-musica-com-padre-reginaldo-manzotti/"
+    },
     {
      "titulo": "Santa Missa em Ação de Graças marca início de nova etapa na Terra Prometida",
      "link": "https://padrereginaldomanzotti.com.br/blog/santa-missa-em-acao-de-gracas-marca-inicio-de-nova-etapa-na-terra-prometida/"
@@ -136,46 +140,52 @@
     {
      "titulo": "Advento: tempo de vigilância e conversão",
      "link": "https://padrereginaldomanzotti.com.br/blog/advento-tempo-de-vigilancia-e-conversao/"
-    },
-    {
-     "titulo": "A Mãe da medalha milagrosa",
-     "link": "https://padrereginaldomanzotti.com.br/blog/a-mae-da-medalha-milagrosa/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-17",
-  "celebracao": "Quinta-feira da 3ª Semana do Advento",
+  "data": "2026-12-18",
+  "celebracao": "Sexta-feira da 3ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Gênesis 49,2.8-10"
+    "ref": "Livro do Profeta Jeremias 23,5-8"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 1,1-17"
+    "ref": "Mateus 1,18-24"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-quinta-feira-17-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-17T15:24:19Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-sexta-feira-18-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-18T15:22:50Z"
  },
  "santo": {
-  "data": "2026-12-17",
-  "nome": "S. Daniel, profeta",
-  "resumo": "Também lembrados hoje: SS. Ananias, Azarias e Misael; S. João da Mata, sacerdote, fundator dos Trinitários.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/17.html",
-  "atualizadoEm": "2026-12-17T15:24:19Z"
+  "data": "2026-12-18",
+  "nome": "S. Malaquias, profeta",
+  "resumo": "Também lembrados hoje: S. Gaciano, bispo de Tours.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/18.html",
+  "atualizadoEm": "2026-12-18T15:22:50Z"
  },
  "catequese": {
-  "data": "2026-12-17",
+  "data": "2026-12-18",
   "parte": "A celebração do mistério cristão",
-  "tema": "O que são os sacramentos?",
-  "texto": "Os sacramentos são sinais eficazes da graça, instituídos por Cristo e confiados à Igreja. Por meio deles, Deus age de verdade em nossa vida: não são apenas símbolos. São sete: Batismo, Crisma, Eucaristia, Penitência, Unção dos Enfermos, Ordem e Matrimônio.",
-  "cic": "CIC 1113-1134",
-  "pergunta": "Qual sacramento você sente necessidade de viver com mais frequência ou profundidade?",
+  "tema": "O Batismo",
+  "texto": "O Batismo é a porta da vida cristã. Por ele somos libertados do pecado, renascemos como filhos de Deus, tornamo-nos membros de Cristo e da Igreja. Ele marca a alma para sempre e nos chama a viver como discípulos.",
+  "cic": "CIC 1213-1284",
+  "pergunta": "Você sabe a data do seu Batismo? Que tal celebrá-la como um aniversário de fé?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-17",
+    "parte": "A celebração do mistério cristão",
+    "tema": "O que são os sacramentos?",
+    "texto": "Os sacramentos são sinais eficazes da graça, instituídos por Cristo e confiados à Igreja. Por meio deles, Deus age de verdade em nossa vida: não são apenas símbolos. São sete: Batismo, Crisma, Eucaristia, Penitência, Unção dos Enfermos, Ordem e Matrimônio.",
+    "cic": "CIC 1113-1134",
+    "pergunta": "Qual sacramento você sente necessidade de viver com mais frequência ou profundidade?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
+    "atualizadoEm": "2026-12-17T15:24:19Z"
+   },
    {
     "data": "2026-12-16",
     "parte": "A profissão da fé",
@@ -305,19 +315,9 @@
     "pergunta": "Que inquietações do seu coração podem ser, na verdade, sede de Deus?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-12-03T10:42:26Z"
-   },
-   {
-    "data": "2026-12-02",
-    "parte": "A oração cristã",
-    "tema": "Meditação e contemplação",
-    "texto": "A Igreja ensina três expressões da oração: a vocal, a meditação e a contemplação. Meditar é refletir com calma sobre a Palavra de Deus para aplicá-la à vida. Contemplar é estar diante de Deus em silêncio amoroso, como quem simplesmente olha e se deixa olhar por Ele.",
-    "cic": "CIC 2700-2724",
-    "pergunta": "Você consegue reservar alguns minutos de silêncio diante de Deus hoje?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
-    "atualizadoEm": "2026-12-02T06:10:40Z"
    }
   ],
-  "atualizadoEm": "2026-12-17T15:24:19Z"
+  "atualizadoEm": "2026-12-18T15:22:50Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
