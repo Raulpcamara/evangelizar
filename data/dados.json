@@ -1,104 +1,104 @@
 {
- "geradoEm": "2026-12-18T15:22:52Z",
+ "geradoEm": "2026-12-19T14:42:16Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-18T15:22:45Z",
+   "atualizadoEm": "2026-12-19T14:42:07Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Papa: a vida de cada jovem é uma obra-prima única de Deus!",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-saudacao-jovens-acao-catolica-italiana.html",
-     "data": "2026-12-18T12:03:37Z",
+     "titulo": "São Belarmino, a paróquia que aguarda o Papa Leão",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html",
+     "data": "2026-12-19T12:50:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Papa Leão destaca missão da teologia e legado de Bento XVI",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-destaca-missao-teologia-legado-bento-xvi.html",
+     "data": "2026-12-19T11:39:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Leão XIV se encontra com bispos poloneses: construir unidade, construir pontes",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-bispos-polonia-vaticano-unidade.html",
-     "data": "2026-12-18T11:08:00Z",
+     "titulo": "Em breve beatificados três mártires, testemunhas da fé",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/beatificados-tres-martires-testemunhas-fe.html",
+     "data": "2026-12-19T11:10:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Félix Varela, construtor de pontes entre fé, cultura e liberdade",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/legado-de-felix-varela-entre-fe-cultura-e-liberdade.html",
-     "data": "2026-12-18T10:59:00Z",
+     "titulo": "Rodolfo Lunkenbein e Simão Bororo rumo à beatificação: Papa reconhece o martírio",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/rodolfo-lunkenbein-simao-bororo-beatificacao-papa.html",
+     "data": "2026-12-19T11:06:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Natal: O que os anjos estão tentando nos mostrar?",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-que-anjos-estao-tentando-mostrar.html",
+     "data": "2026-12-19T10:05:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Nos 400 anos das Missões Jesuítico-Guarani, os jovens vocacionados",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/400-anos-missoes-jesuitico-guarani-jovens-vocacionados.html",
+     "data": "2026-12-19T09:54:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Lampedusa, Zuppi: não é fatalidade; salvar todos os migrantes é um dever moral",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/lampedusa-zuppi-fatalidade-salvar-todos-migrantes.html",
+     "data": "2026-12-19T09:19:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Santinhoz completa 14 anos de missão na evangelização e catequese infantil",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/santinhoz-14-anos-missao-evangelizacao-catequese.html",
+     "data": "2026-12-19T08:26:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Papa Francisco: uma placa para relembrar os 12 anos em “casa”",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/papa-francisco-santa-marta-placa-relembrar.html",
+     "data": "2026-12-19T08:13:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Papa aborda Igrejas orientais católicas, presentes no Brasil com mais de um milhão de fiéis",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html",
-     "data": "2026-12-18T09:52:00Z",
+     "titulo": "Natal: Deus nos ama!",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-deus-ama.html",
+     "data": "2026-12-19T07:54:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Curiosidades sobre a Igreja Católica: A Ordem dos Cavaleiros Templários",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-ordem-cavaleiros-templarios.html",
-     "data": "2026-12-18T09:18:00Z",
+     "titulo": "A visibilidade de Deus pela Encarnação do Verbo",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/visibilidade-deus-encarnacao-verbo.html",
+     "data": "2026-12-19T07:46:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Pasolini: de Ester e Maria, a coragem de não deixar que o medo decida",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pasolini-ester-maria-coragem-medo-papa-vaticano-advento.html",
-     "data": "2026-12-18T09:04:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Comunidade Colo de Deus em Aparecida: a força do Evangelho",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/comunidade-colo-deus-aparecida-forca-evangelho.html",
-     "data": "2026-12-17T16:06:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Colômbia, mensagem de Natal dos bispos: desarmar os corações e depor as armas",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/colombia-mensagem-natal-bispos-desarmar-coracoes.html",
-     "data": "2026-12-17T15:21:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Pizzaballa em Gaza para o Natal: visitas e encontros com toda a comunidade",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-patriarca-latino-jerusalem-em-gaza-sagrada-familia.html",
-     "data": "2026-12-17T14:45:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Igreja e inteligência artificial em debate nas Jornadas Salesianas de Comunicação",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/jornadas-salesianas-de-comunicacao-lisboa-igreja-ia.html",
-     "data": "2026-12-17T12:46:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Síria: quatro boinas-azuis da ONU mortos em ataque das FDI. Israel inicia investigação",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/siria-mortos-engano-quatro-boinas-azuis-onu-israel-investigacao.html",
-     "data": "2026-12-17T12:45:00Z",
+     "titulo": "2027: a nova (des)ordem mundial e os velhos desafios",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/2027-nova-des-ordem-mundial-velhos-desafios.html",
+     "data": "2026-12-19T07:37:13Z",
      "secao": "Mundo"
     },
     {
-     "titulo": "Associação Rádio Maria de Cabo Verde tem novo Conselho de Administração",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-cabo-verde-media-radio-maria-evangelizar-cardeais-governo.html",
-     "data": "2026-12-17T11:19:14Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Papa sobre dependências: fragilidade se transformou em lucro. Reprimir não basta",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-recuperacao-prevencao-toxicodependencia.html",
-     "data": "2026-12-17T11:15:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Sudão do Sul: o difícil voto dos deslocados entre isolamento, insegurança e pobreza",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/sudao-sul-eleicoes-deslocados-internos-pobres-direitos.html",
-     "data": "2026-12-17T11:09:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Cultura da Vida: a missão do homem de proteger a vida",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cultura-vida-joao-paulo-ii-familiaris-consortio-evangelium-vitae.html",
-     "data": "2026-12-17T10:37:00Z",
+     "titulo": "Antonio Cardoso na Canção e a Prece: A voz de Maria",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-voz-maria.html",
+     "data": "2026-12-19T07:00:00Z",
      "secao": "Igreja"
+    },
+    {
+     "titulo": "Reflexão para o IV Domingo do Advento",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-iv-domingo-advento.html",
+     "data": "2026-12-19T07:00:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Ataques russos também atingem a cultura: mais de 350 artistas mortos na Ucrânia",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/bailarina-ucraniana-natalia-korobochka-morre-em-ataque-russo.html",
+     "data": "2026-12-18T20:29:00Z",
+     "secao": "Mundo"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-18T15:22:47Z",
+   "atualizadoEm": "2026-12-19T14:42:10Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-18",
-  "celebracao": "Sexta-feira da 3ª Semana do Advento",
+  "data": "2026-12-19",
+  "celebracao": "Sábado da 3ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Jeremias 23,5-8"
+    "ref": "Livro dos Juízes 13,2-7.24-25a"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 1,18-24"
+    "ref": "Lucas 1,5-25"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-sexta-feira-18-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-18T15:22:50Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-sabado-19-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-19T14:42:13Z"
  },
  "santo": {
-  "data": "2026-12-18",
-  "nome": "S. Malaquias, profeta",
-  "resumo": "Também lembrados hoje: S. Gaciano, bispo de Tours.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/18.html",
-  "atualizadoEm": "2026-12-18T15:22:50Z"
+  "data": "2026-12-19",
+  "nome": "S. Anastásio, papa",
+  "resumo": "",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/19.html",
+  "atualizadoEm": "2026-12-19T14:42:13Z"
  },
  "catequese": {
-  "data": "2026-12-18",
+  "data": "2026-12-19",
   "parte": "A celebração do mistério cristão",
-  "tema": "O Batismo",
-  "texto": "O Batismo é a porta da vida cristã. Por ele somos libertados do pecado, renascemos como filhos de Deus, tornamo-nos membros de Cristo e da Igreja. Ele marca a alma para sempre e nos chama a viver como discípulos.",
-  "cic": "CIC 1213-1284",
-  "pergunta": "Você sabe a data do seu Batismo? Que tal celebrá-la como um aniversário de fé?",
+  "tema": "A Crisma",
+  "texto": "Na Confirmação, ou Crisma, o batizado recebe a plenitude do Espírito Santo, como os apóstolos em Pentecostes. Ela fortalece a união com Cristo e com a Igreja e dá força especial para testemunhar a fé. É por isso chamada de sacramento da maturidade cristã.",
+  "cic": "CIC 1285-1321",
+  "pergunta": "Em que ambiente você é chamado a testemunhar a fé com mais coragem?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-18",
+    "parte": "A celebração do mistério cristão",
+    "tema": "O Batismo",
+    "texto": "O Batismo é a porta da vida cristã. Por ele somos libertados do pecado, renascemos como filhos de Deus, tornamo-nos membros de Cristo e da Igreja. Ele marca a alma para sempre e nos chama a viver como discípulos.",
+    "cic": "CIC 1213-1284",
+    "pergunta": "Você sabe a data do seu Batismo? Que tal celebrá-la como um aniversário de fé?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
+    "atualizadoEm": "2026-12-18T15:22:50Z"
+   },
    {
     "data": "2026-12-17",
     "parte": "A celebração do mistério cristão",
@@ -305,19 +315,9 @@
     "pergunta": "Em que momentos da sua vida você percebeu Deus falando com você?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-12-04T07:15:49Z"
-   },
-   {
-    "data": "2026-12-03",
-    "parte": "A profissão da fé",
-    "tema": "Por que buscamos a Deus?",
-    "texto": "O Catecismo começa lembrando que o desejo de Deus está inscrito no coração de toda pessoa, porque fomos criados por Ele e para Ele. Por isso, mesmo quem não conhece a fé sente sede de sentido, de amor e de eternidade. Só em Deus o ser humano encontra a verdade e a felicidade que procura.",
-    "cic": "CIC 27-30",
-    "pergunta": "Que inquietações do seu coração podem ser, na verdade, sede de Deus?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
-    "atualizadoEm": "2026-12-03T10:42:26Z"
    }
   ],
-  "atualizadoEm": "2026-12-18T15:22:50Z"
+  "atualizadoEm": "2026-12-19T14:42:13Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
