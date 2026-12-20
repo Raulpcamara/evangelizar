@@ -1,21 +1,51 @@
 {
- "em": "2026-12-19T14:42:16Z",
+ "em": "2026-12-20T14:52:58Z",
  "liturgia_linhas": [
   "Confira as leituras bíblicas, o Evangelho, o Salmo e o Santo do dia para abastecer sua alma com fé.",
   "1ª Leitura",
   "Salmo Responsorial",
   "2ª Leitura",
   "Evangelho",
-  "Leitura do Livro dos Juízes 13,2-7.24-25a",
+  "Leitura do Segundo Livro de Samuel 7,1-5.8b-12.14a.16",
   "Salmo responsorial",
+  "Leitura da Carta de São Paulo aos Romanos 16,25-27",
+  "na fidelidade ao meu evangelho",
   "Aclamação ao Evangelho",
   "Proclamação do Evangelho de Jesus Cristo segundo Lucas"
  ],
  "santo_h2": [
-  "B. Urbano V, papa",
-  "S. Anastásio, papa"
+  "S. Filogônio, bispo de Antioquia"
  ],
- "folheto_html_tamanho": 121346,
- "folheto_site_com_erro": true,
- "folheto_links": []
+ "folheto_html_tamanho": 126043,
+ "folheto_site_com_erro": false,
+ "folheto_links": [
+  {
+   "nome": "Ano B - nº 05 - 4º Domingo do Advento (Assembléia)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf0e"
+  },
+  {
+   "nome": "Ano B - nº 05 - 4º Domingo do Advento (Celular)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf1e"
+  },
+  {
+   "nome": "Ano B - nº 05 - 4º Domingo do Advento (Celebrante)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf3e"
+  },
+  {
+   "nome": "Ano B - nº 06 - Noite do Natal de Nosso Senhor Jesus Cristo (Assembléia)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf6e"
+  },
+  {
+   "nome": "Ano B - nº 06 - Noite do Natal de Nosso Senhor Jesus Cristo (Celular)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf7e"
+  },
+  {
+   "nome": "Ano B - nº 06 - Noite do Natal de Nosso Senhor Jesus Cristo (Celebrante)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf9e"
+  }
+ ],
+ "folheto_linhas_com_data": [
+  "20/12/2026"
+ ],
+ "folheto_linha_escolhida": "20/12/2026"
 }

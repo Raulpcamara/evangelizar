@@ -1,10 +1,70 @@
 {
- "geradoEm": "2026-12-19T14:42:16Z",
+ "geradoEm": "2026-12-20T14:52:58Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-19T14:42:07Z",
+   "atualizadoEm": "2026-12-20T14:52:52Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "Missão e planejamento: para onde nossas comunidades são enviadas?",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/missao-antes-planejamento-nossas-comunidades.html",
+     "data": "2026-12-20T14:13:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Pizzaballa em Gaza: “vocês não estão abandonados”",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-gaza-nao-estao-abandonados.html",
+     "data": "2026-12-20T14:01:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Papa, esperança na trégua natalina entre a Rússia e a Ucrânia",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-esperanca-tregua-natalina-russia-ucrania.html",
+     "data": "2026-12-20T11:33:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "O Papa: não temais, o Senhor vem! “Ele pede para ser acolhido na nossa vida\"",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-temais-senhor-vem-pede-para-ser-acolhido-angelus.html",
+     "data": "2026-12-20T11:15:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Sem os cristãos, a Síria não seria mais um mosaico cultural",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cristaos-siria-nao-mosaico-cultural-maristas.html",
+     "data": "2026-12-20T09:06:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-igreja-destruida-zaporizhzhia-espera-tregua.html",
+     "data": "2026-12-20T08:43:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Dom Murio Krieger: O que acontece no Natal?",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-murio-krieger-acontece-natal.html",
+     "data": "2026-12-20T08:24:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Pizzaballa em Gaza: entre os escombros, a dignidade e a vontade de viver",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-gaza-escombros-dignidade-vontade.html",
+     "data": "2026-12-20T08:14:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Ucrânia, Cuba, Venezuela: as correntes quebradas pela esperança do Natal",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-cuba-venezuela-correntes-quebradas-esperanca.html",
+     "data": "2026-12-19T15:01:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Cavadini: saber que somos amados, é assim que a humanidade se cura",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cavadini-somos-amados-humanidade-teologia-bento-leao.html",
+     "data": "2026-12-19T14:33:00Z",
+     "secao": "Vaticano"
+    },
     {
      "titulo": "São Belarmino, a paróquia que aguarda o Papa Leão",
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html",
@@ -34,71 +94,11 @@
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-que-anjos-estao-tentando-mostrar.html",
      "data": "2026-12-19T10:05:00Z",
      "secao": "Igreja"
-    },
-    {
-     "titulo": "Nos 400 anos das Missões Jesuítico-Guarani, os jovens vocacionados",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/400-anos-missoes-jesuitico-guarani-jovens-vocacionados.html",
-     "data": "2026-12-19T09:54:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Lampedusa, Zuppi: não é fatalidade; salvar todos os migrantes é um dever moral",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/lampedusa-zuppi-fatalidade-salvar-todos-migrantes.html",
-     "data": "2026-12-19T09:19:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Santinhoz completa 14 anos de missão na evangelização e catequese infantil",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/santinhoz-14-anos-missao-evangelizacao-catequese.html",
-     "data": "2026-12-19T08:26:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Papa Francisco: uma placa para relembrar os 12 anos em “casa”",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/papa-francisco-santa-marta-placa-relembrar.html",
-     "data": "2026-12-19T08:13:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Natal: Deus nos ama!",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-deus-ama.html",
-     "data": "2026-12-19T07:54:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "A visibilidade de Deus pela Encarnação do Verbo",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/visibilidade-deus-encarnacao-verbo.html",
-     "data": "2026-12-19T07:46:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "2027: a nova (des)ordem mundial e os velhos desafios",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/2027-nova-des-ordem-mundial-velhos-desafios.html",
-     "data": "2026-12-19T07:37:13Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Antonio Cardoso na Canção e a Prece: A voz de Maria",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-voz-maria.html",
-     "data": "2026-12-19T07:00:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Reflexão para o IV Domingo do Advento",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-iv-domingo-advento.html",
-     "data": "2026-12-19T07:00:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Ataques russos também atingem a cultura: mais de 350 artistas mortos na Ucrânia",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/bailarina-ucraniana-natalia-korobochka-morre-em-ataque-russo.html",
-     "data": "2026-12-18T20:29:00Z",
-     "secao": "Mundo"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-19T14:42:10Z",
+   "atualizadoEm": "2026-12-20T14:52:54Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,37 +145,51 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-19",
-  "celebracao": "Sábado da 3ª Semana do Advento",
+  "data": "2026-12-20",
+  "celebracao": "4º Domingo do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro dos Juízes 13,2-7.24-25a"
+    "ref": "Segundo Livro de Samuel 7,1-5.8b-12.14a.16"
+   },
+   {
+    "tipo": "2ª Leitura",
+    "ref": "Carta de São Paulo aos Romanos 16,25-27"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 1,5-25"
+    "ref": "Lucas 1,26-38"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3a-semana-do-advento-sabado-19-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-19T14:42:13Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/4o-domingo-do-advento-domingo-20-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-20T14:52:56Z"
  },
  "santo": {
-  "data": "2026-12-19",
-  "nome": "S. Anastásio, papa",
+  "data": "2026-12-20",
+  "nome": "S. Filogônio, bispo de Antioquia",
   "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/19.html",
-  "atualizadoEm": "2026-12-19T14:42:13Z"
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/20.html",
+  "atualizadoEm": "2026-12-20T14:52:56Z"
  },
  "catequese": {
-  "data": "2026-12-19",
+  "data": "2026-12-20",
   "parte": "A celebração do mistério cristão",
-  "tema": "A Crisma",
-  "texto": "Na Confirmação, ou Crisma, o batizado recebe a plenitude do Espírito Santo, como os apóstolos em Pentecostes. Ela fortalece a união com Cristo e com a Igreja e dá força especial para testemunhar a fé. É por isso chamada de sacramento da maturidade cristã.",
-  "cic": "CIC 1285-1321",
-  "pergunta": "Em que ambiente você é chamado a testemunhar a fé com mais coragem?",
+  "tema": "A Eucaristia",
+  "texto": "A Eucaristia é fonte e ápice de toda a vida cristã. Nela, Cristo está verdadeiramente presente, com seu Corpo, Sangue, alma e divindade, sob as aparências do pão e do vinho. Na Missa, o sacrifício da cruz se torna presente, e na comunhão recebemos o próprio Senhor.",
+  "cic": "CIC 1322-1419",
+  "pergunta": "Como você se prepara para receber a comunhão?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-19",
+    "parte": "A celebração do mistério cristão",
+    "tema": "A Crisma",
+    "texto": "Na Confirmação, ou Crisma, o batizado recebe a plenitude do Espírito Santo, como os apóstolos em Pentecostes. Ela fortalece a união com Cristo e com a Igreja e dá força especial para testemunhar a fé. É por isso chamada de sacramento da maturidade cristã.",
+    "cic": "CIC 1285-1321",
+    "pergunta": "Em que ambiente você é chamado a testemunhar a fé com mais coragem?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
+    "atualizadoEm": "2026-12-19T14:42:13Z"
+   },
    {
     "data": "2026-12-18",
     "parte": "A celebração do mistério cristão",
@@ -305,38 +319,32 @@
     "pergunta": "Você tem lido a Bíblia em comunhão com a Igreja, por exemplo seguindo as leituras da missa?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-12-05T17:31:16Z"
-   },
-   {
-    "data": "2026-12-04",
-    "parte": "A profissão da fé",
-    "tema": "Deus se revela",
-    "texto": "Deus não ficou distante: Ele mesmo se deu a conhecer à humanidade, aos poucos, por palavras e acontecimentos. Falou aos patriarcas e aos profetas e, por fim, revelou-se plenamente em Jesus Cristo, sua Palavra feita carne. Em Cristo, Deus disse tudo o que precisamos saber para nos salvar.",
-    "cic": "CIC 50-53",
-    "pergunta": "Em que momentos da sua vida você percebeu Deus falando com você?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
-    "atualizadoEm": "2026-12-04T07:15:49Z"
    }
   ],
-  "atualizadoEm": "2026-12-19T14:42:13Z"
+  "atualizadoEm": "2026-12-20T14:52:56Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
-  "data": "2026-12-13",
+  "data": "2026-12-20",
   "versoes": [
    {
-    "nome": "Ano B - nº 04 - 3º Domingo do Advento (Assembléia)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf6e"
+    "nome": "Ano B - nº 05 - 4º Domingo do Advento (Assembléia)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf0e"
    },
    {
-    "nome": "Ano B - nº 04 - 3º Domingo do Advento (Celular)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf7e"
+    "nome": "Ano B - nº 05 - 4º Domingo do Advento (Celular)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf1e"
    },
    {
-    "nome": "Ano B - nº 04 - 3º Domingo do Advento (Celebrante)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6063f1658da1fd3|24cddaR33eb|4|2dcf8e"
+    "nome": "Ano B - nº 05 - 4º Domingo do Advento (Celebrante)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf3e"
+   },
+   {
+    "nome": "Ano B - nº 06 - Noite do Natal de Nosso Senhor Jesus Cristo (Assembléia)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf6e"
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-14T00:10:07Z"
+  "atualizadoEm": "2026-12-20T14:52:58Z"
  }
 }
