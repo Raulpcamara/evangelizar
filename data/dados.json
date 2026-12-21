@@ -1,106 +1,114 @@
 {
- "geradoEm": "2026-12-20T14:52:58Z",
+ "geradoEm": "2026-12-21T18:14:42Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-20T14:52:52Z",
+   "atualizadoEm": "2026-12-21T18:14:32Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Missão e planejamento: para onde nossas comunidades são enviadas?",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/missao-antes-planejamento-nossas-comunidades.html",
-     "data": "2026-12-20T14:13:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Pizzaballa em Gaza: “vocês não estão abandonados”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-gaza-nao-estao-abandonados.html",
-     "data": "2026-12-20T14:01:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Papa, esperança na trégua natalina entre a Rússia e a Ucrânia",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-esperanca-tregua-natalina-russia-ucrania.html",
-     "data": "2026-12-20T11:33:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "O Papa: não temais, o Senhor vem! “Ele pede para ser acolhido na nossa vida\"",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-temais-senhor-vem-pede-para-ser-acolhido-angelus.html",
-     "data": "2026-12-20T11:15:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Sem os cristãos, a Síria não seria mais um mosaico cultural",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cristaos-siria-nao-mosaico-cultural-maristas.html",
-     "data": "2026-12-20T09:06:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-igreja-destruida-zaporizhzhia-espera-tregua.html",
-     "data": "2026-12-20T08:43:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Dom Murio Krieger: O que acontece no Natal?",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-murio-krieger-acontece-natal.html",
-     "data": "2026-12-20T08:24:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Pizzaballa em Gaza: entre os escombros, a dignidade e a vontade de viver",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-gaza-escombros-dignidade-vontade.html",
-     "data": "2026-12-20T08:14:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Ucrânia, Cuba, Venezuela: as correntes quebradas pela esperança do Natal",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-cuba-venezuela-correntes-quebradas-esperanca.html",
-     "data": "2026-12-19T15:01:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Cavadini: saber que somos amados, é assim que a humanidade se cura",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cavadini-somos-amados-humanidade-teologia-bento-leao.html",
-     "data": "2026-12-19T14:33:00Z",
+     "titulo": "No Gemelli, Parolin abençoa a obra do Centro Coração dedicado ao Papa Francisco",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/gemelli-parolin-abencoa-obra-centro-coracao-dedicado-francisco.html",
+     "data": "2026-12-21T16:41:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "São Belarmino, a paróquia que aguarda o Papa Leão",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html",
-     "data": "2026-12-19T12:50:00Z",
+     "titulo": "O Natal no sul do Líbano, entre alegrias e medos dos moradores das aldeias",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-sul-libano-alegrias-medos-moradores-escola-guerra.html",
+     "data": "2026-12-21T16:14:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Papa Leão destaca missão da teologia e legado de Bento XVI",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-destaca-missao-teologia-legado-bento-xvi.html",
-     "data": "2026-12-19T11:39:00Z",
-     "secao": "Papa"
+     "titulo": "Tagle: Cúria Romana, uma casa de comunhão num mundo dividido",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cardeal-tagle-saudacao-curia-romana-papa-leao-xiv.html",
+     "data": "2026-12-21T12:53:00Z",
+     "secao": "Vaticano"
     },
     {
-     "titulo": "Em breve beatificados três mártires, testemunhas da fé",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/beatificados-tres-martires-testemunhas-fe.html",
-     "data": "2026-12-19T11:10:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Rodolfo Lunkenbein e Simão Bororo rumo à beatificação: Papa reconhece o martírio",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/rodolfo-lunkenbein-simao-bororo-beatificacao-papa.html",
-     "data": "2026-12-19T11:06:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Natal: O que os anjos estão tentando nos mostrar?",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-que-anjos-estao-tentando-mostrar.html",
-     "data": "2026-12-19T10:05:00Z",
+     "titulo": "Na Amazônia, à espera do Salvador sob um teto de palha",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/amazonia-espera-salvador-sob-teto-palha.html",
+     "data": "2026-12-21T12:25:00Z",
      "secao": "Igreja"
+    },
+    {
+     "titulo": "A Paz floresce e permanece em todos os tempos",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/paz-floresce-permanece-todos-tempos.html",
+     "data": "2026-12-21T11:03:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Cabo Verde. Dom Ildo Fortes: “Natal é abrir-se à graça e à oferta de Deus”",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-igreja-bispo-pobreza-guerras-migracao-natal-solidario.html",
+     "data": "2026-12-21T10:23:47Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "“Hóstias vivas”: Hino do 19º Congresso Eucarístico Nacional convida à comunhão e à missão",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/hino-19-congresso-eucaristico-nacional.html",
+     "data": "2026-12-21T10:23:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Lusofonias – É Natal ... hoje como ontem!",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-natal-missionarios-pobreza-conflitos-migracao-solidariede.html",
+     "data": "2026-12-21T10:09:26Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Papa: melhorar este mundo começando por nós e pelos ambientes em que vivemos",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-felicitacoes-natal-funcionarios-santa-se-governatorato.html",
+     "data": "2026-12-21T10:07:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Leão XIV em 2026. Espanha: o desafio de ser humano e testemunhar o amor",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/leao-xiv-viagem-espanha-jovens-dialogo-familias-migracoes.html",
+     "data": "2026-12-21T09:10:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Papa à Cúria Romana: combater os abusos é uma forma indispensável de servir a esperança",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-curia-romana-felicitacao-natal-2026-combater-abuso.html",
+     "data": "2026-12-21T08:56:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Campeão paralímpico morre na guerra: mais de 800 atletas e treinadores ucranianos perderam a vida",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-mais-800-atletas-treinadores-mortos-guerra.html",
+     "data": "2026-12-21T08:18:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Natal: cultura do encontro e proximidade",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-cultura-encontro-proximidade-pe-gerson-schmidt.html",
+     "data": "2026-12-21T07:43:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Evangelho de 21 de dezembro",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-21-dezembro-2026-dom-mario-spaki.html",
+     "data": "2026-12-21T07:30:00Z",
+     "secao": "Evangelho"
+    },
+    {
+     "titulo": "Papa Leão XIV encontra as crianças da Paróquia São Roberto Belarmino",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-encontra-criancas-paroquia-roberto-belarmino.html",
+     "data": "2026-12-20T16:30:00Z",
+     "secao": "Papa"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-20T14:52:54Z",
+   "atualizadoEm": "2026-12-21T18:14:34Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "Fiéis lotam a Ópera de Arame para celebrar o 23º Natal Solidário com o Padre Reginaldo Manzotti",
+     "link": "https://padrereginaldomanzotti.com.br/blog/fieis-lotam-a-opera-de-arame-para-celebrar-o-23o-natal-solidario-com-o-padre-reginaldo-manzotti/"
+    },
+    {
+     "titulo": "O verbo de Deus se encarnou e habitou entre nós",
+     "link": "https://padrereginaldomanzotti.com.br/blog/o-verbo-de-deus-se-encarnou-e-habitou-entre-nos/"
+    },
     {
      "titulo": "É amanhã! Evento reúne momentos de fé, oração e música com Padre Reginaldo Manzotti",
      "link": "https://padrereginaldomanzotti.com.br/blog/e-amanha-evento-reune-momentos-de-fe-oracao-e-musica-com-padre-reginaldo-manzotti/"
@@ -132,54 +140,52 @@
     {
      "titulo": "Amizade de longa data une Padre Reginaldo Manzotti e Thaeme em “Coração de Mãe”",
      "link": "https://padrereginaldomanzotti.com.br/blog/amizade-de-longa-data-une-padre-reginaldo-manzotti-e-thaeme-em-coracao-de-mae/"
-    },
-    {
-     "titulo": "Associação Evangelizar altera local do Natal Solidário 2026 para Ópera de Arame em função da previsão de fortes chuvas",
-     "link": "https://padrereginaldomanzotti.com.br/blog/associacao-evangelizar-altera-local-do-natal-solidario-2026-para-opera-de-arame-em-funcao-da-previsao-de-fortes-chuvas/"
-    },
-    {
-     "titulo": "Advento: tempo de vigilância e conversão",
-     "link": "https://padrereginaldomanzotti.com.br/blog/advento-tempo-de-vigilancia-e-conversao/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-20",
-  "celebracao": "4º Domingo do Advento",
+  "data": "2026-12-21",
+  "celebracao": "Segunda-feira da 4ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Segundo Livro de Samuel 7,1-5.8b-12.14a.16"
-   },
-   {
-    "tipo": "2ª Leitura",
-    "ref": "Carta de São Paulo aos Romanos 16,25-27"
+    "ref": "Cântico dos Cânticos 2,8-14"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 1,26-38"
+    "ref": "Lucas 1,39-45"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/4o-domingo-do-advento-domingo-20-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-20T14:52:56Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/4a-semana-do-advento-segunda-feira-21-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-21T18:14:39Z"
  },
  "santo": {
-  "data": "2026-12-20",
-  "nome": "S. Filogônio, bispo de Antioquia",
-  "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/20.html",
-  "atualizadoEm": "2026-12-20T14:52:56Z"
+  "data": "2026-12-21",
+  "nome": "S. Pedro Canisio, presbítero jesuíta e doutor da Igreja",
+  "resumo": "Também lembrados hoje: S. Miqueias, profeta.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/21.html",
+  "atualizadoEm": "2026-12-21T18:14:39Z"
  },
  "catequese": {
-  "data": "2026-12-20",
+  "data": "2026-12-21",
   "parte": "A celebração do mistério cristão",
-  "tema": "A Eucaristia",
-  "texto": "A Eucaristia é fonte e ápice de toda a vida cristã. Nela, Cristo está verdadeiramente presente, com seu Corpo, Sangue, alma e divindade, sob as aparências do pão e do vinho. Na Missa, o sacrifício da cruz se torna presente, e na comunhão recebemos o próprio Senhor.",
-  "cic": "CIC 1322-1419",
-  "pergunta": "Como você se prepara para receber a comunhão?",
+  "tema": "A Confissão",
+  "texto": "No sacramento da Penitência, também chamado de Reconciliação ou Confissão, Deus perdoa os pecados cometidos depois do Batismo. Ele pede arrependimento sincero, confissão ao sacerdote, absolvição e o cumprimento da penitência. É um encontro com a misericórdia que restaura a paz.",
+  "cic": "CIC 1422-1498",
+  "pergunta": "Há quanto tempo você não se confessa? O que o impede de procurar esse encontro?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-20",
+    "parte": "A celebração do mistério cristão",
+    "tema": "A Eucaristia",
+    "texto": "A Eucaristia é fonte e ápice de toda a vida cristã. Nela, Cristo está verdadeiramente presente, com seu Corpo, Sangue, alma e divindade, sob as aparências do pão e do vinho. Na Missa, o sacrifício da cruz se torna presente, e na comunhão recebemos o próprio Senhor.",
+    "cic": "CIC 1322-1419",
+    "pergunta": "Como você se prepara para receber a comunhão?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
+    "atualizadoEm": "2026-12-20T14:52:56Z"
+   },
    {
     "data": "2026-12-19",
     "parte": "A celebração do mistério cristão",
@@ -309,42 +315,28 @@
     "pergunta": "O que você tem feito para que a sua fé cresça e não fique parada?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-12-06T17:28:50Z"
-   },
-   {
-    "data": "2026-12-05",
-    "parte": "A profissão da fé",
-    "tema": "Tradição e Sagrada Escritura",
-    "texto": "A Revelação de Deus chega até nós por dois caminhos unidos entre si: a Sagrada Escritura e a Tradição viva da Igreja. Ambas brotam da mesma fonte e formam um só tesouro da fé. Cabe ao Magistério, isto é, ao Papa e aos bispos em comunhão com ele, interpretá-las fielmente.",
-    "cic": "CIC 80-95",
-    "pergunta": "Você tem lido a Bíblia em comunhão com a Igreja, por exemplo seguindo as leituras da missa?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
-    "atualizadoEm": "2026-12-05T17:31:16Z"
    }
   ],
-  "atualizadoEm": "2026-12-20T14:52:56Z"
+  "atualizadoEm": "2026-12-21T18:14:39Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
-  "data": "2026-12-20",
+  "data": "2026-12-24",
   "versoes": [
-   {
-    "nome": "Ano B - nº 05 - 4º Domingo do Advento (Assembléia)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf0e"
-   },
-   {
-    "nome": "Ano B - nº 05 - 4º Domingo do Advento (Celular)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf1e"
-   },
-   {
-    "nome": "Ano B - nº 05 - 4º Domingo do Advento (Celebrante)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf3e"
-   },
    {
     "nome": "Ano B - nº 06 - Noite do Natal de Nosso Senhor Jesus Cristo (Assembléia)",
     "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf6e"
+   },
+   {
+    "nome": "Ano B - nº 06 - Noite do Natal de Nosso Senhor Jesus Cristo (Celular)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf7e"
+   },
+   {
+    "nome": "Ano B - nº 06 - Noite do Natal de Nosso Senhor Jesus Cristo (Celebrante)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6163f1658da1fd3|24cddaR33eb|4|2dcf9e"
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-20T14:52:58Z"
+  "atualizadoEm": "2026-12-21T18:14:42Z"
  }
 }
