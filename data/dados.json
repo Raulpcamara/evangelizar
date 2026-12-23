@@ -1,104 +1,104 @@
 {
- "geradoEm": "2026-12-22T16:12:50Z",
+ "geradoEm": "2026-12-23T16:00:20Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-22T16:12:44Z",
+   "atualizadoEm": "2026-12-23T16:00:11Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Ataques russos matam mais um músico; violinista seguia para ensaio em Zaporizhzhia",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataque-russo-zaporizhzhia-mata-violinista.html",
-     "data": "2026-12-22T14:53:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Tensões entre Cuba e os EUA: dom Coakley pede paz, diálogo e assistência humanitária",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/tensoes-cuba-eua-dom-coakley-paz-dialogo.html",
-     "data": "2026-12-22T14:50:00Z",
+     "titulo": "Terra Santa, Pizzaballa: o sentido do Natal é redescobrir o desejo de recomeçar",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/terra-santa-pizzaballa-sentido-natal-redescobrir.html",
+     "data": "2026-12-23T15:21:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Imagens 3D de Leão XIV em telões em Roma e Milão",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/leao-xiv-dicasterio-comunicacao-imagens-roma-milao.html",
-     "data": "2026-12-22T14:31:00Z",
+     "titulo": "\"Natal das crianças negras\", a poesia da esperança",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-criancas-negras-poesia-esperanca-entrevista-cyro-de-mattos.html",
+     "data": "2026-12-23T13:46:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "UNICEF: número de crianças mortas ou feridas na Ucrânia aumenta 79% em 2026",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-unicef-numero-criancas-mortas-feridas-aumenta-2026.html",
-     "data": "2026-12-22T13:06:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "O Natal e a história",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-historia-jesus-tornielli.html",
-     "data": "2026-12-22T13:00:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Jovens do Rio de Janeiro vivem experiência de “Igreja em saída”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/jovens-rio-janeiro-vivem-experiencia-igreja-saida.html",
-     "data": "2026-12-22T12:51:00Z",
+     "titulo": "Frutos da Viagem Apostólica ao Uruguai reunidos em uma pesquisa",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/uruguai-frutos-dviagem-apostolica-leao-xiv-pesquisa.html",
+     "data": "2026-12-23T13:28:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Leão XIV unifica a Pontifícia Academia das Ciências e a das Ciências Sociais",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-unifica-a-pontificia-academia-das-ciencias-vaticano.html",
-     "data": "2026-12-22T12:01:00Z",
+     "titulo": "\"The Chosen\": lançada a sexta temporada da série, gravada na Itália",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/the-chosen-lancada-a-sexta-temporada-da-serie-matera-italia.html",
+     "data": "2026-12-23T13:17:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Na mensagem de Natal, vigários da Arábia do Norte e do Sul pedem trabalho pela paz",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mensagem-vigarios-arabia-norte-sul-trabalha-pela-paz.html",
+     "data": "2026-12-23T13:05:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Natal: O resgate da pureza de coração e da verdadeira inocência",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-resgate-pureza-coracao-verdadeira-inocencia.html",
+     "data": "2026-12-23T13:02:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Parolin no Bambino Gesù: “trago a vocês a bênção do Papa Leão”",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/parolin-bambino-gesu-trago-bencao-papa-leao.html",
+     "data": "2026-12-23T12:55:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Cristãos de Taybeh aguardam o Natal enraizados na esperança",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cisjordania-taybeh-cristaos-expectativa-natal-esperanca.html",
+     "data": "2026-12-23T12:48:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Inverno agrava crise humanitária em Gaza: cinco bebês morrem de hipotermia",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-de-novembre-31-criancas-mortas-387-desde-outubro-2025.html",
+     "data": "2026-12-23T12:37:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Ataques russos deixam mortos e dezenas de feridos na Ucrânia às vésperas da trégua de Natal",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ataques-russos-kiev-e-zaporizhzhia-cruz-vermelha-mortos.html",
+     "data": "2026-12-23T12:24:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "O Natal de Anna, entre a esperança e a saudade do irmão que está no front",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-natal-anna-19-anos-esperanca-saudade-irmao-no-front.html",
+     "data": "2026-12-23T11:56:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Patriarca ecumênico Bartolomeu: não traiam o Evangelho da paz",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/patriarca-ecumenico-bartolomeu-nao-traiam-evangelho-da-paz.html",
+     "data": "2026-12-23T11:42:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Português percorreu mais de 5 mil quilômetros para encontrar Leão XIV",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/portugal-marcio-almeida-5-mil-quilometros-vaticano-leao-xiv.html",
+     "data": "2026-12-23T09:46:00Z",
      "secao": "Papa"
     },
     {
-     "titulo": "Papa nomeia cardeal Sérgio da Rocha arcebispo metropolitano de São Paulo",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-nomeia-cardeal-sergio-da-rocha-arcebispo-de-sao-paulo-br.html",
-     "data": "2026-12-22T11:00:00Z",
-     "secao": "Papa"
+     "titulo": "Angola. Dioceses da CEAST avançam na implementação da sinodalidade",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-angola-bispos-seminario-sinodalidade-jovens-missao-leigos.html",
+     "data": "2026-12-23T09:30:00Z",
+     "secao": "África"
     },
     {
-     "titulo": "Shevchuk agradece ao Papa: “Sob os escombros, uma centelha de luz”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/shevchuk-ucrania-russia-paz-papa-leao-criancas-luz-belem.html",
-     "data": "2026-12-22T10:45:00Z",
+     "titulo": "Rezem pela paz e pela reconciliação, pede futuro cardeal da Etiópia",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/etiopia-cardeal-anunciadotesfaye-tadesse-gebresilasie.html",
+     "data": "2026-12-23T09:10:00Z",
      "secao": "Igreja"
-    },
-    {
-     "titulo": "Universidade Gregoriana, pe. Spadaro criará uma cátedra dedicada ao Papa Francisco",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/padre-spadaro-missao-construir-catedra-francisco-gregoriana.html",
-     "data": "2026-12-22T10:27:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Quatro religiosas e 481.215 estrelas: a história esquecida do mapeamento do céu",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/projeto-sister-religiosas-observatorio-astronomico-vaticano.html",
-     "data": "2026-12-22T09:53:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Governança e liderança na Vida Religiosa Consagrada: fundamentos e práticas",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/crb-puc-curso-governanca-lideranca-vida-religiosa-consagrada.html",
-     "data": "2026-12-22T08:39:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "ONU denuncia mortes de civis e ataques a equipes humanitárias na Ucrânia",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-onu-denuncia-mortes-civis-ataques-equipes-humanitarias.html",
-     "data": "2026-12-22T08:17:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Evangelho de 22 de dezembro",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-22-dezembro-2026-dom-mario-spaki.html",
-     "data": "2026-12-22T07:30:00Z",
-     "secao": "Evangelho"
-    },
-    {
-     "titulo": "No Gemelli, Parolin abençoa a obra do Centro Coração dedicado ao Papa Francisco",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/gemelli-parolin-abencoa-obra-centro-coracao-dedicado-francisco.html",
-     "data": "2026-12-21T16:41:00Z",
-     "secao": "Vaticano"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-22T16:12:46Z",
+   "atualizadoEm": "2026-12-23T16:00:14Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,41 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-22",
-  "celebracao": "Terça-feira da 4ª Semana do Advento",
+  "data": "2026-12-23",
+  "celebracao": "Quarta-feira da 4ª Semana do Advento",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Primeiro Livro de Samuel 1,24-28"
-   },
-   {
-    "tipo": "Salmo",
-    "ref": "1Sm 2,1. 4-5.6-7. 8abcd"
+    "ref": "Profecia de Malaquias 3,1-4.23-24"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 1,46-56"
+    "ref": "Lucas 1,57-66"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/4a-semana-do-advento-terca-feira-22-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-22T16:12:47Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/4a-semana-do-advento-quarta-feira-23-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-23T16:00:17Z"
  },
  "santo": {
-  "data": "2026-12-22",
-  "nome": "S. Francisca Xavier Cabrini, virgem, fundadora do Instituto das Missionárias do Sagrado Coração de Jesus",
+  "data": "2026-12-23",
+  "nome": "S. João de Kenty, sacerdote",
   "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/22.html",
-  "atualizadoEm": "2026-12-22T16:12:47Z"
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/23.html",
+  "atualizadoEm": "2026-12-23T16:00:17Z"
  },
  "catequese": {
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "parte": "A celebração do mistério cristão",
-  "tema": "A Unção dos Enfermos",
-  "texto": "A Unção dos Enfermos é o sacramento que dá força, paz e coragem a quem enfrenta doença grave ou a fragilidade da idade avançada. Não é só para o momento da morte. Pela unção, o doente une seu sofrimento ao de Cristo e recebe a graça do Espírito Santo.",
-  "cic": "CIC 1499-1532",
-  "pergunta": "Você conhece alguém doente que poderia receber esse sacramento ou uma visita sua?",
+  "tema": "O sacramento da Ordem",
+  "texto": "Pela Ordem, Cristo continua a cuidar do seu povo por meio de bispos, presbíteros e diáconos. Eles são consagrados para servir a Igreja anunciando a Palavra, celebrando os sacramentos e guiando a comunidade. É um ministério de serviço, não de poder.",
+  "cic": "CIC 1536-1600",
+  "pergunta": "Você tem rezado pelos padres da sua paróquia e pelas vocações?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-22",
+    "parte": "A celebração do mistério cristão",
+    "tema": "A Unção dos Enfermos",
+    "texto": "A Unção dos Enfermos é o sacramento que dá força, paz e coragem a quem enfrenta doença grave ou a fragilidade da idade avançada. Não é só para o momento da morte. Pela unção, o doente une seu sofrimento ao de Cristo e recebe a graça do Espírito Santo.",
+    "cic": "CIC 1499-1532",
+    "pergunta": "Você conhece alguém doente que poderia receber esse sacramento ou uma visita sua?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
+    "atualizadoEm": "2026-12-22T16:12:47Z"
+   },
    {
     "data": "2026-12-21",
     "parte": "A celebração do mistério cristão",
@@ -309,19 +315,9 @@
     "pergunta": "Que gesto concreto você pode fazer esta semana para cuidar da criação?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-12-08T20:54:37Z"
-   },
-   {
-    "data": "2026-12-07",
-    "parte": "A profissão da fé",
-    "tema": "Um só Deus em três Pessoas",
-    "texto": "O mistério central da fé cristã é a Santíssima Trindade: um só Deus em três Pessoas distintas, o Pai, o Filho e o Espírito Santo. Não são três deuses, mas um único Deus que é comunhão de amor. Fomos batizados em nome da Trindade e somos chamados a participar dessa comunhão.",
-    "cic": "CIC 232-260",
-    "pergunta": "Quando você faz o sinal da cruz, lembra que está invocando a Trindade?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
-    "atualizadoEm": "2026-12-07T22:09:33Z"
    }
   ],
-  "atualizadoEm": "2026-12-22T16:12:47Z"
+  "atualizadoEm": "2026-12-23T16:00:17Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -345,6 +341,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-22T16:12:50Z"
+  "atualizadoEm": "2026-12-23T16:00:20Z"
  }
 }
