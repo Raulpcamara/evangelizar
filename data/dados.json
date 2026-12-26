@@ -1,10 +1,52 @@
 {
- "geradoEm": "2026-12-25T15:59:43Z",
+ "geradoEm": "2026-12-26T15:18:55Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-25T15:59:35Z",
+   "atualizadoEm": "2026-12-26T15:18:42Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "Papa manifesta pesar pelo falecimento do cardeal estadunidense Justin Rigali",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-telegrama-morte-cardeal-justin-rigali.html",
+     "data": "2026-12-26T12:27:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Leão XIV: que Santo Estêvão dê coragem e perseverança aos cristãos perseguidos",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-angelus-santo-estevao-cristaos-perseguidos.html",
+     "data": "2026-12-26T11:28:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Angola: Bispos apelam ao amor, solidariedade, justiça e paz na celebração do Natal",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-angola-natal-bispos-paz-solidariedade-justica-partilha.html",
+     "data": "2026-12-26T11:15:00Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Papa: quantas vezes se pede a paz, mas, na verdade, se quer a guerra!",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/angelus-papa-leao-xiv-santo-estevao-martir.html",
+     "data": "2026-12-26T11:09:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Mensagem de Leão XIV emociona fiéis angolanos e reforça apelos à paz e à solidariedade",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-natal-papa-leao-mensagem-urbi-etorbi-familia-paz-partilha.html",
+     "data": "2026-12-26T10:39:08Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Reflexão para o Domingo Dia da Sagrada Família",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-domingo-dia-sagrada-familia.html",
+     "data": "2026-12-26T07:03:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Antonio Cardoso na Canção e a Prece: Um lar abençoado",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-lar-abencoado.html",
+     "data": "2026-12-26T07:00:00Z",
+     "secao": "Igreja"
+    },
     {
      "titulo": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano",
      "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-mensagem-urbi-et-orbi-natal-2026.html",
@@ -52,53 +94,11 @@
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-natal-guerra-bispo-exarcado-jarkov.html",
      "data": "2026-12-24T12:15:00Z",
      "secao": "Igreja"
-    },
-    {
-     "titulo": "Na Audiência Geral com o Papa para testemunhar que a paz nasce de pequenos gestos",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-audiencia-geral-testemunhar-paz-nasce-pequenos-gestos.html",
-     "data": "2026-12-24T11:57:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Jordânia convida a celebrar os 2 mil anos do batismo de Jesus em 2030",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/jordania-2-mil-anos-batismo-jesus-2030.html",
-     "data": "2026-12-24T11:00:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Ucrânia, bispo de Zaporizhzhia: um Natal difícil, mas esperamos pela paz",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-guerra-dialogo-paz-igreja.html",
-     "data": "2026-12-24T10:54:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Família, artistas e esportistas: as vidas interrompidas em Zaporizhzhia",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-zaporizhzhia-vitimas-familias-artistas-esportistas.html",
-     "data": "2026-12-24T10:42:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Cantata de Natal produzida no Brasil chega a emissoras de quatro continentes",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cantata-de-natal-produzida-no-brasil-katholika-tv.html",
-     "data": "2026-12-24T10:07:08Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Moçambique: Direitos Humanos no centro das críticas ao Informe",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-direitos-humanos-justica-paz-governo-violencia-igreja.html",
-     "data": "2026-12-24T09:40:00Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Natal, luz e esperança na noite do povo cubano",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cuba-natal-luz-esperanca.html",
-     "data": "2026-12-24T09:34:00Z",
-     "secao": "Igreja"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-25T15:59:37Z",
+   "atualizadoEm": "2026-12-26T15:18:45Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,41 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2026-12-25",
-  "celebracao": "Sexta-feira da Natal de Nosso Senhor Jesus Cristo",
+  "data": "2026-12-26",
+  "celebracao": "Sábado da 2o Dia na Oitava de Natal",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Profeta Isaías 52,7-10"
-   },
-   {
-    "tipo": "2ª Leitura",
-    "ref": "Carta aos Hebreus 1,1-6"
+    "ref": "Atos dos Apóstolos 6,8-10.7,54-59"
    },
    {
     "tipo": "Evangelho",
-    "ref": "João 1,1-18"
+    "ref": "Mateus 10,17-22"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/natal-de-nosso-senhor-jesus-cristo-sexta-feira-25-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-25T15:59:40Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2o-dia-na-oitava-de-natal-sabado-26-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-26T15:18:48Z"
  },
  "santo": {
-  "data": "2026-12-25",
-  "nome": "S. Anastásia, mártir de Sírmium",
-  "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/25.html",
-  "atualizadoEm": "2026-12-25T15:59:40Z"
+  "data": "2026-12-26",
+  "nome": "S. Estêvão, primeiro mártir",
+  "resumo": "Também lembrados hoje: S. Dionísio, papa.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/26.html",
+  "atualizadoEm": "2026-12-26T15:18:53Z"
  },
  "catequese": {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "parte": "A vida em Cristo",
-  "tema": "A dignidade da pessoa humana",
-  "texto": "Toda pessoa foi criada à imagem e semelhança de Deus e, por isso, tem uma dignidade que ninguém pode tirar. Dotada de razão e liberdade, ela é chamada à felicidade eterna. Respeitar a vida e a dignidade de cada pessoa é o fundamento de toda a moral cristã.",
-  "cic": "CIC 1700-1715",
-  "pergunta": "Há alguém que você tem tratado sem reconhecer a dignidade de filho de Deus?",
+  "tema": "As Bem-aventuranças",
+  "texto": "As Bem-aventuranças, proclamadas por Jesus no Sermão da Montanha, são o coração da sua pregação. Elas mostram o caminho da verdadeira felicidade: pobreza de espírito, mansidão, misericórdia, pureza de coração e busca da justiça e da paz. Revelam o rosto do próprio Cristo.",
+  "cic": "CIC 1716-1729",
+  "pergunta": "Qual das Bem-aventuranças é mais difícil para você viver hoje?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-25",
+    "parte": "A vida em Cristo",
+    "tema": "A dignidade da pessoa humana",
+    "texto": "Toda pessoa foi criada à imagem e semelhança de Deus e, por isso, tem uma dignidade que ninguém pode tirar. Dotada de razão e liberdade, ela é chamada à felicidade eterna. Respeitar a vida e a dignidade de cada pessoa é o fundamento de toda a moral cristã.",
+    "cic": "CIC 1700-1715",
+    "pergunta": "Há alguém que você tem tratado sem reconhecer a dignidade de filho de Deus?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
+    "atualizadoEm": "2026-12-25T15:59:40Z"
+   },
    {
     "data": "2026-12-24",
     "parte": "A celebração do mistério cristão",
@@ -309,42 +315,32 @@
     "pergunta": "Como a esperança da Ressurreição pode mudar a forma de você encarar as perdas?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-12-12T01:56:19Z"
-   },
-   {
-    "data": "2026-12-10",
-    "parte": "A profissão da fé",
-    "tema": "Por que Jesus morreu na cruz?",
-    "texto": "Jesus entregou livremente a sua vida na cruz por amor ao Pai e a nós. Sua morte é o sacrifício que nos reconcilia com Deus e nos liberta do pecado. A cruz, que parecia derrota, tornou-se o sinal maior do amor de Deus pela humanidade.",
-    "cic": "CIC 599-618",
-    "pergunta": "Que cruz você carrega hoje, e como pode uni-la à cruz de Cristo?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
-    "atualizadoEm": "2026-12-11T02:01:55Z"
    }
   ],
-  "atualizadoEm": "2026-12-25T15:59:40Z"
+  "atualizadoEm": "2026-12-26T15:18:53Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
-  "data": "2026-12-25",
+  "data": "2026-12-27",
   "versoes": [
-   {
-    "nome": "Ano B - nº 07 - Natal de Nosso Senhor Jesus Cristo (Assembléia)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf1e"
-   },
-   {
-    "nome": "Ano B - nº 07 - Natal de Nosso Senhor Jesus Cristo (Celular)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf2e"
-   },
-   {
-    "nome": "Ano B - nº 07 - Natal de Nosso Senhor Jesus Cristo (Celebrante)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf5e"
-   },
    {
     "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Assembléia)",
     "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf6e"
+   },
+   {
+    "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Celular)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf9e"
+   },
+   {
+    "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Celebrante)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf1e"
+   },
+   {
+    "nome": "Ano B - nº 09 - Maria, Santa mãe de Deus (Assembléia)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf3e"
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-25T15:59:43Z"
+  "atualizadoEm": "2026-12-26T15:18:55Z"
  }
 }

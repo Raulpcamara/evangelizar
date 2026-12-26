@@ -1,37 +1,23 @@
 {
- "em": "2026-12-25T15:59:43Z",
+ "em": "2026-12-26T15:18:55Z",
  "liturgia_linhas": [
   "Confira as leituras bíblicas, o Evangelho, o Salmo e o Santo do dia para abastecer sua alma com fé.",
   "1ª Leitura",
   "Salmo Responsorial",
   "2ª Leitura",
   "Evangelho",
-  "Leitura do Livro do Profeta Isaías 52,7-10",
+  "Leitura dos Atos dos Apóstolos 6,8-10.7,54-59",
   "Salmo responsorial",
-  "5 Cantai salmos ao Senhor ao som da harpa *",
-  "Leitura da Carta aos Hebreus 1,1-6",
   "Aclamação ao Evangelho",
-  "Proclamação do Evangelho de Jesus Cristo segundo João"
+  "Proclamação do Evangelho de Jesus Cristo segundo Mateus"
  ],
  "santo_h2": [
-  "S. Anastásia, mártir de Sírmium",
-  "B. Maria dos Apóstolos, virgem, fundadora das Irmãs Salvatorianas"
+  "S. Estêvão, primeiro mártir",
+  "S. Dionísio, papa"
  ],
- "folheto_html_tamanho": 127063,
+ "folheto_html_tamanho": 124659,
  "folheto_site_com_erro": false,
  "folheto_links": [
-  {
-   "nome": "Ano B - nº 07 - Natal de Nosso Senhor Jesus Cristo (Assembléia)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf1e"
-  },
-  {
-   "nome": "Ano B - nº 07 - Natal de Nosso Senhor Jesus Cristo (Celular)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf2e"
-  },
-  {
-   "nome": "Ano B - nº 07 - Natal de Nosso Senhor Jesus Cristo (Celebrante)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf5e"
-  },
   {
    "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Assembléia)",
    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf6e"
@@ -43,10 +29,14 @@
   {
    "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Celebrante)",
    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf1e"
+  },
+  {
+   "nome": "Ano B - nº 09 - Maria, Santa mãe de Deus (Assembléia)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf3e"
   }
  ],
  "folheto_linhas_com_data": [
-  "25/12/2026"
+  "27/12/2026"
  ],
- "folheto_linha_escolhida": "25/12/2026"
+ "folheto_linha_escolhida": "27/12/2026"
 }
