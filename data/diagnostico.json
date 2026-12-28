@@ -1,46 +1,30 @@
 {
- "em": "2026-12-27T15:40:57Z",
+ "em": "2026-12-28T19:27:44Z",
  "liturgia_linhas": [
   "Confira as leituras bíblicas, o Evangelho, o Salmo e o Santo do dia para abastecer sua alma com fé.",
   "1ª Leitura",
   "Salmo Responsorial",
   "2ª Leitura",
   "Evangelho",
-  "Leitura do Livro do Eclesiástico 3,3-7.14-17a (gr. 2-6.12-14)",
+  "Leitura da Primeira Carta de São João 1,5-2,2",
   "Salmo responsorial",
-  "Leitura da Carta de São Paulo aos Colossenses 3,12-21",
-  "salmos, hinos e cânticos espirituais,",
   "Aclamação ao Evangelho",
-  "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
-  "“A flor dos Evangelhos”",
-  "Eis o “prólogo” inimitável do Evangelho de João:"
+  "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+  "Mas, diz o Evangelho, os Magos “avisados em sonhos para não voltar a ter com Herodes, tomaram outra estrada para regressar aos seus países”."
  ],
  "santo_h2": [
-  "S. João, apóstolo e evangelista",
-  "S. Fabíola, viúva romana, discípula de S. Jerónimo"
+  "SS. Inocentes, mártires"
  ],
- "folheto_html_tamanho": 124659,
+ "folheto_html_tamanho": 122241,
  "folheto_site_com_erro": false,
  "folheto_links": [
-  {
-   "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Assembléia)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf6e"
-  },
-  {
-   "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Celular)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf9e"
-  },
-  {
-   "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Celebrante)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf1e"
-  },
   {
    "nome": "Ano B - nº 09 - Maria, Santa mãe de Deus (Assembléia)",
    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf3e"
   }
  ],
  "folheto_linhas_com_data": [
-  "27/12/2026"
+  "01/01/2027"
  ],
- "folheto_linha_escolhida": "27/12/2026"
+ "folheto_linha_escolhida": "01/01/2027"
 }

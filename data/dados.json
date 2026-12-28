@@ -1,106 +1,110 @@
 {
- "geradoEm": "2026-12-27T15:40:57Z",
+ "geradoEm": "2026-12-28T19:27:44Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-27T15:40:50Z",
+   "atualizadoEm": "2026-12-28T19:27:38Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
     {
-     "titulo": "Leão XIV: que a paz e a serenidade reinem em todas as famílias do mundo",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-que-a-paz-e-a-serenidade-reinem-em-todas-as-familias.html",
-     "data": "2026-12-27T11:23:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Papa no Angelus: fazer do amor em família um ninho acolhedor para Jesus",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-angelus-domingo-sagrada-familia-2026.html",
-     "data": "2026-12-27T11:12:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Hebdomada Papae, o boletim em latim do Vatican News",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/hebdomada-papae-boletim-em-latim-do-vatican-news-27-12-2026.html",
-     "data": "2026-12-27T10:01:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "“O Natal além da Praça – uma viagem pelos presépios e árvores de Natal do Vaticano”",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-praca-viagem-presepios-arvores-vaticano-documentario.html",
-     "data": "2026-12-27T07:30:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Cardeal Tempesta: A Família de Deus",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cardeal-tempesta-familia-deus.html",
-     "data": "2026-12-27T07:00:00Z",
+     "titulo": "A “JMJ” do Chade. O bispo Bani: os jovens, um recurso para construir a paz e a justiça",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/chade-forum-nacional-jovens-bispos.html",
+     "data": "2026-12-28T16:06:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Kulbokas: encerrada a trégua na Ucrânia, mísseis atingem Kiev. No Natal, a visita Zaporizhzhia",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/nuncio-ucrania-fim-tregua-natal-visita-zaporizhzhia.html",
-     "data": "2026-12-26T18:17:00Z",
+     "titulo": "Ucrânia: bombardeio russo atinge novamente histórica igreja de Kherson",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-guerra-bombardeio-russo-igreja-kherson.html",
+     "data": "2026-12-28T14:42:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "A noite de explosões em Havana e o temor de uma escalada",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/cuba-estados-unidos-trump-eua-ataque-dezembro-havana-guerra.html",
+     "data": "2026-12-28T13:48:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Ataque dos EUA a Cuba atinge instalação militar e estaleiro naval",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ataque-eua-cuba.html",
+     "data": "2026-12-28T12:44:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Dziwisz: João Paulo II merece o título de “Papa das Famílias”",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/dziwisz-joao-paulo-ii-missa-wadowice-sagrada-familha.html",
+     "data": "2026-12-28T12:42:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Natal dos desaparecidos, quando Belém está no México",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mexico-belem-desaparecidos-reportagem-igreja-cristao.html",
+     "data": "2026-12-28T12:28:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "RD Congo: casos de Ebola superam 14 mil",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/rs-congo-ebola-supera-14-mil-casos.html",
+     "data": "2026-12-28T12:12:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "RDC: para o cardeal Ambongo, “governar é prever e antecipar”",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/rd-congo-cardeal-ambongo-inundacoes-deslizamentos-governanca.html",
+     "data": "2026-12-28T12:10:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Fundação JPII premia hospice de Vilnius pela assistência aos doentes",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vaticano-fundacao-joao-paulo-ii-premio-hospice-lituania.html",
+     "data": "2026-12-28T12:00:00Z",
      "secao": "Vaticano"
     },
     {
-     "titulo": "Papa manifesta pesar pelo falecimento do cardeal estadunidense Justin Rigali",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-telegrama-morte-cardeal-justin-rigali.html",
-     "data": "2026-12-26T12:27:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Leão XIV: que Santo Estêvão dê coragem e perseverança aos cristãos perseguidos",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-angelus-santo-estevao-cristaos-perseguidos.html",
-     "data": "2026-12-26T11:28:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Angola: Bispos apelam ao amor, solidariedade, justiça e paz na celebração do Natal",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-angola-natal-bispos-paz-solidariedade-justica-partilha.html",
-     "data": "2026-12-26T11:15:00Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Papa: quantas vezes se pede a paz, mas, na verdade, se quer a guerra!",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/angelus-papa-leao-xiv-santo-estevao-martir.html",
-     "data": "2026-12-26T11:09:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Mensagem de Leão XIV emociona fiéis angolanos e reforça apelos à paz e à solidariedade",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/angola-natal-papa-leao-mensagem-urbi-etorbi-familia-paz-partilha.html",
-     "data": "2026-12-26T10:39:08Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Reflexão para o Domingo Dia da Sagrada Família",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-domingo-dia-sagrada-familia.html",
-     "data": "2026-12-26T07:03:00Z",
+     "titulo": "México, Natal dos migrantes às portas dos Estados Unidos",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mexico-belem-desaparecidos-reportagem-igreja-cristaos.html",
+     "data": "2026-12-28T11:29:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "Antonio Cardoso na Canção e a Prece: Um lar abençoado",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-lar-abencoado.html",
-     "data": "2026-12-26T07:00:00Z",
+     "titulo": "Fé e tradição: milhares de ucranianos participam de procissão natalina recorde",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-natal-procissao-estrelas-fe-tradicao-participacao-record.html",
+     "data": "2026-12-28T10:16:00Z",
      "secao": "Igreja"
     },
     {
-     "titulo": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-mensagem-urbi-et-orbi-natal-2026.html",
-     "data": "2026-12-25T11:28:33Z",
-     "secao": "Papa"
+     "titulo": "Cabo Verde. Dom Ildo Fortes: “O Mistério do Natal é pura graça”",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-bispo-natal-pobreza-migracoes-solidariedade-paz-graca.html",
+     "data": "2026-12-28T10:08:16Z",
+     "secao": "África"
     },
     {
-     "titulo": "Moçambique: Ataque a Comunidade cristã de Nipepe deixa 32 mortos no Niassa",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.html",
-     "data": "2026-12-25T10:54:50Z",
-     "secao": "África"
+     "titulo": "Encontro de Taizé em Łódź reúne 9 mil jovens de toda a Europa",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/polonia-lofz-encontro-taize-jovens-volontarios.html",
+     "data": "2026-12-28T09:42:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Leão XIV em 2026. França: Paz, diálogo e direitos humanos",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/papa-leao-viagem-franca-jovens-paz-dialogo-direitos-humanos.html",
+     "data": "2026-12-28T09:37:43Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "O tempo fecundado pelo Verbo que armou tenda",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/tempo-fecundado-pelo-verbo-que-armou-tenda-pe-gerson-schmidt.html",
+     "data": "2026-12-28T09:06:00Z",
+     "secao": "Vaticano"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-27T15:40:52Z",
+   "atualizadoEm": "2026-12-28T19:27:40Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "O Príncipe da Paz",
+     "link": "https://padrereginaldomanzotti.com.br/blog/o-principe-da-paz/"
+    },
     {
      "titulo": "O Deus Infinito Fez-se Menino",
      "link": "https://padrereginaldomanzotti.com.br/blog/o-deus-infinito-fez-se-menino/"
@@ -136,54 +140,52 @@
     {
      "titulo": "Padre Reginaldo Manzotti celebra Dia de Nossa Senhora de Guadalupe em Curitiba",
      "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-celebra-dia-de-nossa-senhora-de-guadalupe-em-curitiba/"
-    },
-    {
-     "titulo": "Um santo por dia: Padre Reginaldo Manzotti lança 365 Dias com os Santos",
-     "link": "https://padrereginaldomanzotti.com.br/blog/um-santo-por-dia-padre-reginaldo-manzotti-lanca-365-dias-com-os-santos/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-27",
-  "celebracao": "3o Dia na Oitava de Natal",
+  "data": "2026-12-28",
+  "celebracao": "Segunda-feira da 4o Dia na Oitava de Natal",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro do Eclesiástico 3,3-7.14-17a"
-   },
-   {
-    "tipo": "Salmo",
-    "ref": "Sl 127,1-2.3.4-5"
-   },
-   {
-    "tipo": "2ª Leitura",
-    "ref": "Carta de São Paulo aos Colossenses 3,12-21"
+    "ref": "Primeira Carta de São João 1,5-2,2"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 2,22-40"
+    "ref": "Mateus 2,13-18"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/3o-dia-na-oitava-de-natal-domingo-27-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-27T15:40:54Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/4o-dia-na-oitava-de-natal-segunda-feira-28-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-28T19:27:41Z"
  },
  "santo": {
-  "data": "2026-12-27",
-  "nome": "S. João, apóstolo e evangelista",
-  "resumo": "Também lembrados hoje: S. Fabíola, viúva romana, discípula de S. Jerónimo.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/27.html",
-  "atualizadoEm": "2026-12-27T15:40:55Z"
+  "data": "2026-12-28",
+  "nome": "SS. Inocentes, mártires",
+  "resumo": "",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/28.html",
+  "atualizadoEm": "2026-12-28T19:27:41Z"
  },
  "catequese": {
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "parte": "A vida em Cristo",
-  "tema": "A consciência",
-  "texto": "A consciência é o lugar mais íntimo da pessoa, onde ela está a sós com Deus e escuta a sua voz. Ela nos ajuda a discernir o bem e o mal em cada situação. Por isso precisa ser formada continuamente pela Palavra de Deus, pelo ensinamento da Igreja e pela oração.",
-  "cic": "CIC 1776-1802",
-  "pergunta": "Você costuma fazer um exame de consciência no fim do dia?",
+  "tema": "Fé, esperança e caridade",
+  "texto": "As virtudes teologais são dons de Deus que nos ligam diretamente a Ele. A fé nos faz crer em Deus, a esperança nos faz confiar nas suas promessas, e a caridade nos faz amar a Deus acima de tudo e o próximo como a nós mesmos. A maior delas é a caridade.",
+  "cic": "CIC 1812-1829",
+  "pergunta": "Qual dessas três virtudes você mais precisa pedir a Deus hoje?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-27",
+    "parte": "A vida em Cristo",
+    "tema": "A consciência",
+    "texto": "A consciência é o lugar mais íntimo da pessoa, onde ela está a sós com Deus e escuta a sua voz. Ela nos ajuda a discernir o bem e o mal em cada situação. Por isso precisa ser formada continuamente pela Palavra de Deus, pelo ensinamento da Igreja e pela oração.",
+    "cic": "CIC 1776-1802",
+    "pergunta": "Você costuma fazer um exame de consciência no fim do dia?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
+    "atualizadoEm": "2026-12-27T15:40:55Z"
+   },
    {
     "data": "2026-12-26",
     "parte": "A vida em Cristo",
@@ -313,42 +315,20 @@
     "pergunta": "De que forma você participa da vida da sua comunidade paroquial?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-12-14T00:10:04Z"
-   },
-   {
-    "data": "2026-12-12",
-    "parte": "A profissão da fé",
-    "tema": "O Espírito Santo",
-    "texto": "O Espírito Santo é a terceira Pessoa da Trindade, Senhor que dá a vida. Foi enviado à Igreja em Pentecostes e continua agindo nela e em cada batizado. É Ele quem nos ensina a rezar, nos lembra as palavras de Jesus e distribui dons para o bem de todos.",
-    "cic": "CIC 683-747",
-    "pergunta": "Você costuma pedir a luz do Espírito Santo antes de decisões importantes?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
-    "atualizadoEm": "2026-12-13T00:35:15Z"
    }
   ],
-  "atualizadoEm": "2026-12-27T15:40:55Z"
+  "atualizadoEm": "2026-12-28T19:27:41Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
-  "data": "2026-12-27",
+  "data": "2027-01-01",
   "versoes": [
-   {
-    "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Assembléia)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf6e"
-   },
-   {
-    "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Celular)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6263f1658da1fd3|24cddaR33eb|4|2dcf9e"
-   },
-   {
-    "nome": "Ano B - nº 08 - Sagrada Família, Jesus, Maria e José (Celebrante)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf1e"
-   },
    {
     "nome": "Ano B - nº 09 - Maria, Santa mãe de Deus (Assembléia)",
     "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf3e"
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-27T15:40:57Z"
+  "atualizadoEm": "2026-12-28T19:27:44Z"
  }
 }
