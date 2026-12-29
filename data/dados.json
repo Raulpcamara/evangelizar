@@ -1,10 +1,88 @@
 {
- "geradoEm": "2026-12-28T19:27:44Z",
+ "geradoEm": "2026-12-29T16:48:47Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-28T19:27:38Z",
+   "atualizadoEm": "2026-12-29T16:48:40Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "Lusofonias – Paz, com a inspiração da Mãe",
+     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-papa-leao-dia-mundial-paz-conflitos-solidariedade.html",
+     "data": "2026-12-29T15:05:11Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "EUA-Cuba, Guterres: abster-se de qualquer nova ação militar",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/eua-cuba-ataque-onu-guterres-abter-se-qualquer-acao-militar.html",
+     "data": "2026-12-29T13:44:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Leão XIV em 2026, o Papa em missão pelo mundo, entre fragilidade e beleza",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/2026-leao-papa-missao-mundo-video.html",
+     "data": "2026-12-29T13:32:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Lesoto, a irmã Julia e as abelhas que semeiam esperança",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/projeto-sister-lesoto-irma-julia-abelhas-semeiam-esperanca.html",
+     "data": "2026-12-29T13:06:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Haiti, a ONU destina 7,5 milhões de dólares: a emergência continua",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/haiti-onu-fundos-humanitarios-ajudas-carrefour-gangues-violencia.html",
+     "data": "2026-12-29T13:00:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Moçambique, presidente dos bispos: a perseguição contra os cristãos está aumentando",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/mocambique-arcebispo-nampula-denuncia-perseguicoes-cristaos.html",
+     "data": "2026-12-29T12:34:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Líbano, ataque israelense em Nabi Sheet. Vítimas na periferia de Beirute",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/libano-ataque-israelense-escalada-aoun-forcas-defesa-israel-idf.html",
+     "data": "2026-12-29T11:24:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Morre o cardeal Julián Herranz. O pesar do Papa Leão",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/morte-cardeal-julian-herranz-exequias.html",
+     "data": "2026-12-29T11:10:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Cooperação missionária entre Brasil e Irlanda pode aumentar em 2027",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cooperacao.html",
+     "data": "2026-12-29T10:26:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Max, um filhote de Chow Chow acolhido na família pontifícia",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/max-um-filhote-de-chow-chow-acolhido-na-familia-pontificia.html",
+     "data": "2026-12-29T09:00:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Evangelho de 29 de dezembro",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-29-dezembro-2026-dom-mario-spaki.html",
+     "data": "2026-12-29T07:30:00Z",
+     "secao": "Evangelho"
+    },
+    {
+     "titulo": "Cuba: bispos dos EUA renovam apelo ao diálogo e à diplomacia",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/estados-unidos-bispos-ataque-cuba-apelo-dialogo-diplomacia.html",
+     "data": "2026-12-28T22:35:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Bispos de Cuba: priorizem o bem-estar do povo acima de tudo",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/cuba-bispos-ataque-estados-unidos-populacao.html",
+     "data": "2026-12-28T21:18:00Z",
+     "secao": "Igreja"
+    },
     {
      "titulo": "A “JMJ” do Chade. O bispo Bani: os jovens, um recurso para construir a paz e a justiça",
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/chade-forum-nacional-jovens-bispos.html",
@@ -16,91 +94,17 @@
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-guerra-bombardeio-russo-igreja-kherson.html",
      "data": "2026-12-28T14:42:00Z",
      "secao": "Igreja"
-    },
-    {
-     "titulo": "A noite de explosões em Havana e o temor de uma escalada",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/cuba-estados-unidos-trump-eua-ataque-dezembro-havana-guerra.html",
-     "data": "2026-12-28T13:48:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Ataque dos EUA a Cuba atinge instalação militar e estaleiro naval",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/ataque-eua-cuba.html",
-     "data": "2026-12-28T12:44:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "Dziwisz: João Paulo II merece o título de “Papa das Famílias”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/dziwisz-joao-paulo-ii-missa-wadowice-sagrada-familha.html",
-     "data": "2026-12-28T12:42:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Natal dos desaparecidos, quando Belém está no México",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mexico-belem-desaparecidos-reportagem-igreja-cristao.html",
-     "data": "2026-12-28T12:28:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "RD Congo: casos de Ebola superam 14 mil",
-     "link": "https://www.vaticannews.va/pt/mundo/news/2026-12/rs-congo-ebola-supera-14-mil-casos.html",
-     "data": "2026-12-28T12:12:00Z",
-     "secao": "Mundo"
-    },
-    {
-     "titulo": "RDC: para o cardeal Ambongo, “governar é prever e antecipar”",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/rd-congo-cardeal-ambongo-inundacoes-deslizamentos-governanca.html",
-     "data": "2026-12-28T12:10:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Fundação JPII premia hospice de Vilnius pela assistência aos doentes",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vaticano-fundacao-joao-paulo-ii-premio-hospice-lituania.html",
-     "data": "2026-12-28T12:00:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "México, Natal dos migrantes às portas dos Estados Unidos",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-mexico-belem-desaparecidos-reportagem-igreja-cristaos.html",
-     "data": "2026-12-28T11:29:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Fé e tradição: milhares de ucranianos participam de procissão natalina recorde",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-natal-procissao-estrelas-fe-tradicao-participacao-record.html",
-     "data": "2026-12-28T10:16:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Cabo Verde. Dom Ildo Fortes: “O Mistério do Natal é pura graça”",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/cabo-verde-bispo-natal-pobreza-migracoes-solidariedade-paz-graca.html",
-     "data": "2026-12-28T10:08:16Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Encontro de Taizé em Łódź reúne 9 mil jovens de toda a Europa",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/polonia-lofz-encontro-taize-jovens-volontarios.html",
-     "data": "2026-12-28T09:42:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Leão XIV em 2026. França: Paz, diálogo e direitos humanos",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/papa-leao-viagem-franca-jovens-paz-dialogo-direitos-humanos.html",
-     "data": "2026-12-28T09:37:43Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "O tempo fecundado pelo Verbo que armou tenda",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/tempo-fecundado-pelo-verbo-que-armou-tenda-pe-gerson-schmidt.html",
-     "data": "2026-12-28T09:06:00Z",
-     "secao": "Vaticano"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-28T19:27:40Z",
+   "atualizadoEm": "2026-12-29T16:48:42Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "Padre Reginaldo Manzotti celebra Santa Missa e realiza show de evangelização no Verão Maior Paraná",
+     "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-celebra-santa-missa-e-realiza-show-de-evangelizacao-no-verao-maior-parana/"
+    },
     {
      "titulo": "O Príncipe da Paz",
      "link": "https://padrereginaldomanzotti.com.br/blog/o-principe-da-paz/"
@@ -136,46 +140,52 @@
     {
      "titulo": "23º Natal Solidário tem vagas esgotadas",
      "link": "https://padrereginaldomanzotti.com.br/blog/23o-natal-solidario-tem-vagas-esgotadas/"
-    },
-    {
-     "titulo": "Padre Reginaldo Manzotti celebra Dia de Nossa Senhora de Guadalupe em Curitiba",
-     "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-celebra-dia-de-nossa-senhora-de-guadalupe-em-curitiba/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-28",
-  "celebracao": "Segunda-feira da 4o Dia na Oitava de Natal",
+  "data": "2026-12-29",
+  "celebracao": "Terça-feira da 5o Dia na Oitava de Natal",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Primeira Carta de São João 1,5-2,2"
+    "ref": "Primeira Carta de São João 2,3-11"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Mateus 2,13-18"
+    "ref": "Lucas 2,22-35"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/4o-dia-na-oitava-de-natal-segunda-feira-28-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-28T19:27:41Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/5o-dia-na-oitava-de-natal-terca-feira-29-de-dezembro-de-2026/",
+  "atualizadoEm": "2026-12-29T16:48:45Z"
  },
  "santo": {
-  "data": "2026-12-28",
-  "nome": "SS. Inocentes, mártires",
+  "data": "2026-12-29",
+  "nome": "S. Tomás Becket, bispo de Cantuária, mártir",
   "resumo": "",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/28.html",
-  "atualizadoEm": "2026-12-28T19:27:41Z"
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/29.html",
+  "atualizadoEm": "2026-12-29T16:48:45Z"
  },
  "catequese": {
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "parte": "A vida em Cristo",
-  "tema": "Fé, esperança e caridade",
-  "texto": "As virtudes teologais são dons de Deus que nos ligam diretamente a Ele. A fé nos faz crer em Deus, a esperança nos faz confiar nas suas promessas, e a caridade nos faz amar a Deus acima de tudo e o próximo como a nós mesmos. A maior delas é a caridade.",
-  "cic": "CIC 1812-1829",
-  "pergunta": "Qual dessas três virtudes você mais precisa pedir a Deus hoje?",
+  "tema": "Os Dez Mandamentos",
+  "texto": "Os Dez Mandamentos, dados por Deus a Moisés, resumem os deveres para com Deus e para com o próximo. Jesus não os aboliu, mas os levou à plenitude no mandamento do amor. Eles não são um peso, mas um caminho de liberdade e de vida.",
+  "cic": "CIC 2052-2082",
+  "pergunta": "Qual mandamento você sente que precisa viver com mais fidelidade?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-28",
+    "parte": "A vida em Cristo",
+    "tema": "Fé, esperança e caridade",
+    "texto": "As virtudes teologais são dons de Deus que nos ligam diretamente a Ele. A fé nos faz crer em Deus, a esperança nos faz confiar nas suas promessas, e a caridade nos faz amar a Deus acima de tudo e o próximo como a nós mesmos. A maior delas é a caridade.",
+    "cic": "CIC 1812-1829",
+    "pergunta": "Qual dessas três virtudes você mais precisa pedir a Deus hoje?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-terceira-parte_po.html",
+    "atualizadoEm": "2026-12-28T19:27:41Z"
+   },
    {
     "data": "2026-12-27",
     "parte": "A vida em Cristo",
@@ -305,19 +315,9 @@
     "pergunta": "Como Maria pode ajudar você a dizer “sim” a Deus nas situações de hoje?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
     "atualizadoEm": "2026-12-15T05:42:50Z"
-   },
-   {
-    "data": "2026-12-13",
-    "parte": "A profissão da fé",
-    "tema": "O que é a Igreja?",
-    "texto": "A Igreja é o povo que Deus reúne em Cristo, o Corpo de Cristo e o Templo do Espírito Santo. Ela é ao mesmo tempo visível e espiritual, formada por pessoas frágeis mas sustentada pela graça. Professamos que ela é una, santa, católica e apostólica.",
-    "cic": "CIC 748-870",
-    "pergunta": "De que forma você participa da vida da sua comunidade paroquial?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
-    "atualizadoEm": "2026-12-14T00:10:04Z"
    }
   ],
-  "atualizadoEm": "2026-12-28T19:27:41Z"
+  "atualizadoEm": "2026-12-29T16:48:45Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -326,9 +326,21 @@
    {
     "nome": "Ano B - nº 09 - Maria, Santa mãe de Deus (Assembléia)",
     "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf3e"
+   },
+   {
+    "nome": "Ano B - nº 09 - Maria, Santa Mãe de Deus (Celular)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf5e"
+   },
+   {
+    "nome": "Ano B - nº 09 - Maria, Santa Mãe de Deus (Celebrante)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6463f1658da1fd3|24cddaR33eb|4|2dcf1e"
+   },
+   {
+    "nome": "Ano B - nº 10 - Epifania do Senhor (Assembléia)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf6e"
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-28T19:27:44Z"
+  "atualizadoEm": "2026-12-29T16:48:47Z"
  }
 }

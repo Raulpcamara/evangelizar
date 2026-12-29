@@ -1,26 +1,41 @@
 {
- "em": "2026-12-28T19:27:44Z",
+ "em": "2026-12-29T16:48:47Z",
  "liturgia_linhas": [
   "Confira as leituras bíblicas, o Evangelho, o Salmo e o Santo do dia para abastecer sua alma com fé.",
   "1ª Leitura",
   "Salmo Responsorial",
   "2ª Leitura",
   "Evangelho",
-  "Leitura da Primeira Carta de São João 1,5-2,2",
+  "Leitura da Primeira Carta de São João 2,3-11",
   "Salmo responsorial",
   "Aclamação ao Evangelho",
-  "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
-  "Mas, diz o Evangelho, os Magos “avisados em sonhos para não voltar a ter com Herodes, tomaram outra estrada para regressar aos seus países”."
+  "Proclamação do Evangelho de Jesus Cristo segundo Lucas"
  ],
  "santo_h2": [
-  "SS. Inocentes, mártires"
+  "S. Tomás Becket, bispo de Cantuária, mártir"
  ],
- "folheto_html_tamanho": 122241,
+ "folheto_html_tamanho": 125197,
  "folheto_site_com_erro": false,
  "folheto_links": [
   {
    "nome": "Ano B - nº 09 - Maria, Santa mãe de Deus (Assembléia)",
    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf3e"
+  },
+  {
+   "nome": "Ano B - nº 09 - Maria, Santa Mãe de Deus (Celular)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf5e"
+  },
+  {
+   "nome": "Ano B - nº 09 - Maria, Santa Mãe de Deus (Celebrante)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6463f1658da1fd3|24cddaR33eb|4|2dcf1e"
+  },
+  {
+   "nome": "Ano B - nº 10 - Epifania do Senhor (Assembléia)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf6e"
+  },
+  {
+   "nome": "Ano B - nº 10 - Epifania do Senhor (Celebrante)",
+   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf8e"
   }
  ],
  "folheto_linhas_com_data": [
