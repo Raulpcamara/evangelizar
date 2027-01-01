@@ -1,10 +1,76 @@
 {
- "geradoEm": "2026-12-31T16:48:11Z",
+ "geradoEm": "2027-01-01T16:56:18Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2026-12-31T16:48:05Z",
+   "atualizadoEm": "2027-01-01T16:56:11Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "Moçambique. Reitor da UCM condena massacre de Manlia e solidariza-se com vítimas",
+     "link": "https://www.vaticannews.va/pt/africa/news/2027-01/mocambique-ucm-terrorismo-deslocados-internos-solidariedade.html",
+     "data": "2027-01-01T16:28:26Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Portugal. Taizé: Porto abre as portas aos jovens da Europa",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/igreja-portugal-taize-jovens-ecumenismo-paz-solidariedade.html",
+     "data": "2027-01-01T15:24:06Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Começo trágico de ano em Gaza: 14 mortos em ataques israelenses",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2027-01/gaza-israel-criancas-guerra-tregua-ajudas-direitos-humanos.html",
+     "data": "2027-01-01T12:24:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Terra Santa, Pizzaballa: nenhuma violência pode apagar a dignidade humana",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/pizzaballa-terra-santa-violencias-paz-cristaos.html",
+     "data": "2027-01-01T11:50:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Papa no Angelus: a paz já existe e é dom de Deus",
+     "link": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-angelus-1-janeiro-2027-a-paz-ja-existe-e-e-dom-de-deus.html",
+     "data": "2027-01-01T11:11:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Moçambique: Papa pede proteção aos cristãos e respeito à liberdade religiosa",
+     "link": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-apelo-angelus-mocambique-paz-1-janeiro-2027.html",
+     "data": "2027-01-01T11:11:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Leão XIV: “Bem-vindos ao ano da graça do Senhor”",
+     "link": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-missa-santa-mae-de-deus-1-janeiro-2027.html",
+     "data": "2027-01-01T09:34:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Evangelho de 1º de janeiro",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/evangelho-01-dezembro-2026-dom-mario-spaki.html",
+     "data": "2027-01-01T07:30:00Z",
+     "secao": "Evangelho"
+    },
+    {
+     "titulo": "Curiosidades sobre a Igreja Católica: Guarda Suíça - o menor exército do mundo",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/curiosidades-igreja-catolica-guarda-suica-menor-exercito.html",
+     "data": "2027-01-01T07:15:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Desarmar o coração e a tecnologia para servir à paz",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/desarmar-coracao-tecnologia-para-servir-paz.html",
+     "data": "2027-01-01T07:00:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Papa Leão no Te Deum: diante do mundo atraído pelo poder, aprender a lógica de Deus",
+     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/te-deum-com-o-papa-leao-homilia-31-dezembro-2026-logica-de-deus.html",
+     "data": "2026-12-31T16:31:00Z",
+     "secao": "Papa"
+    },
     {
      "titulo": "Estar com Deus no ano novo",
      "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-orani-estar-com-deus-no-ano-novo.html",
@@ -28,79 +94,17 @@
      "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/editorial-papa-leao-xiv-caminho-dialogo-ano-2026.html",
      "data": "2026-12-31T11:50:00Z",
      "secao": "Vaticano"
-    },
-    {
-     "titulo": "Gallagher: Bento XVI ainda tem muito a nos ensinar",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/missa-gallagher-bento-xvi-ainda-tem-muito-a-nos-ensinar.html",
-     "data": "2026-12-31T11:49:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "Porto sediará o próximo Encontro Europeu de Jovens de Taizé",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/polonia-lodz-taize-cardeal-krajewski-jovens-paz-porto.html",
-     "data": "2026-12-31T11:13:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Bispo de Kiev: no Natal, bombas e tensão, mas o vivemos com fé",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucraina-vescovo-kyiv-kryvytskyi-natale-guerra-tregua-pace-fede.html",
-     "data": "2026-12-31T09:34:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Terror em Nipepe obriga 1.800 pessoas a fugir, a Igreja mobiliza solidariedade",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/violencia-mocambique-deslocados-igreja-solidariedade-apelos-paz.html",
-     "data": "2026-12-31T09:30:00Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Colégio Cardinalício tem agora 236 membros, 116 deles eleitores",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/colegio-cardinalicio-tem-agora-236-membros-116-deles-eleitores0.html",
-     "data": "2026-12-31T09:02:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Há 300 anos a Igreja canonizava o padroeiro dos seminaristas",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/ha-300-anos-a-igreja-canonizava-o-padroeiro-dos-seminaristas.html",
-     "data": "2026-12-31T08:44:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "O que sustenta a vida de um padre?",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/o-que-sustenta-a-vida-de-um-padre.html",
-     "data": "2026-12-31T08:38:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Bispos apelam a valores cristãos, responsabilidade dos pais e protecção dos idosos",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/bispos-valores-cristaos-educacao-filhos-idosos-familias-jovens.html",
-     "data": "2026-12-31T08:35:00Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Leão XIV em 2026: um ano a serviço da unidade e da paz",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-ano-2026-viagens-missao-pontificado-paz.html",
-     "data": "2026-12-31T08:30:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Luanda encerra ano pastoral com balanço positivo e perspectiva novos desafios para 2027",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/evangelizacao-participacao-fieis-catequese-ano-pastoral-jovens.html",
-     "data": "2026-12-31T08:12:41Z",
-     "secao": "África"
-    },
-    {
-     "titulo": "Reconciliação, diálogo e resolução de conflitos marcam pós-congresso nacional no Luena",
-     "link": "https://www.vaticannews.va/pt/africa/news/2026-12/congresso-reconciliacao-dialogo-justica-resolucao-conflito-paz.html",
-     "data": "2026-12-31T07:56:20Z",
-     "secao": "África"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2026-12-31T16:48:07Z",
+   "atualizadoEm": "2027-01-01T16:56:13Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
+    {
+     "titulo": "Ano Novo: Padre Reginaldo Manzotti convida fiéis a renovar a fé e confiar os planos a Deus",
+     "link": "https://padrereginaldomanzotti.com.br/blog/ano-novo-padre-reginaldo-manzotti-convida-fieis-a-renovar-a-fe-e-confiar-os-planos-a-deus/"
+    },
     {
      "titulo": "Padre Reginaldo Manzotti lidera ranking de livros religiosos mais vendidos no Brasil em 2026",
      "link": "https://padrereginaldomanzotti.com.br/blog/padre-reginaldo-manzotti-lidera-ranking-de-livros-religiosos-mais-vendidos-no-brasil-em-2026/"
@@ -136,46 +140,56 @@
     {
      "titulo": "Nosso Senhor deseja é que o nosso coração seja uma manjedoura",
      "link": "https://padrereginaldomanzotti.com.br/blog/nosso-senhor-deseja-e-que-o-nosso-coracao-seja-uma-manjedoura/"
-    },
-    {
-     "titulo": "Nossa Senhora de Guadalupe",
-     "link": "https://padrereginaldomanzotti.com.br/blog/nossa-senhora-de-guadalupe-2/"
     }
    ]
   }
  },
  "liturgia": {
-  "data": "2026-12-31",
-  "celebracao": "Quinta-feira da 7o Dia na Oitava de Natal",
+  "data": "2027-01-01",
+  "celebracao": "Sexta-feira da 2ª Semana do Natal",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Primeira Carta de São João 2,18-21"
+    "ref": "Livro dos Números 6,22-27"
+   },
+   {
+    "tipo": "2ª Leitura",
+    "ref": "Carta de São Paulo aos Gálatas 4,4-7"
    },
    {
     "tipo": "Evangelho",
-    "ref": "João 1,1-18"
+    "ref": "Lucas 2,16-21"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/7o-dia-na-oitava-de-natal-quinta-feira-31-de-dezembro-de-2026/",
-  "atualizadoEm": "2026-12-31T16:48:09Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-natal-sexta-feira-1-de-janeiro-de-2027/",
+  "atualizadoEm": "2027-01-01T16:56:15Z"
  },
  "santo": {
-  "data": "2026-12-31",
-  "nome": "S. Silvestre I, papa",
-  "resumo": "Também lembrados hoje: S. Melânia, matrona romana.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/12/31.html",
-  "atualizadoEm": "2026-12-31T16:48:09Z"
+  "data": "2027-01-01",
+  "nome": "S. Vicente Maria Strámbi, bispo passionista",
+  "resumo": "Também lembrados hoje: Santa Maria, Mãe de Deus.",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/01/01.html",
+  "atualizadoEm": "2027-01-01T16:56:15Z"
  },
  "catequese": {
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "parte": "A oração cristã",
-  "tema": "O Pai-Nosso, resumo do Evangelho",
-  "texto": "O Pai-Nosso é a oração que o próprio Jesus ensinou aos discípulos. Nela chamamos Deus de Pai e fazemos sete pedidos: os três primeiros voltados para a glória de Deus e os quatro últimos para as nossas necessidades. Por isso a Igreja a chama de resumo de todo o Evangelho.",
-  "cic": "CIC 2759-2865",
-  "pergunta": "Que frase do Pai-Nosso você quer rezar com mais atenção hoje?",
+  "tema": "Meditação e contemplação",
+  "texto": "A Igreja ensina três expressões da oração: a vocal, a meditação e a contemplação. Meditar é refletir com calma sobre a Palavra de Deus para aplicá-la à vida. Contemplar é estar diante de Deus em silêncio amoroso, como quem simplesmente olha e se deixa olhar por Ele.",
+  "cic": "CIC 2700-2724",
+  "pergunta": "Você consegue reservar alguns minutos de silêncio diante de Deus hoje?",
   "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
   "historico": [
+   {
+    "data": "2026-12-31",
+    "parte": "A oração cristã",
+    "tema": "O Pai-Nosso, resumo do Evangelho",
+    "texto": "O Pai-Nosso é a oração que o próprio Jesus ensinou aos discípulos. Nela chamamos Deus de Pai e fazemos sete pedidos: os três primeiros voltados para a glória de Deus e os quatro últimos para as nossas necessidades. Por isso a Igreja a chama de resumo de todo o Evangelho.",
+    "cic": "CIC 2759-2865",
+    "pergunta": "Que frase do Pai-Nosso você quer rezar com mais atenção hoje?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
+    "atualizadoEm": "2026-12-31T16:48:09Z"
+   },
    {
     "data": "2026-12-30",
     "parte": "A vida em Cristo",
@@ -305,19 +319,9 @@
     "pergunta": "Você sabe a data do seu Batismo? Que tal celebrá-la como um aniversário de fé?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
     "atualizadoEm": "2026-12-18T15:22:50Z"
-   },
-   {
-    "data": "2026-12-17",
-    "parte": "A celebração do mistério cristão",
-    "tema": "O que são os sacramentos?",
-    "texto": "Os sacramentos são sinais eficazes da graça, instituídos por Cristo e confiados à Igreja. Por meio deles, Deus age de verdade em nossa vida: não são apenas símbolos. São sete: Batismo, Crisma, Eucaristia, Penitência, Unção dos Enfermos, Ordem e Matrimônio.",
-    "cic": "CIC 1113-1134",
-    "pergunta": "Qual sacramento você sente necessidade de viver com mais frequência ou profundidade?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
-    "atualizadoEm": "2026-12-17T15:24:19Z"
    }
   ],
-  "atualizadoEm": "2026-12-31T16:48:09Z"
+  "atualizadoEm": "2027-01-01T16:56:15Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
@@ -341,6 +345,6 @@
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2026-12-31T16:48:11Z"
+  "atualizadoEm": "2027-01-01T16:56:18Z"
  }
 }
