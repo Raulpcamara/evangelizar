@@ -1,10 +1,52 @@
 {
- "geradoEm": "2027-01-01T16:56:18Z",
+ "geradoEm": "2027-01-02T15:53:10Z",
  "noticias": {
   "vatican": {
-   "atualizadoEm": "2027-01-01T16:56:11Z",
+   "atualizadoEm": "2027-01-02T15:52:55Z",
    "fonte": "https://www.vaticannews.va/pt.rss.xml",
    "items": [
+    {
+     "titulo": "EUA e Israel voltam a atacar o Irã, retaliações em todo o Golfo",
+     "link": "https://www.vaticannews.va/pt/mundo/news/2027-01/estados-unidos-israel-ira-golfo-guerra-trump-eisenkot-riade.html",
+     "data": "2027-01-02T13:51:00Z",
+     "secao": "Mundo"
+    },
+    {
+     "titulo": "Na Capela Sistina, um concerto em homenagem ao Papa Leão XIV",
+     "link": "https://www.vaticannews.va/pt/vaticano/news/2027-01/capela-sistina-coro-concerto-natal-papa-leao-xiv-musica-sacra.html",
+     "data": "2027-01-02T11:40:00Z",
+     "secao": "Vaticano"
+    },
+    {
+     "titulo": "Santiago de Compostela, tem início o Ano Santo. O Papa: um tempo de graça para todos",
+     "link": "https://www.vaticannews.va/pt/papa/news/2027-01/santiago-de-compostela-mensagem-papa-leao-jubileu-porta-santa.html",
+     "data": "2027-01-02T10:38:00Z",
+     "secao": "Papa"
+    },
+    {
+     "titulo": "Dia Mundial da Paz: Igreja exige fim da guerra em Moçambique",
+     "link": "https://www.vaticannews.va/pt/africa/news/2027-01/igreja-mocambique-bispos-dia-mundial-paz-jutica-guerra.html",
+     "data": "2027-01-02T08:45:00Z",
+     "secao": "África"
+    },
+    {
+     "titulo": "Folia de Reis: uma expressão da fé popular brasileira",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/folia-de-reis-uma-expressao-da-fe-popular-brasileira.html",
+     "data": "2027-01-02T08:05:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Reflexão para o 2º Domingo do Tempo Comum",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/reflexao-2-domingo-tempo-comum.html",
+     "data": "2027-01-02T07:08:00Z",
+     "secao": "Igreja"
+    },
+    {
+     "titulo": "Antonio Cardoso na Canção e a Prece: Hino de Reis",
+     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/antonio-cardoso-cancao-prece-hino-reis.html",
+     "data": "2027-01-02T07:00:00Z",
+     "secao": "Igreja"
+    },
     {
      "titulo": "Moçambique. Reitor da UCM condena massacre de Manlia e solidariza-se com vítimas",
      "link": "https://www.vaticannews.va/pt/africa/news/2027-01/mocambique-ucm-terrorismo-deslocados-internos-solidariedade.html",
@@ -52,53 +94,11 @@
      "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/evangelho-01-dezembro-2026-dom-mario-spaki.html",
      "data": "2027-01-01T07:30:00Z",
      "secao": "Evangelho"
-    },
-    {
-     "titulo": "Curiosidades sobre a Igreja Católica: Guarda Suíça - o menor exército do mundo",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/curiosidades-igreja-catolica-guarda-suica-menor-exercito.html",
-     "data": "2027-01-01T07:15:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Desarmar o coração e a tecnologia para servir à paz",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2027-01/desarmar-coracao-tecnologia-para-servir-paz.html",
-     "data": "2027-01-01T07:00:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Papa Leão no Te Deum: diante do mundo atraído pelo poder, aprender a lógica de Deus",
-     "link": "https://www.vaticannews.va/pt/papa/news/2026-12/te-deum-com-o-papa-leao-homilia-31-dezembro-2026-logica-de-deus.html",
-     "data": "2026-12-31T16:31:00Z",
-     "secao": "Papa"
-    },
-    {
-     "titulo": "Estar com Deus no ano novo",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-orani-estar-com-deus-no-ano-novo.html",
-     "data": "2026-12-31T13:41:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "Mais de 2,4 milhões de fiéis participaram de encontros com Leão XIV em 2026",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/2026-mais-2-milhoes-fieis-participaram-encontros-leao-xiv.html",
-     "data": "2026-12-31T12:46:00Z",
-     "secao": "Vaticano"
-    },
-    {
-     "titulo": "O uso militar da Inteligência Artificial e as consequências para a paz",
-     "link": "https://www.vaticannews.va/pt/igreja/news/2026-12/uso-militar-inteligencia-artificial-consequencias-para-paz.html",
-     "data": "2026-12-31T11:56:00Z",
-     "secao": "Igreja"
-    },
-    {
-     "titulo": "O caminho do diálogo, não obstante tudo",
-     "link": "https://www.vaticannews.va/pt/vaticano/news/2026-12/editorial-papa-leao-xiv-caminho-dialogo-ano-2026.html",
-     "data": "2026-12-31T11:50:00Z",
-     "secao": "Vaticano"
     }
    ]
   },
   "manzotti": {
-   "atualizadoEm": "2027-01-01T16:56:13Z",
+   "atualizadoEm": "2027-01-02T15:52:57Z",
    "fonte": "https://padrereginaldomanzotti.com.br/noticias",
    "items": [
     {
@@ -145,41 +145,47 @@
   }
  },
  "liturgia": {
-  "data": "2027-01-01",
-  "celebracao": "Sexta-feira da 2ª Semana do Natal",
+  "data": "2027-01-02",
+  "celebracao": "Sábado da Tempo do Natal Antes da Epifania",
   "leituras": [
    {
     "tipo": "1ª Leitura",
-    "ref": "Livro dos Números 6,22-27"
-   },
-   {
-    "tipo": "2ª Leitura",
-    "ref": "Carta de São Paulo aos Gálatas 4,4-7"
+    "ref": "Primeira Carta de São João 2,22-28"
    },
    {
     "tipo": "Evangelho",
-    "ref": "Lucas 2,16-21"
+    "ref": "João 1,19-28"
    }
   ],
-  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/2a-semana-do-natal-sexta-feira-1-de-janeiro-de-2027/",
-  "atualizadoEm": "2027-01-01T16:56:15Z"
+  "link": "https://evangelizarepreciso.com.br/liturgia-diaria/tempo-do-natal-antes-da-epifania-sabado-2-de-janeiro-de-2027/",
+  "atualizadoEm": "2027-01-02T15:53:01Z"
  },
  "santo": {
-  "data": "2027-01-01",
-  "nome": "S. Vicente Maria Strámbi, bispo passionista",
-  "resumo": "Também lembrados hoje: Santa Maria, Mãe de Deus.",
-  "link": "https://www.vaticannews.va/pt/santo-do-dia/01/01.html",
-  "atualizadoEm": "2027-01-01T16:56:15Z"
+  "data": "2027-01-02",
+  "nome": "SS. Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja",
+  "resumo": "",
+  "link": "https://www.vaticannews.va/pt/santo-do-dia/01/02.html",
+  "atualizadoEm": "2027-01-02T15:53:01Z"
  },
  "catequese": {
-  "data": "2027-01-01",
-  "parte": "A oração cristã",
-  "tema": "Meditação e contemplação",
-  "texto": "A Igreja ensina três expressões da oração: a vocal, a meditação e a contemplação. Meditar é refletir com calma sobre a Palavra de Deus para aplicá-la à vida. Contemplar é estar diante de Deus em silêncio amoroso, como quem simplesmente olha e se deixa olhar por Ele.",
-  "cic": "CIC 2700-2724",
-  "pergunta": "Você consegue reservar alguns minutos de silêncio diante de Deus hoje?",
-  "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
+  "data": "2027-01-02",
+  "parte": "A profissão da fé",
+  "tema": "Por que buscamos a Deus?",
+  "texto": "O Catecismo começa lembrando que o desejo de Deus está inscrito no coração de toda pessoa, porque fomos criados por Ele e para Ele. Por isso, mesmo quem não conhece a fé sente sede de sentido, de amor e de eternidade. Só em Deus o ser humano encontra a verdade e a felicidade que procura.",
+  "cic": "CIC 27-30",
+  "pergunta": "Que inquietações do seu coração podem ser, na verdade, sede de Deus?",
+  "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-primeira-parte_po.html",
   "historico": [
+   {
+    "data": "2027-01-01",
+    "parte": "A oração cristã",
+    "tema": "Meditação e contemplação",
+    "texto": "A Igreja ensina três expressões da oração: a vocal, a meditação e a contemplação. Meditar é refletir com calma sobre a Palavra de Deus para aplicá-la à vida. Contemplar é estar diante de Deus em silêncio amoroso, como quem simplesmente olha e se deixa olhar por Ele.",
+    "cic": "CIC 2700-2724",
+    "pergunta": "Você consegue reservar alguns minutos de silêncio diante de Deus hoje?",
+    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-quarta-parte_po.html",
+    "atualizadoEm": "2027-01-01T16:56:15Z"
+   },
    {
     "data": "2026-12-31",
     "parte": "A oração cristã",
@@ -309,42 +315,24 @@
     "pergunta": "Em que ambiente você é chamado a testemunhar a fé com mais coragem?",
     "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
     "atualizadoEm": "2026-12-19T14:42:13Z"
-   },
-   {
-    "data": "2026-12-18",
-    "parte": "A celebração do mistério cristão",
-    "tema": "O Batismo",
-    "texto": "O Batismo é a porta da vida cristã. Por ele somos libertados do pecado, renascemos como filhos de Deus, tornamo-nos membros de Cristo e da Igreja. Ele marca a alma para sempre e nos chama a viver como discípulos.",
-    "cic": "CIC 1213-1284",
-    "pergunta": "Você sabe a data do seu Batismo? Que tal celebrá-la como um aniversário de fé?",
-    "link": "https://www.vatican.va/archive/cathechism_po/index_new/index-segunda-parte_po.html",
-    "atualizadoEm": "2026-12-18T15:22:50Z"
    }
   ],
-  "atualizadoEm": "2027-01-01T16:56:15Z"
+  "atualizadoEm": "2027-01-02T15:53:01Z"
  },
  "folheto": {
   "titulo": "Folheto da próxima missa",
-  "data": "2027-01-01",
+  "data": "2027-01-03",
   "versoes": [
-   {
-    "nome": "Ano B - nº 09 - Maria, Santa mãe de Deus (Assembléia)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf3e"
-   },
-   {
-    "nome": "Ano B - nº 09 - Maria, Santa Mãe de Deus (Celular)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf5e"
-   },
-   {
-    "nome": "Ano B - nº 09 - Maria, Santa Mãe de Deus (Celebrante)",
-    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6463f1658da1fd3|24cddaR33eb|4|2dcf1e"
-   },
    {
     "nome": "Ano B - nº 10 - Epifania do Senhor (Assembléia)",
     "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf6e"
+   },
+   {
+    "nome": "Ano B - nº 10 - Epifania do Senhor (Celebrante)",
+    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf8e"
    }
   ],
   "fonte": "https://arqrio.org.br/folhetos",
-  "atualizadoEm": "2027-01-01T16:56:18Z"
+  "atualizadoEm": "2027-01-02T15:53:10Z"
  }
 }

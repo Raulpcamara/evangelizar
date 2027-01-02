@@ -1,36 +1,22 @@
 {
- "em": "2027-01-01T16:56:18Z",
+ "em": "2027-01-02T15:53:10Z",
  "liturgia_linhas": [
   "Confira as leituras bíblicas, o Evangelho, o Salmo e o Santo do dia para abastecer sua alma com fé.",
   "1ª Leitura",
   "Salmo Responsorial",
   "2ª Leitura",
   "Evangelho",
-  "Leitura do Livro dos Números 6,22-27",
+  "Leitura da Primeira Carta de São João 2,22-28",
   "Salmo responsorial",
-  "Leitura da Carta de São Paulo aos Gálatas 4,4-7",
   "Aclamação ao Evangelho",
-  "Proclamação do Evangelho de Jesus Cristo segundo Lucas"
+  "Proclamação do Evangelho de Jesus Cristo segundo João"
  ],
  "santo_h2": [
-  "S. Vicente Maria Strámbi, bispo passionista",
-  "Santa Maria, Mãe de Deus"
+  "SS. Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja"
  ],
- "folheto_html_tamanho": 125197,
+ "folheto_html_tamanho": 122886,
  "folheto_site_com_erro": false,
  "folheto_links": [
-  {
-   "nome": "Ano B - nº 09 - Maria, Santa mãe de Deus (Assembléia)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf3e"
-  },
-  {
-   "nome": "Ano B - nº 09 - Maria, Santa Mãe de Deus (Celular)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf5e"
-  },
-  {
-   "nome": "Ano B - nº 09 - Maria, Santa Mãe de Deus (Celebrante)",
-   "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6463f1658da1fd3|24cddaR33eb|4|2dcf1e"
-  },
   {
    "nome": "Ano B - nº 10 - Epifania do Senhor (Assembléia)",
    "link": "https://arqrio.com.br/app/painel/amissa.php?$=97c6363f1658da1fd3|24cddaR33eb|4|2dcf6e"
@@ -41,7 +27,7 @@
   }
  ],
  "folheto_linhas_com_data": [
-  "01/01/2027"
+  "03/01/2027"
  ],
- "folheto_linha_escolhida": "01/01/2027"
+ "folheto_linha_escolhida": "03/01/2027"
 }
